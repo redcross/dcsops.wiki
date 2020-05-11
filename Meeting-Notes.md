@@ -37,4 +37,4 @@
 
 - Frank to get smoke-test instructions from Jim.
 
-- Karl to get Frank the list of what's included in the SOW.
+- Karl to get Frank the list of what's included in the SOW.  **DONE**: See the [Work Plan](https://github.com/redcross/arcdata/wiki/Work-Plan).
