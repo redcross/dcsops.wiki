@@ -1,0 +1,360 @@
+# Summary of "One Red Cross" geographic changes affecting DCSOps
+
+* Cascades:
+
+  - Cedes three counties (Baker, Union, Wallowa) to the Idaho-Montana Region
+  - New regional name: "Oregon"
+
+* Idaho-Montana:
+
+  - Acquires three counties (Baker, Union, Wallowa) from the Cascades Region
+  - Cedes two counties (Asotin, Garfield) to the Northwest (Washington) Region
+  - Joins to the Pacific Division
+
+* Gold Country:
+
+  - Acquires four counties (Del Norte, Humboldt, Lake, Mendocino) from the Northern California Coastal Region
+  - Cedes two counties (San Joaquin, Stanislaus) to the Northern California Coastal Region
+  - New regional name: "Northern California"
+
+* Northern California Coastal:
+
+  - Acquires two counties (San Joaquin, Stanislaus) from the Gold Country Region
+  - Acquires one county (Merced) from the Central California Region
+  - Cedes four counties (Del Norte, Humboldt, Lake, Mendocino) to the Gold Country Region
+  - New regional name: "California Coastal"
+
+* Dakotas:
+
+  - Merges with the Minnesota Region
+  - New regional name: "Minnesota-Dakotas"
+
+* Minnesota:
+
+  - Merges with the Dakotas Region
+  - Acquires one Minnesota county (Houston) from the Wisconsin Region
+  - New regional name: "Minnesota-Dakotas"
+
+* Kansas, Nebraska & SW Iowa:
+
+  - Kansas and Nebraska & SW Iowa split
+  - Kansas merges with the Oklahoma Region and joins the Southwest and Rocky Mountain Division.
+  - Nebraska & SW Iowa merges with the Iowa Region
+  - Kansas and Nebraska & SW Iowa continue to use DCSOps independently of each other.
+  - New regional names: "Nebraska-Iowa" and "Kansas-Oklahoma"
+
+* Chicago & Northern Illinois:
+
+  - Merges with the Central & Southern Illinois Region
+  - Cedes one county (Jo Daviess) to the Iowa Region
+  - New regional name: "Illinois"
+
+* Central & Southern Illinois:
+
+  - Merges with the Central & Southern Illinois Region
+  - Acquires two counties (Lee, Van Buren) from the Iowa Region
+  - Cedes five counties (Hardin, Johnson, Massac, Pope, Pulaski) to the Kentucky Region and seven counties (Edwards, Galatin, Lawrence, Saline, Wabash, Wayne, White) to the Indiana Region
+  - New regional name: "Illinois"
+
+* Greater New York:
+
+  - Cedes counties to the Northeast New York Region
+  - Dispatches for New Jersey and Eastern New York
+
+* New Jersey:
+
+  - Becomes a DCSOps user with incidents dispatched by Greater New York.
+
+# FY 20 change list
+
+## System
+
+* Coordinate with the Red Cross Volunteer Connection team to import data from Volunteer Connection via a new single data export.
+
+  ([#215](https://github.com/redcross/arcdata/issues/215), [#138](https://github.com/redcross/arcdata/issues/138))
+
+  *(est: large)*
+
+* Change entity names throughout application to align with Red Cross nomenclature.  For example: "Chapter" -> "Region"; "Counties"+"Territories" -> "Response Areas"; "Roles" -> "Capabilities"; etc.
+
+  ([#185](https://github.com/redcross/arcdata/issues/185)) 
+
+  *(est: large)*
+
+## Configuration
+
+* Create new Regions. 
+
+  *(est: medium)*
+
+* Automate the adjustment of positions, roles, shifts, etc (batch operation based on spreadsheet input received from Red Cross):
+
+  *(est: medium)*
+
+  - Create new Response Areas for all Regions
+  - Great new Positions for all Regions
+  - Assign new Roles to all Positions
+  - Create new Shift (Time) Groups for all Regions
+  - Create new Shifts for all Regions
+  - Create new Notifications for all Regions
+
+## Administrative Console
+
+* Changes to the administrative user interface to accommodate the adjustments listed above. 
+
+  *(est: No estimate because already accounted for in above work.)*
+
+## Incidents
+
+* Create and display new regional boundaries maps. 
+
+  *(est: small)*
+
+  (Note: Map boundaries were maintained in a Google Fusion table, and
+   all we did was go and reference that table.  We can just get those
+   boundaries from our own team, exported from ARC-GIS, and display
+   them.  The only reason boundaries went away in the first place is
+   that the Google Fusion table went away.)
+
+* For "Recent Incidents", display the street name between the city and incident number.  
+
+  ([#143](https://github.com/redcross/arcdata/issues/143), [#208](https://github.com/redcross/arcdata/issues/208)) 
+
+  *(est: tiny)*
+
+* After clicking "Submit Incident Report", bypass the "Currently Open Incidents" page and go directly to the "Create Incident" page.
+
+  ([#198](https://github.com/redcross/arcdata/issues/198), [#209](https://github.com/redcross/arcdata/issues/209)) 
+
+  *(est: small)*
+
+* Paginate the "Currently Open Incidents" page
+
+  ([#223](https://github.com/redcross/arcdata/issues/223)) 
+
+  *(est: small)*
+
+* Create a link to access the "Currently Open Incidents" page (see below).
+
+  ([#199](https://github.com/redcross/arcdata/issues/199)) 
+
+  *(est: tiny)*
+
+* Fix the "Current Activity..." link.
+
+  ([#224](https://github.com/redcross/arcdata/issues/224)) 
+
+  *(est: tiny)*
+
+  (`incidents/CHAPTER_SHORTNAME/incident/activity`)
+
+* Change "Submit Incident Report" button to "Submit Incident Report: Manually".
+  (That's the unscripted version.)
+
+  Add "Submit Incident Report: Dispatch Console" button.
+
+  (That's the scripted version.)
+
+  *(est: tiny)*
+
+* Create a way for closing open incident reports listed on the "Currently Open Incidents" page without having to complete all mandatory fields.
+
+  ([#201](https://github.com/redcross/arcdata/issues/201)) 
+
+  *(est: medium)*
+
+  (`incidents/CHAPTER_SHORTNAME/incident/needs_reports`)
+
+* Allow up to 20 flex responders to be listed on the responder console.
+
+  ([#128](https://github.com/redcross/arcdata/issues/128)) 
+
+  *(est: tiny)*
+
+* Permit resending of recruitment messages from the Responder Console and individual messaging to unassigned responders.
+
+  ([#140](https://github.com/redcross/arcdata/issues/140)) 
+
+  *(est: medium)*
+
+* In the Responder Console, increase the size of the Recruitment message window so that the full message can be seen and edited.
+
+  ([#141](https://github.com/redcross/arcdata/issues/141)) 
+
+  *(est: tiny)*
+
+## Dispatch Console
+
+* Change the "NorCen Dispatch Console" homepage link so that users bypass the "NorCen Dispatch DAT Incidents" and "Disaster Dispatch/New Incident" page and land on the "Dispatch New Incident" page where they can immediately start creating a new incident.
+
+  ([#209](https://github.com/redcross/arcdata/issues/209)) 
+
+  *(est: small)*
+
+* On the "Disaster Dispatch" page accessed via clicking the "NorCen Dispatch Console" homepage button and then the "Dispatch Console" button, create a way to de-list or close the incidents listed under the "Dispatching Incidents" heading.
+
+  ([#211](https://github.com/redcross/arcdata/issues/211)) 
+
+  *(est: large)*
+
+* On the page presented after a new incident is created using the "NorCen Dispatch Console", modify text.
+
+  ([#212](https://github.com/redcross/arcdata/issues/212)) 
+
+  *(est: tiny)*
+
+## Third-Party Call Centers
+
+DirectLine is a third-party call center currently dispatching
+incidents for the Cascades, Gold Country and Northern California
+Coastal Regions.
+
+* Add the Idaho-Montana and Minnesota-Dakotas Regions to DirectLine.
+
+  *(est: tiny)*
+
+* Ensure compatibility between DCSOps and DirectLine systems for all using Regions: 1. DCSOps schedule exports; 2. DirectLine-triggered incident report creation and notifications.
+
+  *(est: small)*
+
+# FY 21 change list
+
+## System
+
+* Update Rails to to the latest viable version.
+
+  (related to [#157](https://github.com/redcross/arcdata/issues/157)) 
+
+  *(est: large)*
+
+* Update third-party upstream open source code dependencies (e.g., Bootstrap, Font Awesome) to the latest viable version, both for behavioral reasons and to strengthen the application's security profile.
+
+  *(est: medium)*
+
+* Move application code to the `redcross/dcsops` repository on GitHub.
+
+  *(est: small)*
+
+## Incidents
+
+* Create a "Response Status" field separate from "Incident Types".  (Not related to the Heroku upgrade, but should be included in this phase of work because it is causing issues in the system today.)
+
+  ([#205](https://github.com/redcross/arcdata/issues/205)) 
+
+  *(est: medium)*
+
+## System
+
+* Change the transactional e-mail provider from Postmark to SendGrid.
+
+  ([#213](https://github.com/redcross/arcdata/issues/213)) 
+
+  *(est: small)*
+
+## Contact Info
+
+* On the "Contact Info" button, add the phrase "Text messaging not enabled" to encourage volunteers to set their mobile phone preferences.
+
+  ([#189](https://github.com/redcross/arcdata/issues/189)) 
+
+  *(est: small)*
+
+* Move "Contact Settings" up under "Contact Info" to increase visibility.
+
+  ([#190](https://github.com/redcross/arcdata/issues/190)) 
+
+  *(est: tiny)*
+
+* Change wording of "Contact Settings" message.
+
+  ([#191](https://github.com/redcross/arcdata/issues/191)) 
+
+  *(est: tiny)*
+
+## DAT Scheduling
+
+* Add a "Shift Notes" link (`https://www.dcsops.org/scheduler/shift_notes`) to the "DAT Scheduling" page.
+
+  ([#207](https://github.com/redcross/arcdata/issues/207)) 
+
+  *(est: tiny)*
+
+* DAT Scheduling (main page)
+
+  - Update "Welcome" language.
+
+    ([#186](https://github.com/redcross/arcdata/issues/186)) 
+
+    *(est: tiny)*
+
+  - Remove Spreadsheet links.
+
+    ([#187](https://github.com/redcross/arcdata/issues/187)) 
+
+    *(est: tiny)*
+
+  - Fix malfunctioning "Show Roster" hyperlink.
+
+    ([#148](https://github.com/redcross/arcdata/issues/148)) 
+
+    *(est: medium)*
+
+  - Next to "Current On-Call Team", enlarge the "See all" link to the size of the adjacent text and make boldface.
+
+    ([#192](https://github.com/redcross/arcdata/issues/192)) 
+
+    *(est: tiny)*
+
+  - On the page accessed by clicking on the "See all" link, delete "On Call Schedule", the days, months, dates and time block.
+
+    ([#193](https://github.com/redcross/arcdata/issues/193)) 
+
+    *(est: tiny)*
+
+  - Under "Current On-Call Team", delete the days, months, dates and time blocks.
+
+    ([#194](https://github.com/redcross/arcdata/issues/194)) 
+
+    *(est: tiny)*
+
+  - Move "Available Shift Swaps", up under "Your flex availability".
+
+    ([#195](https://github.com/redcross/arcdata/issues/195)) 
+
+    *(est: tiny)*
+
+  - Move "Your Recent Responses" up under "Available Shift Swaps".
+
+    ([#196](https://github.com/redcross/arcdata/issues/196)) 
+
+    *(est: tiny)*
+
+## Incidents
+
+* In Incident Details, make changes to the "Damage Assessment" section to reflect the Red Cross' current Direct Client Assistance (DCA) model.
+
+  ([#173](https://github.com/redcross/arcdata/issues/173)) 
+
+  *(est: medium)*
+
+* For attachments, increase the file size capacity.
+
+  ([#204](https://github.com/redcross/arcdata/issues/204)) 
+
+  *(est: small)*
+
+## Administrative Console
+
+* Calculate time spent responding for each responder and export the result to Volunteer Connection. 
+
+  ([#215](https://github.com/redcross/arcdata/issues/215))
+
+  *(est: No estimate, because this work will probably just be done as part of issue [#215](https://github.com/redcross/arcdata/issues/215)*, as described in the FY20 SOW.)
+
+## Incidents
+
+* In the incident Timeline, increase the font size of entry labels and the space between entries to improve readability.
+
+  ([#203](https://github.com/redcross/arcdata/issues/203)) 
+
+  *(est: tiny)*
