@@ -245,7 +245,7 @@ Coastal Regions.
 
 * Update Rails to to the latest viable version.
 
-  (related to [#157](https://github.com/redcross/arcdata/issues/157)) 
+  ([#126](https://github.com/redcross/arcdata/issues/126), and see also [#157](https://github.com/redcross/arcdata/issues/157))
 
   *(est: large)*
 

@@ -1,3 +1,52 @@
+## [2020-05-26] ARC/OTS second regular check-in meeting.
+
+* Karl clarified that the period beyond June 11th in the [Work
+  Plan](Work-Plan) will be filled in with more detail before we get
+  there.
+
+* Karl has updated the [Work Plan](Work-Plan) to list the "Rails
+  upgrade" item as [issue
+  #126](https://github.com/redcross/arcdata/issues/126) (as well as
+  being related to issue
+  [#157](https://github.com/redcross/arcdata/issues/157)).
+
+* Jim mentioned that we'll have a flag day on which DCSOps does its
+  switchover to the new Volunteer Connection all at once.  
+
+  There will be an interim period, likely lasting about a week, during
+  which DCSOps doesn't do its regular data pulls from VC because VC
+  will be on the new One Red Cross while DCSOps isn't yet.  That's
+  okay: DCSOps will still continue working with data it had as of its
+  most recent synchronization with VC, and region administrators have
+  been apprised of this.  Basically, DCSOps will temporarily still
+  have an "old view" of the world during this brief interim period.
+
+* Discussion of various procurement/budgeting/invoicing matters:
+
+  - Send FY20 invoices on June 1, June 15, and appx June 30 (the main
+    thing is, make sure they're all sent in June).
+
+  - In each invoice, explain which SOW items it covers.
+
+  - For FY21 work that is undertaken early, indicate that in the
+    invoice.  There's no need to attach a dollar amount to it; just
+    call it out so that we can keep track of early FY21 progress.
+
+  - Darlene will check with Ahmed regarding when OTS should send the
+    most recent (new) DCSOps monthly hosting service invoices.
+
+  - Darlene will check with Ahmed regarding the FY21 DCSOps hosting
+    service agreement.  (Ahmed is working with OGC to set up an MSA.)
+
+  - Jim and Karl will determine the monthly costs for DCSOps in FY21.
+    Those costs will be similar to the costs in FY20 and previous
+    years, but there may be some minor changes due to new use of
+    Sendgrid, the data intelligence/analysis service Jim uses (whose
+    name Karl forgot, but Jim can remind him and then he can update
+    this part of the notes), and possibly greater log storage costs at
+    Papertrail, though Karl is looking into that to see if it's
+    necessary.
+
 ## [2020-05-25] Frank/Karl discuss test suite status, roles/positions, etc.
 
 Test coverage is far from complete right now.  The incidents code has
