@@ -1,3 +1,25 @@
+# High-Level Plan of Work
+
+* **May 11 - May 25**: Improve test coverage.  This serves two purposes: it
+  makes future changes less risky (because that's what increased test
+  coverage does), and it also helps us learn all corners of the code
+  base.
+
+* **May 26 - appx June 5**: Complete Rails upgrade
+  ([#126](https://github.com/redcross/arcdata/issues/126)), as
+  prerequisite for just about everything else we are doing.
+
+* **June 6 - June 10**: Update entity names and relationships
+  throughout the application
+  ([#185](https://github.com/redcross/arcdata/issues/185)).
+
+* **June 11 - June 30**: Do everything else in the FY20 change list.
+  The order of events in this phase will be determined based on what
+  we've learned from the previous steps; watch this space for more.
+
+All dates are in 2020; all dates are estimates.  See the [Meeting
+Notes](Meeting-Notes) page for a detailed look at status and progress.
+
 # Summary of "One Red Cross" geographic changes affecting DCSOps
 
 * Cascades:
