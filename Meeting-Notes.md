@@ -4,8 +4,8 @@
   Plan](Work-Plan) will be filled in with more detail before we get
   there.
 
-* Karl has updated the [Work Plan](Work-Plan) to list the "Rails
-  upgrade" item as [issue
+* Karl has updated the [Work Plan](Work-Plan) to indicate that the
+  "Rails upgrade" item is [issue
   #126](https://github.com/redcross/arcdata/issues/126) (as well as
   being related to issue
   [#157](https://github.com/redcross/arcdata/issues/157)).
