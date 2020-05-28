@@ -1,3 +1,66 @@
+## [2020-05-28] Jim/Karl meeting re upcoming DCSOps costs, etc.
+
+We expect future costs to be roughly the same as current costs:
+ 
+- Heroku (app dynos plus add-on services): appx $160/month
+- Outbound email (PostmarkApp now, Sendgrid later): appx $80/month
+- Twilio text messaging API: appx $50/month
+- DNSimple (domain registration and related services): appx $30/month
+
+Some of those DNSimple costs (the $27/month they charge for "domain
+professional services" may be unnecessary; Jim is going to look into
+that).
+
+We don't expect the PostMark -> SendGrid transition to affect the cost
+much.  (SendGrid is part of Twilio; Jim has spoken with executives
+there about this transition.)
+   
+We'd had some concern that we might need to start paying for
+Papertrail, but further investigation showed that the log-limit
+excession was a temporary event and that normally we stay below 65 MB.
+Frank and Karl turned on flood protection, and we could turn on log
+entry filtering too if we ever need to (but we probably won't need
+to).
+
+### Dashboard and data access
+
+Regarding SiSense (formerly Periscope), the BI/dashboard service
+through which Jim extracts data reports: 
+
+At first it was free (the original developer, John, did a logo access
+trade, though that wasn't officially approved and ended quickly).
+Then it was $100/year, which was basically them being nice to the
+American Red Cross.  But they eventually wanted the full price, which
+is *much* higher: $2k/month.  This is comparable to competitors like,
+say, Tableau Server, which is $25k/year.
+
+Really, Jim just needs a tool by which he can get incident data easily
+out of DCSOps.  As a bonus, if it were a tool that other authorized
+people could use, that would be great.  Best solution is just for the
+Search Results page (e.g., https://dcsops.org/incidents/cni/incidents
+for CNI, etc) to have a "Download Data" button (that appears only for
+properly authorized users) that just downloads a CSV file.
+
+OTS will come up with a quote for this, making sure to include the
+various filtering features and other unforseen things that Jim and the
+region administrators will undoubtedly think of.  Bonus: this would
+enable authorized people other than Jim to get data out of DCSOps.
+
+### Planning the VC/DCSOps switchover
+
+On or about July 13th, we'll stop the doing imports from VC to DCSOps.
+Then all the regions do all their reconfiguring, and then we turn on
+the (newly re-aligned) DCSOps and it starts doing imports, and we
+watch carefully and make sure it all goes right.
+
+Since Fiscal Year starts July 1, though, we need to make sure that
+incident data captured from July 1 -> July 20th (or whenever we turn
+it back on), we see that incident data in its correct new places.
+Also, ability to front-load schedules for, say, the first 72 hours.
+
+Karl will send an email to Frank and Jim to request that they start
+the technical conversation about this.
+
 ## [2020-05-26] ARC/OTS second regular check-in meeting.
 
 * Karl clarified that the period beyond June 11th in the [Work
