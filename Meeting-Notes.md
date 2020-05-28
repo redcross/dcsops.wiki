@@ -58,8 +58,9 @@ incident data captured from July 1 -> July 20th (or whenever we turn
 it back on), we see that incident data in its correct new places.
 Also, ability to front-load schedules for, say, the first 72 hours.
 
-Karl will send an email to Frank and Jim to request that they start
-the technical conversation about this.
+Karl has sent an 
+[email to Jim and Frank](https://groups.google.com/forum/#!topic/dcsops-dev/McaRN1LB49E)
+to request that they start the technical conversation about this.
 
 ## [2020-05-26] ARC/OTS second regular check-in meeting.
 
