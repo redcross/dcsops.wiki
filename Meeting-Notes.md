@@ -1,3 +1,31 @@
+## [2020-05-30 2pm] Frank/Karl check in on Rails upgrade, recent production errors, etc.
+
+DCSOps is currently on Rails 4.1 and uses the now-obsolete
+[Squeel](https://github.com/activerecord-hackery/squeel) for query
+generation.  Squeel is no longer maintained and only works up to Rails
+4.x.  Its successor is
+[BabySqueel](https://github.com/rzane/baby_squeel), which does work
+with modern Rails 6.x, but it's not a drop-in replacement -- you have
+to [migrate your code from Squeel syntax to BabySqueel
+syntax](https://github.com/rzane/baby_squeel/wiki/Migrating-from-Squeel),
+which is doable but certainly not trivial.
+
+Given that this was the very first Rails 4->6 issue Frank ran into, he
+wanted to know how worried we should be, and whether or how much he
+should time-box the upgrade to 6.  We discussed it and Karl concluded
+that this is probably one of the harder issues in the upgrade and that
+Frank just happened to run into first.  Frank will continue with the
+upgrade to 6 (and thus with the Squeel->BabySqueel transition).  We
+will check in about the overall upgrade on the morning of Friday, June
+5th.
+
+Regarding the recent "critical memory errors" that have been happening
+on the production box, Karl will download the logs to bigdata, to make
+it convenient for Frank to dive in and look at them as soon as he can.
+Karl will also take a look at them.  (Also, Karl didn't mention this
+in the meeting, but he's going to sign up for Heroku alerts, as Jim
+already has.)
+
 ## [2020-05-28] Jim/Karl meeting re upcoming DCSOps costs, etc.
 
 We expect future costs to be roughly the same as current costs:
