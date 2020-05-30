@@ -20,11 +20,12 @@ will check in about the overall upgrade on the morning of Friday, June
 5th.
 
 Regarding the recent "critical memory errors" that have been happening
-on the production box, Karl will download the logs to bigdata, to make
-it convenient for Frank to dive in and look at them as soon as he can.
-Karl will also take a look at them.  (Also, Karl didn't mention this
-in the meeting, but he's going to sign up for Heroku alerts, as Jim
-already has.)
+on the production box, Karl will download the logs to bigdata (note:
+this is now done, in bigdata:r80), to make it convenient for Frank to
+dive in and look at them as soon as he can.  Karl will also take a
+look at them.  Also, Karl didn't mention this in the meeting, but he's
+going to sign up for Heroku alerts, as Jim already has.  (Also done,
+at 5:54pm CT.)
 
 ## [2020-05-28] Jim/Karl meeting re upcoming DCSOps costs, etc.
 
