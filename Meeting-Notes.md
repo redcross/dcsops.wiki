@@ -1,4 +1,4 @@
-## 2020-06-01 ARC/OTS third regular check-in meeting.
+## 2020-06-01 3pm: ARC/OTS third regular check-in meeting.
 
 - Karl will send the first invoice to the official IT procurement
   address, CC'ing Ahmed, Darlene, Steven, and Latish.
@@ -22,7 +22,7 @@
   invoices may get rolled into the MSA.  Meanwhile Rod is checking
   about past invoices.
 
-## [2020-05-30 2pm] Frank/Karl check in on Rails upgrade, recent production errors, etc.
+## 2020-05-30 2pm: Frank/Karl check in on Rails upgrade, recent production errors, etc.
 
 DCSOps is currently on Rails 4.1 and uses the now-obsolete
 [Squeel](https://github.com/activerecord-hackery/squeel) for query
@@ -51,7 +51,7 @@ look at them.  Also, Karl didn't mention this in the meeting, but he's
 going to sign up for Heroku alerts, as Jim already has.  (Also done,
 at 5:54pm CT.)
 
-## [2020-05-28] Jim/Karl meeting re upcoming DCSOps costs, etc.
+## 2020-05-28: Jim/Karl meeting re upcoming DCSOps costs, etc.
 
 We expect future costs to be roughly the same as current costs:
  
@@ -115,7 +115,7 @@ Karl has sent an
 [email to Jim and Frank](https://groups.google.com/forum/#!topic/dcsops-dev/McaRN1LB49E)
 to request that they start the technical conversation about this.
 
-## [2020-05-26] ARC/OTS second regular check-in meeting.
+## 2020-05-26: ARC/OTS second regular check-in meeting.
 
 * Karl clarified that the period beyond June 11th in the [Work
   Plan](Work-Plan) will be filled in with more detail before we get
@@ -164,7 +164,7 @@ to request that they start the technical conversation about this.
     Papertrail, though Karl is looking into that to see if it's
     necessary.
 
-## [2020-05-25] Frank/Karl discuss test suite status, roles/positions, etc.
+## 2020-05-25: Frank/Karl discuss test suite status, roles/positions, etc.
 
 Test coverage is far from complete right now.  The incidents code has
 *some* coverage via feature tests; the scheduling code has basically
@@ -199,7 +199,7 @@ been about learning, so it's been serving a double purpose.  It will
 continue to help with learning, but less and less so as we understand
 more and more.
 
-## [2020-05-11] Frank/Karl kickoff meeting about One Red Cross realignment.
+## 2020-05-11: Frank/Karl kickoff meeting about One Red Cross realignment.
 
 - Frank to start on [#126](https://github.com/redcross/arcdata/issues/126) (Rails upgrade).
   Will upgrade to latest Rails as of today.  Also will clean up related issues
