@@ -1,3 +1,27 @@
+## 2020-06-01 ARC/OTS third regular check-in meeting.
+
+- Karl will send the first invoice to the official IT procurement
+  address, CC'ing Ahmed, Darlene, Steven, and Latish.
+
+- Karl to discuss PowerBI and data dashboards with Jim, estimate costs
+  of the various options.
+
+  (Some of this has now happened, after this check-in meeting.  Frank
+  talked to Jim at 5pm CT today and raised this topic at Karl's
+  request.  Then later Frank and Karl estimated the various options.
+  Karl will discuss further with Jim, but can give the estimates at
+  the next meeting.)
+
+- We discussed current status, which is mainly the Rails upgrade.
+  It's ugly, but only to the expected degree, and things are on track.
+  (Also: I can't believe I just unintentially used the expression "on
+  track" in referring to an upgrade of software named "Rails".)
+
+- MSA: Darlene and Ahmed talked, and now Ahmed is circling back with
+  OGC and Risk Management.  Note that pending and future hosting
+  invoices may get rolled into the MSA.  Meanwhile Rod is checking
+  about past invoices.
+
 ## [2020-05-30 2pm] Frank/Karl check in on Rails upgrade, recent production errors, etc.
 
 DCSOps is currently on Rails 4.1 and uses the now-obsolete
