@@ -1,3 +1,19 @@
+## 2020-06-02 4pm: Frank/Karl discussion about Rails upgrade progress.
+
+TL;DR: Deferred maintenance sucks.  This upgrade is a major slog-fest,
+due to heterogeneity of dependency outdatedness.  Many things don't
+have obvious drop-in replacements in Rails 6; research and rewriting
+would be required.
+
+None of the work he's doing will be wasted, and the upgrade will get
+completed one way or another, but we *may* need to finish it after the
+One Red Cross realignment instead of before.  This is an acceptable
+scenario, especially given Heroku's delaying of their `cedar-14`
+deadline, but it wouldn't be our first choice.
+
+For now, Frank will continue on the time-boxed path he's on, and we'll
+see how it looks in a few days.
+
 ## 2020-06-01 3pm: ARC/OTS third regular check-in meeting.
 
 - Karl will send the first invoice to the official IT procurement
