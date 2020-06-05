@@ -1,3 +1,11 @@
+## 2020-06-04: Todd/Frank meeting re Rails upgrade, etc.
+
+Frank Duncan and Todd Eichel met and discussed the upgrade.
+Everything's good so far, however Todd says there is some question as
+to whether we even *can* upgrade all the way to Rails 6.x and that we
+might have to go only to 5.x.  We don't know for sure yet.  Frank and
+Todd will check in early next week; we'll know more soon.
+
 ## 2020-06-02 4pm: Frank/Karl discussion about Rails upgrade progress.
 
 TL;DR: Deferred maintenance sucks.  This upgrade is a major slog-fest,
