@@ -1,21 +1,29 @@
 ## 2020-06-08 3pm: ARC/OTS fourth regular check-in meeting.
 
-Agenda:
-
-* Production instance memory usage, and investigation thereof.
+Attendees: Darlene, Steve, Ahmed, Karl.
 
 * Todd Eichel is now working on the Rails upgrade 
   ([issue #126](https://github.com/redcross/arcdata/issues/126)).
   There is a possibility that we go to 5.x instead of 6.x.
 
+  Explained about how the main issue is one of deferred maintenance:
+  that some Ruby gems (third-party open source code libraries) were
+  written for Rails 4.x but that since then the community has moved on
+  to some other replacement gem, and the old one does not work in
+  Rails 6 or (in some cases) even in Rails 5.  This is mostly what
+  Todd is wrestling with.
+
 * Realignment work proper (with Frank Duncan) starts this week:
   ([issue #185](https://github.com/redcross/arcdata/issues/185)).
 
+* Frank is also investigating the production instance memory usage
+  issues.
+
 * Regarding CSV downloads and data dashboards (BI dashboards)
 
-  (ref:f0b64ca7) Three possibilities:
+  Three possibilities:
 
-  1) just make a button that does the right query and downloads
+  1) Just make a button that does the right query and downloads
      everything that SiSense needs is easy & a small project.
 
   2) Figuring out what PowerBI would need, and supplying it, would be
@@ -24,20 +32,20 @@ Agenda:
   3) Stretch goal: offer schedule dumps in CSV form.  This is on "the
      small side of medium".
 
-* MSA fully signed.
+  TODO: (ref:f0b64ca7) Karl to send email with quotes for above.
 
-* Sent first invoice, CC'ing Ahmed, Darlene, Steven, and Latish.
+* MSA is now fully signed.
 
-  Is the invoicing address about to change, though?  I've been getting
-  auto-replies that say the following:
+* Sent first invoice, which has already been approved.
 
-  ```
-  Thank you for your email. The IT Procurement Mailbox has been
-  replaced with APCoupa APCoupa (_AT_) redcross.org. All items
-  received by the IT Procurement Mailbox prior to July 31st will be
-  forwarded. If you have sent your invoice or request after July 31,
-  2020 please resend to APCoupa (_AT_) redcross.org.
-  ```
+  Note that the invoicing address has now changed to 
+  `APCoupa (_AT_) redcross.org`. 
+
+* How to handle pending hosting/support invoices.
+
+  TODO: Karl to send latest DCSOps SOW to Ahmed.  We'll review it,
+  modify as needed, and then put it under the new MSA.  Once that's
+  done the pending invoices can be sent.
 
 ## 2020-06-08 11am: Frank/Karl check-in.
 
