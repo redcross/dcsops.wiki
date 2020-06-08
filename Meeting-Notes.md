@@ -43,9 +43,18 @@ Attendees: Darlene, Steve, Ahmed, Karl.
 
 * How to handle pending hosting/support invoices.
 
-  TODO: Karl to send latest DCSOps SOW to Ahmed.  We'll review it,
-  modify as needed, and then put it under the new MSA.  Once that's
-  done the pending invoices can be sent.
+  Karl sent the latest DCSOps SOW to Ahmed:
+
+  ```
+  From: Karl Fogel
+  To: Ahmed El-Aref, Darlene Johnson
+  Subject: DCSOps maintenance (hosting/support) SOW.
+  Date: Mon, 08 Jun 2020 15:50:12 -0500
+  Message-ID: <87eeqp470b.fsf@red-bean.com>
+  ```
+
+  We'll review and modify as needed, then put it under the new MSA.
+  Once that's done, the pending invoices can be sent.
 
 ## 2020-06-08 11am: Frank/Karl check-in.
 
