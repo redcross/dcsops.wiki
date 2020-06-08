@@ -32,7 +32,16 @@ Attendees: Darlene, Steve, Ahmed, Karl.
   3) Stretch goal: offer schedule dumps in CSV form.  This is on "the
      small side of medium".
 
-  Karl to send email with quotes for above (done: ref:f0b64ca7).
+  After the meeting, Karl sent an email with quotes for above
+  (ref:f0b64ca7):
+
+  ```
+  From: Karl Fogel
+  To: Ahmed El-Aref, Darlene Johnson, Steven Meissner
+  Subject: Notes and quotes.
+  Date: Mon, 08 Jun 2020 15:34:11 -0500
+  Message-ID: <87v9k147r0.fsf@red-bean.com>
+  ```
 
 * MSA is now fully signed.
 
