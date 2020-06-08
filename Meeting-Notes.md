@@ -1,3 +1,48 @@
+## 2020-06-08 3pm: ARC/OTS fourth regular check-in meeting.
+
+Agenda:
+
+* Production instance memory usage, and investigation thereof.
+
+* Todd Eichel is now working on the Rails upgrade 
+  ([issue #126](https://github.com/redcross/arcdata/issues/126)).
+  There is a possibility that we go to 5.x instead of 6.x.
+
+* Realignment work proper (with Frank Duncan) starts this week:
+  ([issue #185](https://github.com/redcross/arcdata/issues/185)).
+
+* Regarding CSV downloads and data dashboards (BI dashboards)
+
+  (ref:f0b64ca7) Three possibilities:
+
+  1) just make a button that does the right query and downloads
+     everything that SiSense needs is easy & a small project.
+
+  2) Figuring out what PowerBI would need, and supplying it, would be
+     more of a medium project.
+
+  3) Stretch goal: offer schedule dumps in CSV form.  This is on "the
+     small side of medium".
+
+* MSA fully signed.
+
+* Sent first invoice, CC'ing Ahmed, Darlene, Steven, and Latish.
+
+## 2020-06-08 11am: Frank/Karl check-in.
+
+Re production instance errors: Frank is digging in to the logs.  Goal
+is just to get to a plan for code upgrades that will go out with our
+next deployment: e.g., if there's additional debugging information
+that we'd like to have in the logs so that next time we can diagnose
+more quickly, then this is our chance to learn what that information
+is and make sure it gets logged.
+
+After that, the actual realignment changes begin 
+([issue #185](https://github.com/redcross/arcdata/issues/185)).
+
+We also recapped the CSV downloads and data dashboards discussion
+(ref:f0b64ca7).
+
 ## 2020-06-04: Todd/Frank meeting re Rails upgrade, etc.
 
 Frank Duncan and Todd Eichel met and discussed the upgrade.
