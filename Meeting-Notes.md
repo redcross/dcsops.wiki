@@ -32,7 +32,7 @@ Attendees: Darlene, Steve, Ahmed, Karl.
   3) Stretch goal: offer schedule dumps in CSV form.  This is on "the
      small side of medium".
 
-  TODO: (ref:f0b64ca7) Karl to send email with quotes for above.
+  Karl to send email with quotes for above (done: ref:f0b64ca7).
 
 * MSA is now fully signed.
 
