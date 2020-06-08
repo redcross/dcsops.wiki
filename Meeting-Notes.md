@@ -28,6 +28,17 @@ Agenda:
 
 * Sent first invoice, CC'ing Ahmed, Darlene, Steven, and Latish.
 
+  Is the invoicing address about to change, though?  I've been getting
+  auto-replies that say the following:
+
+  ```
+  Thank you for your email. The IT Procurement Mailbox has been
+  replaced with APCoupa APCoupa (_AT_) redcross.org. All items
+  received by the IT Procurement Mailbox prior to July 31st will be
+  forwarded. If you have sent your invoice or request after July 31,
+  2020 please resend to APCoupa (_AT_) redcross.org.
+  ```
+
 ## 2020-06-08 11am: Frank/Karl check-in.
 
 Re production instance errors: Frank is digging in to the logs.  Goal
