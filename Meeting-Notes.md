@@ -1,3 +1,82 @@
+## 2020-06-09 4pm: Jim/Frank/Karl discuss realignment and position handling
+
+A VC personnel record comes in carrying the position name and the name
+of the response territory (e.g., "DAT Supervisor - Greater Chicago".
+For the ones that match -- i.e., that DCSOps knows about -- DCSOps
+parses out the position and the geography.  (Interestingly, it uses
+regexps right now for this, instead of doing some kind of table-based
+match.)
+
+DCSOps's semantics in this process are a little buggy right now.  Say
+someone's personnel data comes carrying two such records: "DAT
+Supervisor - Greater Chicago" and "Admin - Southern Illinois".  Right
+now, they would become *both* a DAT Supervisor *and* an Admin, in both
+locations.  This is not what should happen.
+
+We're going to fix this as part of the overall realignment effort by
+doing a table-based match, and by providing an administrative UI so a
+DCSOps administrator can manipulate the information.  Since there are
+three variables to control, and only two dimensions available on the
+screen, the UI for this needs to be thought through carefully.  Jim
+will sketch out designs for a UI, Frank will give feedback, and we'll
+iterate until we know what UI to implement.
+
+## 2020-06-09 3:50pm: Jim/Frank/Karl discuss recent request timeouts
+
+Looks like our outages are the result of attacks that take advantage
+of vulnerabilities in our ancient 4.x version of Rails.  Each attack
+seems to come from a single IP address (i.e., DoS but not DDoS).
+
+Frank will turn on 
+[Expedited WAF](https://devcenter.heroku.com/articles/expeditedwaf) 
+(see [add-on page](https://elements.heroku.com/addons/expeditedwaf))
+on Heroku.  It's only $75/month.  We don't know if we'll need to keep
+it on after the Rails upgrade, since the upgrade may remove the DoS
+vulnerability, but we'll figure that out later.
+
+## 2020-06-09 3pm: Jim/Diana/Frank/Karl discuss Volunteer Connection data download
+
+The DCSOps [query
+tool](https://github.com/redcross/arcdata/blob/master/lib/vc/query_tool.rb#L71)
+does a kind of screen-scrapy thing to get volunteer information from
+Volunteer Connection: DCSOps virtually presses the "Excel" download
+button, basically.
+
+It used to be that each region had a dedicated VC login for this, and
+there are three different queries, so we were running 3x9=27 queries.
+But the problem was that sometimes a region admin would shut down the
+account, not realizing that DCSOps needed it, and then we'd have to
+scramble and get it reinstated, which involves phone calls and
+whatnot.  So we switched to doing each of the three queries for all
+the regions at once.
+
+The problem with that is that the first of those all-regions queries
+is too large.  It's a burden on VC.  We're pulling all the regions at
+once, so that's 37,000 records in the first query.  VC's feels the
+load on it transaction table.  Diana has asked that DCSOps please stop
+melting the VC service :-).
+
+During the call, Frank found the code path by which we get data from
+VC import.  (Note: We looked in the [Heroku
+Scheduler](https://dashboard.heroku.com/apps/arcdata/scheduler) to see
+when this job gets run, but we didn't find it in there at all.  So
+when/how is the cron being run?  Karl thinks Frank found the answer to
+that question, but Karl didn't catch it, so he's putting this
+parenthetical aside here in the hope that Frank may some day see it
+and replace it with the answer.)
+
+Here's what we will propose to Diana et al:
+
+Let's have a single admin-level account in VC that has permissions to
+do whatever queries it needs to do.  We will use that account to do
+smaller queries (say, one per region).  To do that, we'll have to add
+a new query parameter to specify which region/chapter we're asking
+about, since VC will no longer be able determine that from the
+identity of the account making the request.
+
+Jim will draft the plan and email it to Frank and Karl for review.
+Then Jim will send the approved plan to Diana, Frank, and Karl.
+
 ## 2020-06-08 3pm: ARC/OTS fourth regular check-in meeting.
 
 Attendees: Darlene, Steve, Ahmed, Karl.
