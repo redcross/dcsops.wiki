@@ -1,3 +1,20 @@
+## 2020-06-09 5:30pm: Frank/Todd discuss Rails upgrade strategy
+
+Completed audit of gem dependencies. While many support Ruby 2.7, almost all
+support 2.6 so we should pick the latest patch version of that series. It is
+well-supported by Rails and Heroku and should be for a while.
+
+There's a similar story in terms of Rails version support (many support 6, but
+several only go up to 5). Since typical strategy for a large upgrade is to step
+through each version separately anyway, the plan of action is to take the Rails
+version to 5 and update all gems that require minimal code changes.
+
+Since Rails 5 is a half-measure, the goal would be to avoid investing
+significant time in any Rails 5-specific changes (the largest one being
+`squeel` (Rails 4) to `baby_squeel` (Rails 5)), where it might make sense to
+take another direction (convert to ActiveRecord-based queries) that positions
+us for an immediate Rails 6 upgrade.
+
 ## 2020-06-09 4pm: Jim/Frank/Karl discuss realignment and position handling
 
 A VC personnel record comes in carrying the position name and the name
