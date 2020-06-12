@@ -1,3 +1,57 @@
+## 2020-06-11 3pm CT: Frank/Karl sync-up
+
+*Decision*: We will enable 
+[Expedited WAF](https://devcenter.heroku.com/articles/expeditedwaf),
+as discussed on 2020-06-09, but since it involves a DNS change, we'll
+do it after Frank gets to Colorado, i.e., after tomorrow (Friday).
+
+Progress on [issue
+185](https://github.com/redcross/arcdata/issues/185) is good.  We
+guess a June 18th completion date.  Karl has updated the
+[Work Plan](Work-Plan).
+
+Todd and Frank went through all the Ruby gems (see 2020-06-09 meeting
+notes).  Plan is to get to Rails 5, and then we'll see where we are.
+Rails upgrades are usually done step-wise anyway.  However, where we
+have to do gem-replacement work, we'll try to do it in a 6-compatible
+way, to make any later upgrade easier.
+
+The path they discussed in the 2020-06-09 4pm meeting won't work.
+When an incident arrives, it gets assigned to a response territory
+(RT) on the spot.  Response territories are a DAG; e.g., there's one
+for Chicago, another for Cook County, etc.  Each person has the
+ability to see certain response territories.  Translating their access
+rights to all the incidents that they can see is done at incident
+creation time, and we then cache the answer.
+
+While we wanted to convert this to a dynamic lookup, there are
+probably too many queries and they're too complex.  This isn't the way
+the system has been structured up till now.  Answering the question
+"fetch all the incidents pertinent to a given user" dynamically is not
+trivial unless you've pre-cached the answer.  So much of the FY20
+"Administrative Console" work in the [Work Plan](Work-Plan) is not
+going to happen the way we anticipated.  Instead, Jim will hand us a
+giant spreadsheet, which we'll convert to an idempotent, one-time,
+rebuild-the-cache script.  That script is pretty trivial: just loop
+over all incidents, running the same routine that gets run on incident
+creation).  This will be how most of the FY20 "Configuration" work in
+the [Work Plan](Work-Plan) happens.  See [this
+discussion](https://github.com/redcross/arcdata/issues/185#issuecomment-642779433)
+for more details.
+
+Karl will talk to Jim about creating that spreadsheet soon.
+
+Todd and Frank are both making extensive ("expansive and vast" in
+Frank's words) changes.  Some conflict resolution is inevitable, but
+Frank isn't worried about it and anticipates being the one to do it.
+
+Even after the 
+[issue 185](https://github.com/redcross/arcdata/issues/185) work is
+done, it may behoove us to not to deploy it until the realignment
+happens.  The reason to put it off until realignment day is that in
+both situations there's a possibility that things would break, and we
+would prefer them to only break once in the next few months.
+
 ## 2020-06-09 5:30pm: Frank/Todd discuss Rails upgrade strategy
 
 Completed audit of gem dependencies. While many support Ruby 2.7, almost all

@@ -13,7 +13,11 @@
   throughout the application
   ([#185](https://github.com/redcross/arcdata/issues/185)).
 
-* **June 11 - June 30**: Do everything else in the FY20 change list.
+* Get spreadsheets from Jim so we can convert them to scripts.
+
+* **June 17**: Completion of ([#185](https://github.com/redcross/arcdata/issues/185))
+
+* **June 18 - June 30**: Do everything else in the FY20 change list.
   The order of events in this phase will be determined based on what
   we've learned from the previous steps; watch this space for more.
 
