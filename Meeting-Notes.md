@@ -1,3 +1,55 @@
+## 2020-06-15 3pm CT: Frank/Karl sync-up
+
+* [Issue #185](https://github.com/redcross/arcdata/issues/185).
+
+  There are 5 main renames to do.  3 are done, the 4th one (which is
+  the hard one) is mostly done, and Frank and Jim had a conversation
+  to clear up some confusion about the 5th one.  The changes touch
+  about 80% of the source files.
+
+  Frank expects to be done and have the tests passing by tomorrow
+  morning.  There is still a chance of some random misbehaviors in the
+  application, because the rename of "counties" to "shift territories"
+  involved some guesswork: Frank had to infer when a county was really
+  a county and when it was really a shift territory.
+
+  The breakage might be things like someone who should have gotten a
+  text won't get a text.  Things should work for the most part; we
+  should just keep an eye out for odd behaviors.
+
+  There will be a staging environment where Red Cross can poke at
+  things first, before we deploy to production.
+
+* Rails upgrade ([issue #126](https://github.com/redcross/arcdata/issues/126)).
+
+  Todd aiming for Rails 5.2 first, with potential for a smooth
+  transition to Rails 6 later (maybe using the automated rails upgrade
+  helper).  That second upgrade is not strictly necessary; we will see
+  where we are once we get to 5.2.
+
+  We will move to Rails 4.2 with the next deployment push (i.e., of
+  the #185 changes).  Note that staging is already on Rails 4.2.  To
+  be more complete: `arcdata` is on machine stack `cedar-14` and
+  `arcdata-staging` is on `heroku-18` (which supports Ruby 4.2).
+
+* Deployment policy and branch management.
+
+  Frank took careful notes about this and will put them here.
+  Basically, we settled that the current `master` branch (which may
+  soon be renamed to `dev` or `main` or `trunk` or something like
+  that) is indeed a development branch, not a deployment branch, and
+  that we'll use other branches for stabilizing deployments to staging
+  and to production.
+
+  Actually, once Frank's notes are in, this should really be
+  documented in the project documentation proper, and Karl will make
+  sure that the information ends up there with a pointer from here.
+
+## 2020-06-15 3pm CT: Jim/Frank sync-up
+
+(Frank has notes on this and will put them here as soon as he gets a
+chance.)
+
 ## 2020-06-11 3pm CT: Frank/Karl sync-up
 
 *Decision*: We will enable 
