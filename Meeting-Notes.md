@@ -34,16 +34,27 @@
 
 * Deployment policy and branch management.
 
-  Frank took careful notes about this and will put them here.
-  Basically, we settled that the current `master` branch (which may
-  soon be renamed to `dev` or `main` or `trunk` or something like
-  that) is indeed a development branch, not a deployment branch, and
-  that we'll use other branches for stabilizing deployments to staging
-  and to production.
+  As noted in [CONTRIBUTING.md](https://github.com/redcross/arcdata/blob/master/CONTRIBUTING.md#branching-and-branch-names),
+  there are now branches for the different environments.
 
-  Actually, once Frank's notes are in, this should really be
-  documented in the project documentation proper, and Karl will make
-  sure that the information ends up there with a pointer from here.
+  The following actions are going to be taken soon-ish for those
+  environments:
+
+  * Create production branch
+  * Merge 4.2 branch into master
+  * Merge tests branch
+  * Create candidate-production branch on that sha
+  * Push candidate-production to heroku-staging
+  * Merge 185 into candidate production (after completion)
+  * Push candidate-production to heroku-staging
+  * Tell Jim that it's up and he can look at it
+  * Start work on feature branches
+    * If Jim is not actively testing, then merge small ones
+      into candidate-production and push to stagin
+    * Keep big ones out
+  * Merge changes from candidate-production into production
+    * Push to heroku production
+  * Repeat until all is done!
 
 ## 2020-06-15 3pm CT: Jim/Frank sync-up
 
