@@ -58,8 +58,39 @@
 
 ## 2020-06-15 3pm CT: Jim/Frank sync-up
 
-(Frank has notes on this and will put them here as soon as he gets a
-chance.)
+* Go ahead and go from role -> capability
+
+  This will eventually include renaming the current names that are more
+  role sounding (like "Region Admin") to capability sounding ('Administer Regions')
+  as that's how the code actually works.  This is going to be done by
+  Jim as part of the realignment.
+
+  Notification Roles are separate entites and don't need renaming.
+  As an aside, those are the collection of people who get notified
+  when some event occurs
+
+  Do change the Roster::RoleScope class, as that links the above
+  Role to some scoping
+
+* Question about scopes, how do they work?
+
+  Jim was unsure how scopes work, and asked Frank to look into it.
+  As an aside, Frank did and it turns out the different roles (capabilities)
+  have different scope meanings DEPENDING on what the capability is.
+
+  The scopes are just a list of numbers, and for capabilityes like
+  "county dat admin", the list of numbers link to Shift Territory ids that
+  that person can administer.  In the case of "dispatch console", the numbers
+  refer to the ids of `Incidents::Scopes` which are collections of regions
+  for which that person can do dispatch console things.
+
+* Questions about events
+
+  Jim was confused about how there are different event types, and then
+  different events, and how those actually link to something that dcsops
+  changes.  These are in the `Incidents::Events` section.
+
+  Frank has no idea how these work.
 
 ## 2020-06-11 3pm CT: Frank/Karl sync-up
 
