@@ -101,7 +101,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
   *(est: large)*
 
-* Change entity names throughout application to align with Red Cross nomenclature.  For example: "Chapter" -> "Region"; "Counties"+"Territories" -> "Response Areas"; "Roles" -> "Capabilities"; etc.
+* **In Staging** Change entity names throughout application to align with Red Cross nomenclature.  For example: "Chapter" -> "Region"; "Counties"+"Territories" -> "Response Areas"; "Roles" -> "Capabilities"; etc.
 
   ([#185](https://github.com/redcross/arcdata/issues/185)) 
 
