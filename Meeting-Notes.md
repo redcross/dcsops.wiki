@@ -12,7 +12,7 @@
   either.  Instead, that code has just been rewritten so that it is
   compatible with both Rails 5 and Rails 6.  In Todd's words, this
   "was more work, but better for the future".  All this involved
-  changes to both [arcdata](https://github.com/redcross/arcdata/)
+  changes to both [arcdata](https://github.com/redcross/arcdata/tree/126-rails-5)
   and to
   [arcdata_core](https://github.com/redcross/arcdata_core/tree/upgrade/rails-6).
 
@@ -92,9 +92,9 @@
 
 Attending: 
 
-  - Andy Evans
   - Ahmed El-Aref
   - Darlene Johnson
+  - Andy Evans
   - Steven Meissner
   - Jim McGowan
   - Karl Fogel
@@ -109,6 +109,13 @@ Notes:
   meeting](https://github.com/redcross/arcdata/wiki/Meeting-Notes#2020-06-18-1pm-et-franktoddkarl-technical-status-meeting)
   is that we expect to get to Rails 6.  This is even more important to
   do now that the DCSOps's service lifetime may be further extended.
+
+  Note that this ticket got [accidentally
+  closed](https://github.com/redcross/arcdata/issues/126#event-3458894064)
+  for an hour or so, due to an unexpected interaction between a commit
+  message and GitHub's controversial auto-close feature.  It's [now
+  open
+  again](https://github.com/redcross/arcdata/issues/126#issuecomment-646226843).
 
 * Core preparation for realignment is done
   ([issue #185](https://github.com/redcross/arcdata/issues/185)).
