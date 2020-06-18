@@ -1,3 +1,152 @@
+## 2020-06-18 1pm ET: Frank/Todd/Karl technical status meeting.
+
+* Getting to Rails 6.
+
+  Todd's been working on [issue
+  #126](https://github.com/redcross/arcdata/issues/126), the Rails
+  upgrade issue.
+
+  The app is currently at 5.2, which is the last release of the Rails
+  5.x series and should be in stable support for a while.  We are off
+  `squeel` entirely now, and didn't simply migrate to `baby_squeel`
+  either.  Instead, that code has just been rewritten so that it is
+  compatible with both Rails 5 and Rails 6.  In Todd's words, this
+  "was more work, but better for the future".  All this involved
+  changes to both [arcdata](https://github.com/redcross/arcdata/)
+  and to
+  [arcdata_core](https://github.com/redcross/arcdata_core/tree/upgrade/rails-6).
+
+  There are 3 main things left now:
+
+  - Fix the `serialized_columns` situation.
+
+    [arcdata_core](https://github.com/redcross/arcdata_core) has a
+    custom module called
+    [serialized_columns](https://github.com/redcross/arcdata_core/blob/master/lib/core/serialized_columns.rb)
+    -- written by John Laxson for in-house use -- that allows DCSOps
+    to store serialized configuration information to a single DB
+    column, complete with convenience accessors, etc.
+
+    But that module is outdated: it's using obsolete ActiveRecord
+    features.  Rails probably has better native PostgreSQL `hstore`
+    support now anyway.  We need to either update the module or
+    perhaps even just switch to using native Rails+hstore
+    functionality that is now available.
+
+  - Get rest of test suite passing with Rails 5.2.  It's close, but
+    there are still a few tests failing.
+
+  - Migrate from Rails 5 to Rails 6.  Once the above two items are
+    done, this one should be pretty easy.
+    
+* Merging changes.
+
+  There is a big merge coming, because of the interaction between the
+  issue #126 changes and the issue #185 changes.  Both of them
+  involved touching many parts of the code base, so they overlap in a
+  lot of places.  Each individual textual conflict site should be easy
+  to resolve, since there is no conceptual conflict between the two
+  change sets, but it's going to be lot of sites.  
+
+  Frank will do this merge.
+
+* Deploying latest code to staging for Jim to test.
+
+  Frank is upgrading the staging server to get it to where he can push
+  the latest code (with all the [issue
+  #185](https://github.com/redcross/arcdata/issues/185) changes) for
+  Jim to test it out.
+
+* Smaller FY20 items coming next.
+
+  Once the above is done, Frank will be turning his attention to the
+  smaller FY20 items in the [Work Plan](Work-Plan) (smaller in terms
+  of programming time, not necessarily in terms of importance to
+  DCSOps users).
+
+* Request timeouts in the production instance
+  
+  Random bots are requesting lots of likely-looking but invalid URLs.
+  DCSOps is spending too much effort each time it says "no such URL"
+  in response, which causes DCSOps to get overloaded and time out
+  requests to real users.  
+
+  We can tune [Expedited
+  WAF](https://devcenter.heroku.com/articles/expeditedwaf) so that
+  many of the bot requests are handled at the network edge by Heroku,
+  instead of by DCSOps.  Frank has added a new routing rule to our
+  Expedited WAF configuration to cover the specific URLs that the bots
+  have been trying so far.  
+
+  A Rails upgrade may make request-handling more lightweight, which
+  would solve some more of this problem.  However, there's still a
+  minor information leak going on here: when a non-authorized request
+  comes in (i.e., the requester does not accompany the request with
+  any known user credentilas), then DCSOps should unconditionally
+  redirect to the SSO sign-in page, no matter what path was requested.
+  DCSOps shouldn't return an HTTP 404 error (i.e., "no such page"),
+  because DCSOps shouldn't be leaking valid/invalid path information
+  to anonymous bots in the first place.
+
+## 2020-06-18 12:30am ET: ARC/OTS fifth regular check-in meeting.
+
+Attending: 
+
+  - Andy Evans
+  - Ahmed El-Aref
+  - Darlene Johnson
+  - Steven Meissner
+  - Jim McGowan
+  - Karl Fogel
+
+Notes:
+
+* Rails upgrade 
+  ([issue #126](https://github.com/redcross/arcdata/issues/126)).
+
+  Mostly done.  After this call, I had a technical progress check-in
+  with the programmers, and the report from that meeting is that we
+  expect to get to Rails 6.  This is even more important to do now
+  that the DCSOps's service lifetime may be further extended.
+
+* Core preparation for realignment is done
+  ([issue #185](https://github.com/redcross/arcdata/issues/185)).
+
+* Jim prepared a realignment spreadsheet template; Frank approved.
+
+  Jim will send his sample spreadsheet to Steven.
+
+  Jim is collecting information from the regions to create the full
+  spreadsheet set that Frank et al will work with.
+
+* Volunteer Connection
+
+  We have some concerns about about making sure the data export we
+  need from Volunteer Connection goes smoothly.  More attention and
+  diligence is needed from both sides.
+
+  Jim reiterated that he expects that after we stand DCSOps back up
+  after the realignment interregnum that there will be various minor
+  glitches.  They should all be easy to fix, but we should just be
+  prepared to handle them.  Morning of Saturday, July 25th is proposed
+  flag day for the realignment.
+
+* Production instance request timeouts, memory usage issues.
+
+  Due to attacks, probably by a bot.  Turned on Expedited WAF.  We
+  have put some more mitigations in place; see notes from the next
+  meeting for details.
+
+* Next invoice.
+
+  Make sure to invoice before COB June 26th.
+
+* Pending hosting invoices and current MSA.
+
+  Darlene to find the funding source, then Ahmed will turn it into a
+  requisition.  Karl will send no current hosting invoices until he
+  hears from Darlene or Ahmed.
+
 ## 2020-06-15 3pm CT: Frank/Karl sync-up
 
 * [Issue #185](https://github.com/redcross/arcdata/issues/185).
