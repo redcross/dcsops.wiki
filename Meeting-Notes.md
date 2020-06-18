@@ -105,9 +105,10 @@ Notes:
   ([issue #126](https://github.com/redcross/arcdata/issues/126)).
 
   Mostly done.  After this call, I had a technical progress check-in
-  with the programmers, and the report from that meeting is that we
-  expect to get to Rails 6.  This is even more important to do now
-  that the DCSOps's service lifetime may be further extended.
+  with the programmers, and the report from [that
+  meeting](https://github.com/redcross/arcdata/wiki/Meeting-Notes#2020-06-18-1pm-et-franktoddkarl-technical-status-meeting)
+  is that we expect to get to Rails 6.  This is even more important to
+  do now that the DCSOps's service lifetime may be further extended.
 
 * Core preparation for realignment is done
   ([issue #185](https://github.com/redcross/arcdata/issues/185)).
@@ -134,8 +135,9 @@ Notes:
 * Production instance request timeouts, memory usage issues.
 
   Due to attacks, probably by a bot.  Turned on Expedited WAF.  We
-  have put some more mitigations in place; see notes from the next
-  meeting for details.
+  have put some more mitigations in place; see notes from the 
+  [next meeting](https://github.com/redcross/arcdata/wiki/Meeting-Notes#2020-06-18-1pm-et-franktoddkarl-technical-status-meeting)
+  for details.
 
 * Next invoice.
 
