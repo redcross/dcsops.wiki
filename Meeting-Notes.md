@@ -92,7 +92,7 @@
   because DCSOps shouldn't be leaking valid/invalid path information
   to anonymous bots in the first place.
 
-## 2020-06-18 12:30am ET: ARC/OTS fifth regular check-in meeting.
+## 2020-06-18 12:30pm ET: ARC/OTS fifth regular check-in meeting.
 
 Attending: 
 
