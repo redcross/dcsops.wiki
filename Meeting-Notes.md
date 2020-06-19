@@ -6,14 +6,16 @@
   #126](https://github.com/redcross/arcdata/issues/126), the Rails
   upgrade issue.
 
-  The app is currently at 5.2, which is the last release of the Rails
-  5.x series and should be in stable support for a while.  We are off
-  `squeel` entirely now, and didn't simply migrate to `baby_squeel`
-  either.  Instead, that code has just been rewritten so that it is
-  compatible with both Rails 5 and Rails 6.  In Todd's words, this
-  "was more work, but better for the future".  All this involved
-  changes to both [arcdata](https://github.com/redcross/arcdata/tree/126-rails-5)
-  and to
+  The app has now been brought to Rails 5.2, which is the last release
+  of the Rails 5.x series and should be in stable support for a while.
+
+  We are off the `squeel` library entirely now, and didn't simply
+  migrate to `baby_squeel` either.  Instead, the relevant code has
+  just been rewritten to be compatible with both Rails 5 and Rails 6.
+  In Todd's words, this "was more work, but better for the future".
+  This involved changes to both
+  [arcdata](https://github.com/redcross/arcdata/tree/126-rails-5) and
+  to
   [arcdata_core](https://github.com/redcross/arcdata_core/tree/upgrade/rails-6).
 
   There are 3 main things left now:
@@ -32,6 +34,8 @@
     support now anyway.  We need to either update the module or
     perhaps even just switch to using native Rails+hstore
     functionality that is now available.
+
+    See Todd's [follow-up about this in Zulip chat](https://chat.opentechstrategies.com/#narrow/stream/33-Red-Cross.20Open.20Source/topic/DCSOps/near/85855).
 
   - Get rest of test suite passing with Rails 5.2.  It's close, but
     there are still a few tests failing.
@@ -132,6 +136,10 @@ Notes:
   We have some concerns about about making sure the data export we
   need from Volunteer Connection goes smoothly.  More attention and
   diligence is needed from both sides.
+
+  (After the meeting, Jim arranged a coordination call with the VC
+  administrators, as well as a related one with the SSO team.  We'll
+  report back on that at the next regular check-in meeting.)
 
   Jim reiterated that he expects that after we stand DCSOps back up
   after the realignment interregnum that there will be various minor
