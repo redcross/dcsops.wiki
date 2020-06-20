@@ -101,7 +101,9 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
   *(est: large)*
 
-* **In Staging** Change entity names throughout application to align with Red Cross nomenclature.  For example: "Chapter" -> "Region"; "Counties"+"Territories" -> "Response Areas"; "Roles" -> "Capabilities"; etc.
+* Change entity names throughout application to align with Red Cross nomenclature.  For example: "Chapter" -> "Region"; "Counties"+"Territories" -> "Response Areas"; "Roles" -> "Capabilities"; etc.
+
+  Development Status: **In Staging**
 
   ([#185](https://github.com/redcross/arcdata/issues/185)) 
 
@@ -143,6 +145,8 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
    that the Google Fusion table went away.)
 
 * For "Recent Incidents", display the street name between the city and incident number.  
+
+  Development Status: **Code Complete: Merged to master**
 
   ([#143](https://github.com/redcross/arcdata/issues/143), [#208](https://github.com/redcross/arcdata/issues/208)) 
 
@@ -358,6 +362,8 @@ Coastal Regions.
 ## Incidents
 
 * In Incident Details, make changes to the "Damage Assessment" section to reflect the Red Cross' current Direct Client Assistance (DCA) model.
+
+  Development Status: **Code Complete: On Branch 173-damage-assessment**
 
   ([#173](https://github.com/redcross/arcdata/issues/173)) 
 
