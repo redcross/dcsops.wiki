@@ -146,7 +146,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * For "Recent Incidents", display the street name between the city and incident number.  
 
-  Development Status: **Code Complete: Merged to master**
+  Development Status: **Code Complete, Merged to master**
 
   ([#143](https://github.com/redcross/arcdata/issues/143), [#208](https://github.com/redcross/arcdata/issues/208)) 
 
@@ -363,7 +363,7 @@ Coastal Regions.
 
 * In Incident Details, make changes to the "Damage Assessment" section to reflect the Red Cross' current Direct Client Assistance (DCA) model.
 
-  Development Status: **Code Complete: On Branch 173-damage-assessment**
+  Development Status: **Code Complete, On Branch 173-damage-assessment**
 
   ([#173](https://github.com/redcross/arcdata/issues/173)) 
 
