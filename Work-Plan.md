@@ -170,6 +170,8 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Create a link to access the "Currently Open Incidents" page (see below).
 
+  Development Status: **Code Complete, Merged to master**  (Note: Was done as part of #198 bove)
+
   ([#199](https://github.com/redcross/arcdata/issues/199)) 
 
   *(est: tiny)*
