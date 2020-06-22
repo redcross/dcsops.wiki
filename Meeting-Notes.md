@@ -1,3 +1,144 @@
+## 2020-06-22 4pm ET: ARC/OTS sixth regular check-in meeting.
+
+Attending: 
+
+  - Ahmed El-Aref
+  - Darlene Johnson
+  - Jim McGowan
+  - Karl Fogel
+
+Notes:
+
+* RC SSO needs to support DCSOps Staging
+
+  This is an important item and a blocker for other items.
+
+  The RC production SSO server needs client credentials for DCSOps
+  Staging, so the latter can to authenticate users via RC SSO.
+
+  This is so Red Cross staff and volunteers can test DCSOps changes on
+  staging before we deploy those changes to production.  Currently,
+  Jim and others can't log in to DCSOps staging.  Although in theory
+  OTS could creates a special "local login" on DCSOps staging, that
+  would be problematic in several ways.  For one thing, then DCSOps
+  staging wouldn't be using the normal login flow, so it would differ
+  a bit from production, which is never a good idea when testing.
+  Also, we'd need to re-establish all those local logins on staging
+  every time we do a mirror-refresh from production data.  That would
+  be awkward and likely error-prone.  The best solution is to just get
+  SSO working with DCSOps staging, as should have always been the case.
+
+  Status: In progress.  See email thread "Need Client ID to test
+  DCSOps with SSO production instance".  We asked Vineeta John, who
+  referred us to Ivan Chou, who referred us to Dale Siar and Shana
+  Jerman.  (Patty Jordan, Jason Moore, and other people are also on
+  the thread.)
+
+* Data import process into DCSOps from Volunteer Connection
+
+  Status: In progress.  We just got credentials to the VC test
+  environment, which we can use to test DCSOps running queries (the
+  new queries that we'll need) to pull data from VC and get that data
+  into DCSOps.
+
+* Realignment data spreadsheet(s)
+
+  Jim says: collecting configuration data from all the regions that
+  will be using the application.  A little bit challenging because
+  regions keep coming back with little changes to their data, but Jim
+  is wrapping it up.  Jim accepts that we will have to go live with
+  data that isn't 100% perfectly accurate, but in any case things
+  always get out of date (personnel change, schedules change, etc) so
+  it's not like DCSOps' data was ever going to be static and frozen as
+  of the moment we deploy the realigned version.
+
+  Jim knows that we'll need some time to integrate these spreadsheets
+  after he gets them to us.  Frank said that he's not too concerned
+  about this.  He's looked at the format and knows the data, and he
+  can script most of this with ActiveRecord and Ruby.
+
+* Rails 6 upgrade
+
+  Changes mostly done, but not deployed yet.  We are focusing on other
+  items for a bit, and will return to this later, since finishing the
+  upgrade and the related merge will be at least an all-day task.  The
+  "related merge" is that the
+  [#126](https://github.com/redcross/arcdata/issues/126) changes and
+  the [#185](https://github.com/redcross/arcdata/issues/185) changes
+  need to be merged together -- a tedious though not hugely
+  complicated task -- since both changes touched large swaths of the
+  code base.
+
+* 3 days with no request-timeout nor memory-exceeded errors on production
+
+  The Expedited WAF rules we put into place on Heroku seem to have
+  protected us, at least for the past 72 hours.  We'll keep an eye on
+  it.
+
+* Survey of issues that need further design work done
+
+  There's a general issue of having design work remaining to be done
+  in some issues.  Frank will do a survey of remaining issues and look
+  for design questions, so that he can ask them up front and get
+  answers even before starting actual work on the issue.
+
+* Jim and Frank have a call today 
+
+  NorCen Dispatch Console is on the agenda, and various other topics.
+  Frank mentioned to Karl that he may ask some questions about the
+  "New regional boundary maps" issue.
+
+* Status of specific issues (from the [Work Plan](Work-Plan))
+
+  - [#185](https://github.com/redcross/arcdata/issues/185)
+
+    Status: On staging now.
+
+    Note that Frank is not so concerned about incorporating Jim's
+    spreadsheet changes.  He can script it with ActiveRecord and Ruby.
+    Jim and Frank have talked about this and Frank thinks it will go
+    smoothly.
+
+  - [#143](https://github.com/redcross/arcdata/issues/143), [#208](https://github.com/redcross/arcdata/issues/208)
+
+    For "Recent Incidents", display the street name between the city
+    and incident number.
+
+    Status: Code complete; merged to master.
+
+  - [#198](https://github.com/redcross/arcdata/issues/198), [#199](https://github.com/redcross/arcdata/issues/199), [#209](https://github.com/redcross/arcdata/issues/209)
+
+    After clicking "Submit Incident Report", bypass the "Currently
+    Open Incidents" page and go directly to the "Create Incident"
+    page.  Also, create link to get to "Currently Open Incidents".
+
+    Status: Code complete; merged to master.
+
+  - [#223](https://github.com/redcross/arcdata/issues/223)
+
+    Paginate the "Currently Open Incidents" page
+
+    Status: In progress.
+
+  - [#173](https://github.com/redcross/arcdata/issues/173)
+
+    In Incident Details, make changes to the "Damage Assessment"
+    section to reflect the Red Cross' current Direct Client Assistance
+    (DCA) model.
+
+    Status: Code complete, branch waiting for merge.
+
+* Wait on submitting current hosting invoices
+
+  Darlene and Ahmed are working on that still.  They need to have it
+  resolved by the end of the week anyway, so Karl will watch his email
+  and be ready to submit the invoices when they give the green light.
+
+* FY20 realignment work final invoice coming up
+
+  Karl will make sure to submit the last invoice for FY20 DCSOps
+  realignment work by Friday the 26th.
+
 ## 2020-06-18 1pm ET: Frank/Todd/Karl technical status meeting.
 
 * Getting to Rails 6.

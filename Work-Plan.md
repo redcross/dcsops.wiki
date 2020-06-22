@@ -162,7 +162,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Paginate the "Currently Open Incidents" page
 
-  Development Status: **In progress, On Branch 223-paginate-open-incidents**
+  Development Status: **In progress**
 
   ([#223](https://github.com/redcross/arcdata/issues/223)) 
 
