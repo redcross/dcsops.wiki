@@ -154,11 +154,15 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * After clicking "Submit Incident Report", bypass the "Currently Open Incidents" page and go directly to the "Create Incident" page.
 
+  Development Status: **Code Complete, Merged to master**
+
   ([#198](https://github.com/redcross/arcdata/issues/198), [#209](https://github.com/redcross/arcdata/issues/209)) 
 
   *(est: small)*
 
 * Paginate the "Currently Open Incidents" page
+
+  Development Status: **In progress, On Branch 223-paginate-open-incidents**
 
   ([#223](https://github.com/redcross/arcdata/issues/223)) 
 
