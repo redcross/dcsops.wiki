@@ -1,3 +1,27 @@
+## 2020-06-22 4:30pm ET: Frank / Jim meeting about Dispatch console.
+
+* Volunteer connection test environment is coming with new scripts.
+
+  Can only do a small number of regions, but will play around with it
+  when we have full credentials with the correct staging site.
+
+* SSO for DCSOps staging is coming
+
+* Change to Issue [#173](https://github.com/redcross/arcdata/issues/173)
+
+  The livable/not livable classifications are going away in favor of
+  returning to the previous destroyed/major/minor/affected.  There is
+  a new "Uninhabitable" that will be added, but not sure if that's
+  just a flag, or is actually a numeric.  Jim to follow up and update
+  issue when needed.
+
+* Dispatch console
+
+  The dispatch console needs to be available for all regions, not just
+  the special `norcen_dispatch` scope.  The buttons will be moved to
+  the top, and language was defined for that that will be outlined
+  in an issue to be created by Frank.
+
 ## 2020-06-22 4pm ET: ARC/OTS sixth regular check-in meeting.
 
 Attending: 
