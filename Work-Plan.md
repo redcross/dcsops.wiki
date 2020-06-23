@@ -178,6 +178,9 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Fix the "Current Activity..." link.
 
+  Development Status: **Researched, things appear to be working**  It looks like further research is
+  needed when production starts having intermittent problems again.
+
   ([#224](https://github.com/redcross/arcdata/issues/224)) 
 
   *(est: tiny)*
