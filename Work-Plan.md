@@ -162,7 +162,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Paginate the "Currently Open Incidents" page
 
-  Development Status: **In progress**
+  Development Status: **Code Complete, Merged to master**
 
   ([#223](https://github.com/redcross/arcdata/issues/223)) 
 
