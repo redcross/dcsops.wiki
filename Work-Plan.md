@@ -193,6 +193,8 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
   (That's the scripted version.)
 
+  ([#225](https://github.com/redcross/arcdata/issues/225)) 
+
   *(est: tiny)*
 
 * Create a way for closing open incident reports listed on the "Currently Open Incidents" page without having to complete all mandatory fields.
@@ -225,7 +227,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Change the "NorCen Dispatch Console" homepage link so that users bypass the "NorCen Dispatch DAT Incidents" and "Disaster Dispatch/New Incident" page and land on the "Dispatch New Incident" page where they can immediately start creating a new incident.
 
-  ([#209](https://github.com/redcross/arcdata/issues/209)) 
+  Development Status: **Code Complete, Merged to master**
 
   *(est: small)*
 
