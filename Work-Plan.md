@@ -142,7 +142,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Create and display new regional boundaries maps. 
 
-  Status: **In progress.**
+  Status: **Awaiting conversation with Jim, but should be easy after that.**
 
   *(est: small)*
 
@@ -275,6 +275,8 @@ Coastal Regions.
 
 * Update Rails to to the latest viable version.
 
+  Status: **Mostly done; awaiting merge cleanup**
+
   ([#126](https://github.com/redcross/arcdata/issues/126), and see also [#157](https://github.com/redcross/arcdata/issues/157))
 
   *(est: large)*
@@ -385,7 +387,16 @@ Coastal Regions.
 
 * In Incident Details, make changes to the "Damage Assessment" section to reflect the Red Cross' current Direct Client Assistance (DCA) model.
 
-  Status: **Code Complete, On Branch 173-damage-assessment**
+  Status: **Code Complete but also now partially obsolete**
+
+  Sigh.  See [Jim and Frank's
+  meeting](https://github.com/redcross/arcdata/wiki/Meeting-Notes#2020-06-22-430pm-et-frank--jim-meeting-about-dispatch-console)
+  about this.  Much of this work is now obsolete because Red Cross is
+  moving away from the DCA and back toward the older model, albeit
+  with some changes that we can easily incorporate.  See branch
+  [`173-damage-assessment`](https://github.com/redcross/arcdata/tree/173-damage-assessment),
+  though note that much of what's on that branch will now never be
+  deployed.
 
   ([#173](https://github.com/redcross/arcdata/issues/173)) 
 

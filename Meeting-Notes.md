@@ -1,3 +1,30 @@
+## 2020-06-26 10am CT: Frank / Karl check-in meeting.
+
+Top-line item: Frank is blocked on Red Cross regarding three things:
+
+1. SSO
+
+   Scheduled for Monday, because RC SSO is changing at the same time.
+   This has the potential to be disruptive.  We are in touch with
+   them about it.  Karl will respond in the thread today.
+
+2. New imports from VC
+
+   Also meeting on Monday, with Diana Chu and Marcus Mason.
+
+3. Realignment spreadsheet
+
+   Should receive from Jim today, or maybe Monday if Jim gets delayed.
+
+Next we went down FY20 list in the [Work Plan](Work-Plan), making sure
+every item is up-to-date.
+
+Also: Frank mentioned that Jim has been texting Frank and Karl but
+using Karl's desk phone number (the 312 number), which doesn't get
+texts, so Karl hasn't seen any of those texts.  That's okay, because
+Frank saw them and handled everything, but still, we should fix this.
+Karl will tell Jim about this.  (Done, right after this meeting.)
+
 ## 2020-06-22 4:30pm ET: Frank / Jim meeting about Dispatch console.
 
 * Volunteer connection test environment is coming with new scripts.
