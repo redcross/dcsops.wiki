@@ -97,6 +97,8 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Coordinate with the Red Cross Volunteer Connection team to import data from Volunteer Connection via a new single data export.
 
+  Status: **In progress; coordinating with VC team**
+
   ([#215](https://github.com/redcross/arcdata/issues/215), [#138](https://github.com/redcross/arcdata/issues/138))
 
   *(est: large)*
@@ -113,9 +115,13 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Create new Regions. 
 
+  Status: **Awaiting input data from Red Cross (see below)**
+
   *(est: medium)*
 
 * Automate the adjustment of positions, roles, shifts, etc (batch operation based on spreadsheet input received from Red Cross):
+
+  Status: **In progress; awaiting input data, but have determined template**
 
   *(est: medium)*
 
@@ -135,6 +141,8 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 ## Incidents
 
 * Create and display new regional boundaries maps. 
+
+  Status: **In progress.**
 
   *(est: small)*
 
