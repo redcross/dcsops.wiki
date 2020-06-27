@@ -253,6 +253,8 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * On the page presented after a new incident is created using the "NorCen Dispatch Console", modify text.
 
+  Status: **Code Complete, Merged to master**
+
   ([#212](https://github.com/redcross/arcdata/issues/212)) 
 
   *(est: tiny)*
