@@ -209,6 +209,8 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Create a way for closing open incident reports listed on the "Currently Open Incidents" page without having to complete all mandatory fields.
 
+  Development Status: **Code Complete, Merged to master**
+
   ([#201](https://github.com/redcross/arcdata/issues/201)) 
 
   *(est: medium)*
