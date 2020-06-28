@@ -233,6 +233,8 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * In the Responder Console, increase the size of the Recruitment message window so that the full message can be seen and edited.
 
+  Development Status: **Code Complete, Merged to master**
+
   ([#141](https://github.com/redcross/arcdata/issues/141)) 
 
   *(est: tiny)*
