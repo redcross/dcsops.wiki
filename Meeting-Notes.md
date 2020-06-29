@@ -25,6 +25,25 @@ texts, so Karl hasn't seen any of those texts.  That's okay, because
 Frank saw them and handled everything, but still, we should fix this.
 Karl will tell Jim about this.  (Done, right after this meeting.)
 
+## 2020-06-24 8:00pm ET: Frank / Jim meeting about volunteer connection
+
+* Need meeting on Monday, June 29th, to go over exports with VC.
+  Goal is to figure out how they are going to work, and what we need
+  to do on dcsops side.
+
+  Frank to come to meeting with information about:
+
+  * Which columns are currently being used from exports
+  * Does dcsops check to see if its information is
+    current so as to not do extra work
+  * Do we do something about inactive volunteers?
+  * Do we make the account inactive in dcsops if they came as inactive
+
+  Also of note, they're SSO may not make logging in impossble if the
+  account becomes inactive.
+
+* Jim to create Issue on changes to responders console as needed.
+
 ## 2020-06-22 4:30pm ET: Frank / Jim meeting about Dispatch console.
 
 * Volunteer connection test environment is coming with new scripts.
