@@ -3,8 +3,7 @@
 Summary: 
 
 Everything on track for FY20 changes.  Some concern about getting
-Staging SSO working in time for us to do test deployments.  We will
-start some of the FY21 changes (beyond the Rails upgrade) right away.
+Staging SSO working in time for us to do test deployments.
 
 Details:
 
@@ -66,6 +65,10 @@ Details:
   [how events are handled](https://groups.google.com/forum/#!topic/dcsops-dev/k1rvNmD7zIU).
 
 * Confirmed that FY20 is fully invoiced.
+
+* We will start some of the FY21 changes (beyond the Rails upgrade)
+  now, since there are a number of changes that are both small in
+  terms of coding time and large in terms of user benefit.
 
 ## 2020-06-29 2:30pm CT: Frank / Karl check-in.
 
