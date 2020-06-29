@@ -1,3 +1,77 @@
+## 2020-06-29 4pm ET: ARC/OTS seventh regular check-in meeting.
+
+Summary: 
+
+Everything on track for FY20 changes.  Some concern about getting
+Staging SSO working in time for us to do test deployments.  We will
+start some of the FY21 changes (beyond the Rails upgrade) right away.
+
+Details:
+
+* Jim and Frank coordinated with the VC team on data import.
+
+  Instead of 3 reports per region, we're going to get one unified
+  report.  Frank will be following up with Jim on this. 
+
+  The new report will avoid pulling unneeded information, such as
+  inactive people, or people who don't need to use DCSOps (e.g.,
+  biomed).  With help from Diana Chu, they have cut the size of the
+  data transfer by about half.
+
+  (Frank will post his meeting notes in this file later; he's already
+  [posted them](https://groups.google.com/forum/#!topic/dcsops-dev/EKZma_-n0ZI)
+  to the DCSOps Development mailing list.)
+
+* Still waiting for Staging SSO team to get back to us saying their
+  side is updated.  They said they would send that notice today.
+
+  Jim has pinged Dale Siar.  Karl will send an update about status of
+  this by the end of the week.
+
+* Creating new Regions: Jim still working on the spreadsheets.
+
+  Jim will just create the regions and their configurations in DCSOps
+  himself, and then hand OTS the spreadsheet corresponding to the new
+  regions so we can import the data.
+
+* Create and display new regional boundaries maps. 
+
+  Jim has someone who will supply numerical (lat/long) data now.
+  Frank knows how to import it.
+
+* Allow up to 20 flex responders to be listed on the responder console.
+
+  This turned out to be an invalid issue.  (And was tiny anyway.)
+
+* Permit resending of recruitment messages from the Responder Console
+  and individual messaging to unassigned responders.
+
+  Jim and Frank talked about this and Frank now has a clear path
+  forward.  This is probably a small, not even a medium.
+
+* Easy way to de-list incidents.
+
+  On the "Disaster Dispatch" page accessed via clicking the "NorCen
+  Dispatch Console" homepage button and then the "Dispatch Console"
+  button, create a way to de-list or close the incidents listed under
+  the "Dispatching Incidents" heading.
+
+  We had originally thought this was large, for complicated reasons,
+  but Frank found a solution that makes it tiny.
+
+* Detected and resolved some Twilio (text messaging) issues related to
+  the Rails 4.2 upgrade.
+
+* Frank posted some notes (in the DCSOps development mailing list) about
+  [how events are handled](https://groups.google.com/forum/#!topic/dcsops-dev/k1rvNmD7zIU).
+
+* Confirmed that FY20 is fully invoiced.
+
+## 2020-06-29 2:30pm CT: Frank / Karl check-in.
+
+(Basically the same as the notes for the regular group check-in today,
+so please see above.)
+
 ## 2020-06-26 10am CT: Frank / Karl check-in meeting.
 
 Top-line item: Frank is blocked on Red Cross regarding three things:
