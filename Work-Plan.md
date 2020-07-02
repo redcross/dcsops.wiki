@@ -219,7 +219,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Allow up to 20 flex responders to be listed on the responder console.
 
-  Development Status: **Researched, looks invalid**
+  Development Status: **Invalid, Issue Closed**
 
   ([#128](https://github.com/redcross/arcdata/issues/128)) 
 
@@ -250,6 +250,8 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
   *(est: small)*
 
 * On the "Disaster Dispatch" page accessed via clicking the "NorCen Dispatch Console" homepage button and then the "Dispatch Console" button, create a way to de-list or close the incidents listed under the "Dispatching Incidents" heading.
+
+  Status: **Code Complete, Merged to master**
 
   ([#211](https://github.com/redcross/arcdata/issues/211)) 
 
@@ -395,7 +397,7 @@ Coastal Regions.
 
 * In Incident Details, make changes to the "Damage Assessment" section to reflect the Red Cross' current Direct Client Assistance (DCA) model.
 
-  Status: **Code Complete but also now partially obsolete**
+  Status: **Invalid, Issue closed**
 
   Sigh.  See [Jim and Frank's
   meeting](https://github.com/redcross/arcdata/wiki/Meeting-Notes#2020-06-22-430pm-et-frank--jim-meeting-about-dispatch-console)

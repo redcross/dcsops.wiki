@@ -70,6 +70,47 @@ Details:
   now, since there are a number of changes that are both small in
   terms of coding time and large in terms of user benefit.
 
+## 2020-06-29 11:30am ET: Frank/Jim/VC meeting with Frank/Jim followup meeting
+
+* Volunteer Connect will get us a query, hopefully for all regions
+
+  This query will be helped by some relaxed requirements, mainly that
+  we don't need outdated positions.
+
+  We may also be able to remove some of the queries that has extra
+  address information (In \_DCSOps3 report), as that may be duplicated
+  in the main query.  VC to check up on that.
+
+  Jim to follow up on second\_lang, third\_lang being used, and to
+  see if qualifications are used.
+
+  Query should be up this week for us to use in testing
+
+* Discussion about events
+
+  Went over [email here](https://groups.google.com/g/dcsops-dev/c/k1rvNmD7zIU),
+  with additional information on where templates are in the codebase,
+  and how we can modify them.
+
+* Issue 140 - resetting stuff for the responder console
+
+  The conclusion come to is that a reset is not needed.  We just need the ability
+  to re-send the recruitment message, or to send individual messages.
+
+* Issue 211 - culling dispatch console requests
+
+  My solution (noted in [the issue](https://github.com/redcross/arcdata/issues/173)
+  works, but extra work can be added that Jim will comment on.
+
+* Issue 128
+  Determined that this is working as designed, and the issue can be closed
+  (to be done by Frank)
+
+* For Maps
+
+  Just use comma separated coordinates, from the 'boundary polygon filter'
+  field already in scopes.
+
 ## 2020-06-29 2:30pm CT: Frank / Karl check-in.
 
 (Basically the same as the notes for the regular group check-in today,
