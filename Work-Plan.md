@@ -277,6 +277,8 @@ Coastal Regions.
 
 * Add the Idaho-Montana and Minnesota-Dakotas Regions to DirectLine.
 
+  Status: **No longer valid**
+
   *(est: tiny)*
 
 * Ensure compatibility between DCSOps and DirectLine systems for all using Regions: 1. DCSOps schedule exports; 2. DirectLine-triggered incident report creation and notifications.
