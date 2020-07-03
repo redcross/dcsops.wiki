@@ -227,6 +227,8 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Permit resending of recruitment messages from the Responder Console and individual messaging to unassigned responders.
 
+  Development Status: **Code Complete, Merged to master**
+
   ([#140](https://github.com/redcross/arcdata/issues/140)) 
 
   *(est: medium)*
