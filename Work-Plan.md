@@ -17,12 +17,96 @@
 
 * **June 17**: Completion of ([#185](https://github.com/redcross/arcdata/issues/185))
 
-* **June 18 - June 30**: Do everything else in the FY20 change list.
+* **June 18 - July 25**: Do everything else in the FY20 change list.
   The order of events in this phase will be determined based on what
   we've learned from the previous steps; watch this space for more.
 
 All dates are in 2020; all dates are estimates.  See the [Meeting
 Notes](Meeting-Notes) page for a detailed look at status and progress.
+
+# Detailed Schedule for Home Stretch
+
+* **July 3**: *Create new scopes and regions.*
+
+  Jim will create the new scopes and regions in DCSOps, that is,
+  create the slots into which new information will go.  We know that
+  Some of these will still need to get updated after they're created
+  -- e.g., to configure a new Twilio number, which timeline entries
+  are mandatory and which are not, etc -- based on information Jim is
+  continually collecting from regions.
+
+* **July 6**: *Inform regions of upcoming VC interregnum.*
+
+  Jim will inform the regions that next week we will be turning off
+  the connection to VC for a minimum of two weeks.  Anything they need
+  to get into DCSOps, they need to do it before July 13th.
+
+* **July 8**: *Completion of new (realigned) region data.*
+
+  By this time, Frank should have received all spreadsheet(s) from Jim.
+
+  Jim is going to give Frank each spreadsheet as it is completed, by
+  attaching them to a new issue that Jim will create
+  ([#255](https://github.com/redcross/arcdata/issues/255)).  
+
+  Frank will version them in an `etl/data/` subdirectory in the
+  repository, and version related ETL scripts in `etl/`.  We'll remove
+  all that after the realignment is done, but we still want it all to
+  be versioned and in the repository history.
+
+* **July 10**: *Completion of admin console review.*
+
+  By now, Jim will have gone through the admin console and identified
+  on a menu-item-by-menu-item basis which items will get deleted, and
+  which items will be maintained and/or modified.  This is everything:
+  MOTD, home page links, dispatch configurations, etc.
+
+* **July 10**: *Start using new VC data import query.*
+
+  The new unified VC query tool will be in place and will be used by
+  DCSOps Staging to transfer data from VC Prod to DCSOps Staging.
+  (Note that VC itself is not yet realigned at this point; we're just
+  making sure the new query format works.  It should continue to work
+  after VC is realigned, naturally.)
+
+* **July 13**: *Disconnect DCSOps Prod from VC Prod.*
+
+  DCSOps Production stops importing data from Volunteer Connection
+  (Prod) today, after doing this morning's import.
+
+* **July 14th**: *Connect DCSOps Staging to VC Prod.*
+
+  Connect DCSOps Staging to VC Production.
+
+* **July 15 - July 25**: *Region-by-region realignment and testing.*
+
+  As each realigned region appears (in realigned form) in VC Prod,
+  it'll show up, after a day or two of buffer time, in DCSOps Staging.
+  Once it does, Jim will then contact the appropriate regional admin
+  contact and ask them to test DCSOps Staging.
+
+  (Frank will be refreshing DCSOps Staging manually as needed, most
+  likely every morning.)
+
+  Jim will be the conduit for any configuration changes the regional
+  admins need to request.  This is because it won't work for them to
+  make such change in DCSOps Staging (there is no staging->prod data
+  flow for DCSOps).  So instead, Jim will pass those requests on to
+  Frank, and Frank will make sure to script them up so they appear in
+  DCSOps Prod once we go live with realigned DCSOps Production.
+
+* **July 25**: *Put realigned DCSops into production.*
+
+  Push fully-realigned-and-tested DCSOps to Production, and have
+  DCSOps Prod resume importing data from VC Prod.
+
+* *Work that will happen at some point during the above schedule.*
+
+  Frank notes that VC is going to change how they export and what data
+  they export, and Frank will make the necessary adjustements in
+  DCSOps to handle that.  We just can't say yet exactly when that work
+  will happen, because it depends on when VC completes their query
+  tool report.
 
 # Summary of "One Red Cross" geographic changes affecting DCSOps
 

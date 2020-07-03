@@ -1,3 +1,171 @@
+## 2020-07-03 11am CT: Jim/Frank/Karl plan the realignment home stretch
+
+Jim will evaluate the pre-realignment changes currently in DCSOPs
+Staging.  This is mainly the Rails upgrade and issue #185, but we need
+to make sure that things are all still working as Jim expects (e.g.,
+DAT Scheduling, etc).  Jim will nick-flag both Karl and Frank in these
+comments, just to make sure email notifications go out.
+
+Jim will do that this weekend.  Once he gives the green light, Frank
+will push the remaining pre-realignment changes and Jim will test
+those on a change-by-change basis.
+
+* **Google Maps issue.**
+
+  Jim will be getting the shapefile very soon, and will just send
+  Frank the coordinates data in a table.
+
+* **DirectLine status.**
+
+  MN and Dakotas were going to use DL, but they changed their minds.
+  So it turns out nothing is going to change re DCSOps's DL usage.
+
+  Background: DirectLine is a call center in Berkeley, CA that takes
+  initial incidents for Cascades (OR), NCC, and CA Gold Country.  DL
+  records incident data in their proprietary system and then pushes an
+  email to DCSOps so DCSOps can ingest it.  Also, once or twice a day,
+  DCSOps sends DL an email so that DL has up-to-date roster
+  information.  If you look under Incidents->Dispatch Logs, you can
+  see those incoming incidents from DL.
+
+* **Realignment spreadsheet completion for all 10 DCSOps-using regions.**
+
+  Jim has final meetings with all 10 regions Mon-Wed, to finalize
+  everything.  By EOD Wednesday, Jim should have all the information
+  for all 10 regions ready to go, and can hand it to Frank.
+
+* **Repurposing+reconfiguring existing regions vs creating new regions.**
+
+  Frank says it's definitely okay to re-use regions.
+
+* **What about the meaning of old (pre-realignment) incidents?**
+
+  Frank is going to run a batch job to reassign all existing incidents
+  to the new (post-realignment) region they *would* have been in had
+  this new region configuration been in effect at the time.
+
+  Any incidents not assigend to a current region after the realignment
+  will be placed in a new "No Current Region" region that Jim will
+  create.
+
+  Jim will reconfigure/delete existing scopes as needed.  ("Scopes"
+  are abstract layer that sits on top of regions, so that you can
+  arbitrarily create new views into DCSOps.  E.g., Jim could create a
+  scope called "Pacific Division" and tell it to cover the four
+  regions in the Pacific, so that he'd have a fooo for querying
+  purposes.)
+
+  Frank and Jim discussed referential integrity issues and came to a
+  resolution that they seemed satisfied with, although Karl didn't
+  capture it so instead he wrote this rather lame sentence.
+
+* **Discussion of admin console changes.**
+
+  Jim will go through each of the menu items under "Incidents" and
+  tell Frank, for each category, what to preserve and what not on a
+  case-by-base basis (old Shift Groups / Shift Territories / Positions
+  / Response Territories / etc).
+
+  "Volunteer Connection Positions" will go under "Roster".  It's the
+  way we match a person to a position.  It's a regexp match right now;
+  we're going to make it an explicit mapping that any admin can do.
+  This will be much cleaner.  This gives us the ability to recognize
+  new VC positions as they are created.
+
+* **Global MOTD.**
+
+  Jim will need to post some global announcements in DCSOps about the
+  upcoming chanes.  We checked that he can do this; he can.  Karl
+  filed [issue #254](https://github.com/redcross/arcdata/issues/254)
+  about changing the admin UI so that this feature is easier to find.
+
+* **Role Scopes.**
+
+  Jim and Frank had a long discussion about these, that Karl didn't
+  fully understand, but Karl is confident that they understood each
+  other perfectly and agreed on what they were going to do.
+
+* **Schedule of events for the home stretch.**
+
+  See the [Detailed Schedule for Home
+  Stretch](https://github.com/redcross/arcdata/wiki/Work-Plan#detailed-schedule-for-home-stretch)
+  in the Work Plan.
+
+  Note: Due to time constraints, some bugs found during regional
+  testing of DCSOps Staging may only get fixed after realigned DCSOps
+  is fully in production.  Jim will inform regional admin contacts of
+  this as needed, and will help us prioritize which problems must be
+  fixed before realigned DCSOps is deployed into production and which
+  problems can be left to be handled after that deployment.
+
+## 2020-07-02 12pm CT: Frank/Karl discuss SSO situation
+
+Staging SSO requires a slight modification to DCSOps to connect to it
+(the authentication dance is slightly different.)  Frank has it
+working, but there's still a problem: Staging SSO DB is different from
+Production SSO DB, so we can't use a production copy of DCSOps with it
+(Staging SSO talks to Staging VC instead of to Prod VC -- this is
+probably an internal Red Cross decision.  And note that Staging VC may
+or may not be awake at any given time.).
+
+Red Cross tells us that all the usernames in the DB are indeed
+duplicated between Staging VC and Prod VC, but the users' RCO IDs are
+different between the two.  DCSOps is, of course, using the RCO ID as
+its primary user key.
+
+Possible courses of action:
+
+* Best option: Production SSO could respond to Staging DCSOps.
+
+* Second best: Run query-tool to pull down all RCS IDs for the Staging
+  SSO usernames.
+
+  That is, they finish their query-tool revamp on Staging VC, so that
+  we can have Staging DCSOps use the new unified query and fetch the
+  Staging SSO RCO IDs.
+
+  But the VC import report from the query tool doesn't work in Staging
+  VC right now, because they're actively developing it to translate it
+  into a single global report for us.  There are roadblocks to using
+  Staging SSO w/ Staging VC.
+
+  As Frank understands it: We log in to on of 12 accounts for each of
+  the regions, and run `_dcsops1` report for that region.  DCSOps logs
+  in as that region, navigates to the query tool page, and basically
+  clicks the "download excel spreadsheet" button.
+
+  In Staging VC, though, the `_dcsops1` report is not in the first
+  page.  Furthermore, Frank doesn't think that all the regions even
+  have accounts in Staging VC.  And the query for Greater Chicago &
+  Northern Illinois is the one they're actively working, so that query
+  is broken (b/c they didn't start on a new query).  There are a lot
+  of reports in Staging VC (but not in Prod VC) that are `_carol`.
+
+  Once they do finish the one-big-unified-query, things will be great.
+
+  Frank would have preferred to test Staging DCSOps w/ Prod SSO, and
+  get that all into production by yesterday, before making the changes
+  for the upcoming new query tool.  Instead, we could end up testing
+  everything at once, and that'll be two weeks from now -- which is
+  when the realignment is supposed to be happening at all.  Not great.
+
+  We're going to end up here in the next few weeks anyway, while
+  testing the realignment; it's just that it would nice to have it
+  sooner so that we could test the DCSOps-side changes before dealing
+  with the big multiple-entities realignment changeover.
+
+* Third best: If Staging SSO had accounts for all the people Jim will
+  use for testing, and we had that list of Staging RCO IDs (since they
+  will differ from Prod SSO RCO IDs).
+
+Okay, so let's go for "Best Option".  Can Staging DCSOps talk to Prod
+SSO?
+
+TL;DR: Yes, now it can (shortly after this meeting).  We asked Dale
+Siar to make the necessary adustments to Prod VC's expectations about
+redirect URI.  He did, coordinating with Frank who made the necessary
+adjustments on the DCSOps side at the same time, and it all worked.
+
 ## 2020-06-29 4pm ET: ARC/OTS seventh regular check-in meeting.
 
 Summary: 
