@@ -144,6 +144,8 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
   Status: **Awaiting conversation with Jim, but should be easy after that.**
 
+  ([#253](https://github.com/redcross/arcdata/issues/253)) 
+
   *(est: small)*
 
   (Note: Map boundaries were maintained in a Google Fusion table, and
