@@ -425,6 +425,8 @@ Coastal Regions.
 
 * Change wording of "Contact Settings" message.
 
+  Status: **Code Complete, In Branch 191-update-contact-settings-wording**
+
   ([#191](https://github.com/redcross/arcdata/issues/191)) 
 
   *(est: tiny)*
