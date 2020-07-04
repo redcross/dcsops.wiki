@@ -226,7 +226,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Create and display new regional boundaries maps. 
 
-  Status: **Awaiting conversation with Jim, but should be easy after that.**
+  Status: **Code Complete, Merged to master**
 
   ([#253](https://github.com/redcross/arcdata/issues/253)) 
 
@@ -295,7 +295,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Create a way for closing open incident reports listed on the "Currently Open Incidents" page without having to complete all mandatory fields.
 
-  Development Status: **Code Complete, Merged to master**
+  Status: **Code Complete, Merged to master**
 
   ([#201](https://github.com/redcross/arcdata/issues/201)) 
 
@@ -305,7 +305,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Allow up to 20 flex responders to be listed on the responder console.
 
-  Development Status: **Invalid, Issue Closed**
+  Status: **Invalid, Issue Closed**
 
   ([#128](https://github.com/redcross/arcdata/issues/128)) 
 
@@ -313,7 +313,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Permit resending of recruitment messages from the Responder Console and individual messaging to unassigned responders.
 
-  Development Status: **Code Complete, Merged to master**
+  Status: **Code Complete, Merged to master**
 
   ([#140](https://github.com/redcross/arcdata/issues/140)) 
 
@@ -321,7 +321,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * In the Responder Console, increase the size of the Recruitment message window so that the full message can be seen and edited.
 
-  Development Status: **Code Complete, Merged to master**
+  Status: **Code Complete, Merged to master**
 
   ([#141](https://github.com/redcross/arcdata/issues/141)) 
 
