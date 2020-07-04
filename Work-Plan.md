@@ -527,3 +527,18 @@ Coastal Regions.
   ([#203](https://github.com/redcross/arcdata/issues/203)) 
 
   *(est: tiny)*
+
+# Extra change list
+
+These changes aren't part of the original statement of work, but we're
+including them here to help track them.
+
+## Admin
+
+* On admin MOTD, use "All Regions" (instead of blank) for global message.
+
+  ([#254](https://github.com/redcross/arcdata/issues/254))
+
+  Status: **Code Complete, In Branch 254-motd-admin-default-value**
+
+  *(est: tiny)*
