@@ -435,6 +435,8 @@ Coastal Regions.
 
 * Add a "Shift Notes" link (`https://www.dcsops.org/scheduler/shift_notes`) to the "DAT Scheduling" page.
 
+  Status: **Code Complete, In Branch 207-shift-notes-link**
+
   ([#207](https://github.com/redcross/arcdata/issues/207)) 
 
   *(est: tiny)*
@@ -526,7 +528,7 @@ Coastal Regions.
 
 * For attachments, increase the file size capacity.
 
-  Status: **Researched, waiting for follow up**
+  Status: **Code Complete, In Branch 204-increase-attachment-size**
 
   ([#204](https://github.com/redcross/arcdata/issues/204)) 
 
