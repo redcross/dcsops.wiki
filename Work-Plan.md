@@ -489,11 +489,15 @@ Coastal Regions.
 
   - Move "Available Shift Swaps", up under "Your flex availability".
 
+    Status: **Code Complete, In Branch 195-Rearrange-scheduling-page**
+
     ([#195](https://github.com/redcross/arcdata/issues/195)) 
 
     *(est: tiny)*
 
   - Move "Your Recent Responses" up under "Available Shift Swaps".
+
+    Status: **Code Complete, In Branch 195-Rearrange-scheduling-page**
 
     ([#196](https://github.com/redcross/arcdata/issues/196)) 
 
