@@ -524,6 +524,8 @@ Coastal Regions.
 
 * For attachments, increase the file size capacity.
 
+  Status: **Researched, waiting for follow up**
+
   ([#204](https://github.com/redcross/arcdata/issues/204)) 
 
   *(est: small)*
@@ -539,6 +541,8 @@ Coastal Regions.
 ## Incidents
 
 * In the incident Timeline, increase the font size of entry labels and the space between entries to improve readability.
+
+  Status: **Code Complete, In Branch 203-style-incident-timeline**
 
   ([#203](https://github.com/redcross/arcdata/issues/203)) 
 
