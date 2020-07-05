@@ -451,6 +451,8 @@ Coastal Regions.
 
   - Remove Spreadsheet links.
 
+    Status: **Researched, having followup conversation**
+
     ([#187](https://github.com/redcross/arcdata/issues/187)) 
 
     *(est: tiny)*
