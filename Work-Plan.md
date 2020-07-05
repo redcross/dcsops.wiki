@@ -465,6 +465,8 @@ Coastal Regions.
 
   - Next to "Current On-Call Team", enlarge the "See all" link to the size of the adjacent text and make boldface.
 
+    Status: **Code Complete, In Branch 192-enlarge-see-all**
+
     ([#192](https://github.com/redcross/arcdata/issues/192)) 
 
     *(est: tiny)*
