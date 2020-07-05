@@ -473,11 +473,15 @@ Coastal Regions.
 
   - On the page accessed by clicking on the "See all" link, delete "On Call Schedule", the days, months, dates and time block.
 
+    Status: **Code Complete, In Branch 193-remove-on-call-times**
+
     ([#193](https://github.com/redcross/arcdata/issues/193)) 
 
     *(est: tiny)*
 
   - Under "Current On-Call Team", delete the days, months, dates and time blocks.
+
+    Status: **Code Complete, In Branch 194-remove-schedule-time-blocks**
 
     ([#194](https://github.com/redcross/arcdata/issues/194)) 
 
