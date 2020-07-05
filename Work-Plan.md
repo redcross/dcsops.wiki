@@ -443,6 +443,8 @@ Coastal Regions.
 
   - Update "Welcome" language.
 
+    Status: **Code Complete, In Branch 186-update-schedule-welcome-text**
+
     ([#186](https://github.com/redcross/arcdata/issues/186)) 
 
     *(est: tiny)*
@@ -454,6 +456,8 @@ Coastal Regions.
     *(est: tiny)*
 
   - Fix malfunctioning "Show Roster" hyperlink.
+
+    Status: **Code Complete, In Branch 148-fix-show-roster-link**
 
     ([#148](https://github.com/redcross/arcdata/issues/148)) 
 
