@@ -1,3 +1,40 @@
+## 2020-07-06 4pm ET: ARC/OTS eighth regular check-in meeting.
+
+(Attending: Darlene, Andy, Steven, Jim, Karl.)
+
+* Jim confirmed that the new scopes and regions have been created.
+
+* Getting feedback for the staging site soon would be good.
+
+  Karl added this to the
+  [Detailed Schedule for Home Stretch](https://github.com/redcross/arcdata/wiki/Work-Plan#detailed-schedule-for-home-stretch) 
+  in the Work Plan.
+
+* Final realignment spreadsheets expected EOD Wednesday.
+
+  New York region is complex and there is some delay in getting that
+  data.  Every day of delay in getting the full set of completed
+  spreadsheets translates to a day of delay in finishing the
+  realignment.
+
+* VC admins are setting up the new query (`_DCSOps_orc_1`).
+
+  We said we would prefer a query to an emailed zipfile.
+
+* Change projected completion date to Aug. 1st.
+
+  We discussed the possibility of delay in getting the realignment
+  spreadsheets, and decided to tell people that things would be done
+  by August 1st (better to tell them that and be early than tell them
+  July 25th and be late).
+
+* Jim will put up banner notice about VC tonight.
+
+  A site-wide notice will tell all DCSOps users that DCSOps will
+  disconnect from Volunteer Connection starting July 13th, and
+  will only reconnect once the realignment is completed.   Jim
+  confirmed that the service desk knows about this.
+
 ## 2020-07-03 11am CT: Jim/Frank/Karl plan the realignment home stretch
 
 Jim will evaluate the pre-realignment changes currently in DCSOPs

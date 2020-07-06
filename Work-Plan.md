@@ -17,7 +17,7 @@
 
 * **June 17**: Completion of ([#185](https://github.com/redcross/arcdata/issues/185))
 
-* **June 18 - July 25**: Do everything else in the FY20 change list.
+* **June 18 - August 1**: Do everything else in the FY20 change list.
   The order of events in this phase will be determined based on what
   we've learned from the previous steps; watch this space for more.
 
@@ -69,6 +69,11 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
   making sure the new query format works.  It should continue to work
   after VC is realigned, naturally.)
 
+* **appx July 10**: *Get feedback from staging site.*
+
+  Jim and regional contacts to test current DCSOps staging site and
+  send in feedback.
+
 * **July 13**: *Disconnect DCSOps Prod from VC Prod.*
 
   DCSOps Production stops importing data from Volunteer Connection
@@ -78,7 +83,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
   Connect DCSOps Staging to VC Production.
 
-* **July 15 - July 25**: *Region-by-region realignment and testing.*
+* **July 15 - August 1**: *Region-by-region realignment and testing.*
 
   As each realigned region appears (in realigned form) in VC Prod,
   it'll show up, after a day or two of buffer time, in DCSOps Staging.
@@ -95,7 +100,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
   Frank, and Frank will make sure to script them up so they appear in
   DCSOps Prod once we go live with realigned DCSOps Production.
 
-* **July 25**: *Put realigned DCSops into production.*
+* **August 1**: *Put realigned DCSops into production.*
 
   Push fully-realigned-and-tested DCSOps to Production, and have
   DCSOps Prod resume importing data from VC Prod.
