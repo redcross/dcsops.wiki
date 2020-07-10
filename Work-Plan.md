@@ -442,6 +442,11 @@ Coastal Regions.
 
 * Add a "Shift Notes" link (`https://www.dcsops.org/scheduler/shift_notes`) to the "DAT Scheduling" page.
 
+  This got scoped increased to including a popup on the responder console to
+  display current shift notes if there are any to display.  So technically
+  the estimation moved to "small," but it was worth it for the functionality
+  improvement.
+
   Status: **Code Complete, In Branch 207-shift-notes-link**
 
   ([#207](https://github.com/redcross/arcdata/issues/207)) 
@@ -460,7 +465,10 @@ Coastal Regions.
 
   - Remove Spreadsheet links.
 
-    Status: **Researched, having followup conversation**
+    This definition changed to be removing the grid, and renaming "Spreadsheet."  And by removing grid, we mean
+    ripping it out of the codebase.
+
+    Status: ***Code Complete, In Branch 187-rename-spreadsheet**
 
     ([#187](https://github.com/redcross/arcdata/issues/187)) 
 
