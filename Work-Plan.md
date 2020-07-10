@@ -418,6 +418,8 @@ Coastal Regions.
 
 * On the "Contact Info" button, add the phrase "Text messaging not enabled" to encourage volunteers to set their mobile phone preferences.
 
+  Status: **Code Complete, In Branch 189-add-messaging-to-contact-button**
+
   ([#189](https://github.com/redcross/arcdata/issues/189)) 
 
   *(est: small)*
