@@ -412,6 +412,8 @@ Coastal Regions.
 
 * Change the transactional e-mail provider from Postmark to SendGrid.
 
+  Status: **Because this involves a third party dependency, will wait until after #126 (above) is merged**
+
   ([#213](https://github.com/redcross/arcdata/issues/213)) 
 
   *(est: small)*
