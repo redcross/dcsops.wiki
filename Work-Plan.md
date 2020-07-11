@@ -402,6 +402,8 @@ Coastal Regions.
 
 * Create a "Response Status" field separate from "Incident Types".  (Not related to the Heroku upgrade, but should be included in this phase of work because it is causing issues in the system today.)
 
+  Status: **First pass done, awaiting design feedback, in branch 205-create-invalid-reason-field**
+
   ([#205](https://github.com/redcross/arcdata/issues/205)) 
 
   *(est: medium)*
