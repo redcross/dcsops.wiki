@@ -1,3 +1,102 @@
+## 2020-07-13 4pm ET: ARC/OTS ninth regular check-in meeting.
+   Attending: Darlene, Andy, Steven, Jim, Karl
+
+* Volunteer Connection import has been temporarily turned off (as planned).
+
+* Spreadsheets just got completed today; final realignment work can start.
+
+  Jim has a call with Frank coming up.  The last bits of the (rather
+  complex) New York spreadsheet just came in; Jim will update them,
+  and then OTS starts adjusting DCSOps.  We expect there will still be
+  cleanups and tweaks even after DCSOps is realigned, though.
+
+* Dealing with bot attacks that route straight to IP address.
+
+  Some of the bot requests for random paths appear to be coming in via
+  direct IP address connections rather than through a DNS query.  If
+  the bot had used a DNS query, it would have been routed through the
+  Expedited WAF filter, and then Heroku would have handled it and
+  DCSOps would never have even seen the connection (and thus the
+  request wouldn't have caused DCSOps any problems).
+
+  However, what we're seeing in the logs is requests being made
+  *specifically for paths that we know we have filters for in WAF*,
+  which means that the requests must not be using DNS queries --
+  instead, the bots are using DCSOps's IP address directly.
+
+  Frank is talking to Heroku's Expedited WAF team about this.  They've
+  been pretty responsive in the past, and we expect to have an answer
+  soon.  Karl will update us next week (or sooner) about progress.
+
+* Jim is also working on two other issues.
+
+  One that Karl didn't catch (cough cough) and the other about
+  improving map boundaries on main Incidents page.
+
+* [Issue #166](https://github.com/redcross/arcdata/issues/166) may go on a future SOW.
+
+  This is about making DCSOps's access controls more sophisticated, by
+  giving each regional administrator the ability to perform admin
+  tasks for just that region.  Implementing this is an important step
+  to making DCSOps group-administratable (which would take some of the
+  burden off Jim, or at least give Jim the option of delegating
+  certain things when there is an administrator available to take them
+  over).
+
+  By next week, Karl will have an estimate of how much effort that
+  task will take.  If it's a little, we're likely to just unofficially
+  include it in the FY20+FY21 work.  If it's a lot, then it will need
+  to be in a new SOW.  We don't know yet; today was just laying out
+  the possibilities, and we'll make the decision later.
+
+## 2020-07-13 Frank/Karl sync-up
+
+* Production service timeouts due to bot path-probes.
+
+  In our logs, we're seeing paths being probed that we know we've set
+  up Expedited WAF filters to block.  This means that the requesters
+  (the bots) are not using DNS to look up DCSOps (because Expedited
+  WAF interposes its own server via DNS record), but instead the bots
+  already know DCSOps's actual IP address and are just connecting to
+  that directly.
+
+  Frank is talking to the WAF team.  They've been very responsive; we
+  expect to get a solution from them.
+
+* Everything in FY20 and FY20 is done except for these:
+
+  - Realignment itself (starting now)
+  - VC Import query update
+  - Full Rails upgrade
+  - Postmark->Sendgrid transition (should wait for Rails 6)
+
+* Jim has sent some realignment spreadsheets.
+
+  They weren't done as of this meeting, but note that they were
+  finished later today.
+
+* Today is the day to turn off the VC import.
+
+* VC finished writing their new query on Friday.
+
+  Frank will start looking at and testing it today.
+
+* [Issue #166](https://github.com/redcross/arcdata/issues/166).
+
+  This should get done, but it's not clear it's part of this SOW.
+  Karl will mention this to the folks at NHQ.
+
+## 2020-07-12 11:15pm Jim/Karl impromptu call re request timeouts
+
+Jim just did a dyno restart after DCSOps was showing slowness and
+showing lots of critical errors in the Heroku Dashboard.
+
+We discussed why Expedited WAF does not apear to be protecting us from
+those bot probes.  Karl speculated that it's because the paths being
+probed are different every time.  (But in a meeting the next day, Karl
+learned from Frank that the issue is something totally different,
+though; see those notes for details.)
+
 ## 2020-07-06 4pm ET: ARC/OTS eighth regular check-in meeting.
 
 (Attending: Darlene, Andy, Steven, Jim, Karl.)
