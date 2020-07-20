@@ -1,3 +1,64 @@
+## 2020-07-20 4pm ET: ARC/OTS tenth regular check-in meeting.
+   Attending: Ahmed, Andy, Jim, Steve, Karl.  (Darlene out today.)
+
+* VC synchronization is still disconnected.  Everything still works.
+
+* Internal realignment is now happening.
+
+  The regional spreadsheets are done; we're doing the core realignment
+  work, based on those spreadsheets.
+
+* DCSOps will need a testing period for the realignment.
+
+  If Volunteer Connection isn't ready for DCSOps to rejoin it by
+  Monday or Tuesday of next week, our August 1st go-live date for
+  DCSOps may need to be pushed later, because there needs to be enough
+  time for the regional admins to test the staging version of
+  re-aligned DCSOps that we're going to roll out first.
+
+* Bot attacks are solved now.
+
+  We talked to Heroku and got the "Expedited WAF" filters to protect
+  `www.dcsops.org` as well as `dcsops.org` (we had thought that would
+  happen automatically, but it turns out not).  Since then, the
+  request timeeouts are no longer happening.  So we consider this
+  problem solved now, at least until we see some new incident.
+
+* [Issue #166](https://github.com/redcross/arcdata/issues/166) estimate.
+
+  This is about per-regional-admin access controls.  We discussed cost
+  (I usually don't put work estimates into the public meeting notes,
+  but it was a fairly small cost, and Darlene received it last week
+  and incorporated it into budget planning.)
+
+* [Issue #257](https://github.com/redcross/arcdata/issues/257).
+
+  Regions that have external call centers (other than DirectLine in
+  CA) have been creating user accounts in VC so that the call centers
+  can log in and see the schedules.  We would prefer to put up a
+  single web page with the data that the call center needs, rather
+  than having them log in with these bot accounts.
+
+  Solution: Use a local login (not VC-based login) for each call
+  center, and have a page that call center goes to to get the data
+  they need.
+
+  Karl to estimate this for next week's meeting or sooner.  He's
+  pretty sure it will be small (e.g., comparable to issue #166 above).
+
+* Technical support during immediate post-realignment period.
+
+  Currently Jim does tech support via Zendesk.  For the next month or
+  two, he'd like to create a Zendesk user account for each region.  So
+  that's 5x9x2 == $90, for a month or two at the most.  That way Jim
+  can assign requests out to the appropriate person during the
+  heavy-support period that's coming up right after the realignment.
+
+  Steve and Andy will discuss (with Jim) whether getting in-house
+  support desk accounts is better, but everyone seemed to agree that a
+  solution would be found one way or the other, and just using Zendesk
+  is one plausible solution.
+
 ## 2020-07-13 4pm ET: ARC/OTS ninth regular check-in meeting.
    Attending: Darlene, Andy, Steven, Jim, Karl
 
