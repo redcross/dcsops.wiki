@@ -587,3 +587,15 @@ including them here to help track them.
   Status: **Code Complete, In Branch 254-motd-admin-default-value**
 
   *(est: tiny)*
+
+## DAT Scheduling
+
+* Output json for `/scheduler/on_call`
+
+  This may change to a more substantial project (medium sized), rather than what's
+  listed in the issue, which would be small.
+
+  ([#254](https://github.com/redcross/arcdata/issues/254))
+
+  *(est: small - medium)*
+
