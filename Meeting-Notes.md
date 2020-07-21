@@ -21,7 +21,7 @@
   We talked to Heroku and got the "Expedited WAF" filters to protect
   `www.dcsops.org` as well as `dcsops.org` (we had thought that would
   happen automatically, but it turns out not).  Since then, the
-  request timeeouts are no longer happening.  So we consider this
+  request timeouts are no longer happening.  So we consider this
   problem solved now, at least until we see some new incident.
 
 * [Issue #166](https://github.com/redcross/arcdata/issues/166) estimate.
@@ -29,7 +29,7 @@
   This is about per-regional-admin access controls.  We discussed cost
   (I usually don't put work estimates into the public meeting notes,
   but it was a fairly small cost, and Darlene received it last week
-  and incorporated it into budget planning.)
+  and incorporated it into budget planning).
 
 * [Issue #257](https://github.com/redcross/arcdata/issues/257).
 
