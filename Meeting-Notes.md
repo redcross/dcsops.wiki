@@ -1,3 +1,24 @@
+## 2020-07-27 4pm ET: ARC/OTS eleventh regular check-in meeting.
+
+(Agenda in progress.)
+
+* Changes staged for testing on 21 July.
+  - [#253](https://github.com/redcross/arcdata/issues/253)
+  - [#143](https://github.com/redcross/arcdata/issues/143)
+  - [#208](https://github.com/redcross/arcdata/issues/208)
+  - [#198](https://github.com/redcross/arcdata/issues/198)
+  - [#209](https://github.com/redcross/arcdata/issues/209)
+  - [#223](https://github.com/redcross/arcdata/issues/223)
+  - [#199](https://github.com/redcross/arcdata/issues/199)
+  - [#224](https://github.com/redcross/arcdata/issues/224)
+  - [#225](https://github.com/redcross/arcdata/issues/225)
+  - [#201](https://github.com/redcross/arcdata/issues/201)
+  - [#140](https://github.com/redcross/arcdata/issues/140)
+  - [#141](https://github.com/redcross/arcdata/issues/141)
+  - [#209](https://github.com/redcross/arcdata/issues/209)
+  - [#211](https://github.com/redcross/arcdata/issues/211)
+  - [#212](https://github.com/redcross/arcdata/issues/212)
+
 ## 2020-07-20 4pm ET: ARC/OTS tenth regular check-in meeting.
    Attending: Ahmed, Andy, Jim, Steve, Karl.  (Darlene out today.)
 
