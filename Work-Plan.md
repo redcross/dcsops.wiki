@@ -194,7 +194,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Change entity names throughout application to align with Red Cross nomenclature.  For example: "Chapter" -> "Region"; "Counties"+"Territories" -> "Response Areas"; "Roles" -> "Capabilities"; etc.
 
-  Status: **In Staging**
+  Status: **In Staging, Reviewed by Redcross**
 
   ([#185](https://github.com/redcross/arcdata/issues/185)) 
 
@@ -233,7 +233,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Create and display new regional boundaries maps. 
 
-  Status: **Code Complete, Merged to main**
+  Status: **In Staging**
 
   ([#253](https://github.com/redcross/arcdata/issues/253)) 
 
@@ -247,7 +247,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * For "Recent Incidents", display the street name between the city and incident number.  
 
-  Status: **Code Complete, Merged to main**
+  Status: **In Staging**
 
   ([#143](https://github.com/redcross/arcdata/issues/143), [#208](https://github.com/redcross/arcdata/issues/208)) 
 
@@ -255,7 +255,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * After clicking "Submit Incident Report", bypass the "Currently Open Incidents" page and go directly to the "Create Incident" page.
 
-  Status: **Code Complete, Merged to main**
+  Status: **In Staging**
 
   ([#198](https://github.com/redcross/arcdata/issues/198), [#209](https://github.com/redcross/arcdata/issues/209)) 
 
@@ -263,7 +263,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Paginate the "Currently Open Incidents" page
 
-  Status: **Code Complete, Merged to main**
+  Status: **In Staging**
 
   ([#223](https://github.com/redcross/arcdata/issues/223)) 
 
@@ -271,7 +271,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Create a link to access the "Currently Open Incidents" page (see below).
 
-  Status: **Code Complete, Merged to main**  (Note: Was done as part of #198 bove)
+  Status: **In Staging**  (Note: Was done as part of #198 bove)
 
   ([#199](https://github.com/redcross/arcdata/issues/199)) 
 
@@ -279,7 +279,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Fix the "Current Activity..." link.
 
-  Status: **Code Complete, Merged to main**
+  Status: **In Staging**
 
   ([#224](https://github.com/redcross/arcdata/issues/224)) 
 
@@ -290,7 +290,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 * Change "Submit Incident Report" button to "Submit Incident Report: Manually".
   (That's the unscripted version.)
 
-  Status: **Code Complete, Merged to main**
+  Status: **In Staging**
 
   Add "Submit Incident Report: Dispatch Console" button.
 
@@ -302,7 +302,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Create a way for closing open incident reports listed on the "Currently Open Incidents" page without having to complete all mandatory fields.
 
-  Status: **Code Complete, Merged to main**
+  Status: **In Staging**
 
   ([#201](https://github.com/redcross/arcdata/issues/201)) 
 
@@ -320,7 +320,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Permit resending of recruitment messages from the Responder Console and individual messaging to unassigned responders.
 
-  Status: **Code Complete, Merged to main**
+  Status: **In Staging**
 
   ([#140](https://github.com/redcross/arcdata/issues/140)) 
 
@@ -328,7 +328,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * In the Responder Console, increase the size of the Recruitment message window so that the full message can be seen and edited.
 
-  Status: **Code Complete, Merged to main**
+  Status: **In Staging**
 
   ([#141](https://github.com/redcross/arcdata/issues/141)) 
 
@@ -338,7 +338,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Change the "NorCen Dispatch Console" homepage link so that users bypass the "NorCen Dispatch DAT Incidents" and "Disaster Dispatch/New Incident" page and land on the "Dispatch New Incident" page where they can immediately start creating a new incident.
 
-  Status: **Code Complete, Merged to main**
+  Status: **In Staging**
 
   ([#209](https://github.com/redcross/arcdata/issues/209))
 
@@ -346,7 +346,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * On the "Disaster Dispatch" page accessed via clicking the "NorCen Dispatch Console" homepage button and then the "Dispatch Console" button, create a way to de-list or close the incidents listed under the "Dispatching Incidents" heading.
 
-  Status: **Code Complete, Merged to main**
+  Status: **In Staging**
 
   ([#211](https://github.com/redcross/arcdata/issues/211)) 
 
@@ -354,7 +354,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * On the page presented after a new incident is created using the "NorCen Dispatch Console", modify text.
 
-  Status: **Code Complete, Merged to main**
+  Status: **In Staging**
 
   ([#212](https://github.com/redcross/arcdata/issues/212)) 
 
