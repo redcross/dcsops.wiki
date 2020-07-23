@@ -84,6 +84,53 @@
     "On the page presented after a new incident is created using the
     NorCen Dispatch Console, modify text"
 
+## 2020-07-23 8am CDT: Frank / Jim chat about things
+
+On the agenda was:
+
+* Changes to One Drive files
+
+  Jim will be making changes to the One Drive files, with the changes in red
+  so that he can track, though that won't affect the script code
+
+* Shift Categoires
+
+  Shift Categories are referenced in the sheets that don't exist in the system,
+  which needs to be fixed.  Jim to take care of.
+
+* How to record "Monday, 6AM - Friday, 6PM"
+
+  This is unclear how to represent in the system, however the scripts can
+  be built with default values, which will be changed after the system
+  is live.
+
+* Dispatch Configs
+  
+  These can be scripted, though Jim will update the sheets to add names
+  at a later date.  For now, the names will be the shift territories.
+
+
+* Outside logins (SSO, Call Centers)
+
+  The big question is about information that outside call centers use
+  to get access to on call personnel.  Currently there are public pages
+  through periscope and a page that Jason Winget creates, which is
+  not a good way.  Jim and Karl to follow up later.  Various solutions
+  disccused between Frank and Jim include:
+
+  * Create volunteer connection accounts for these users, with positions
+    that limit them to specifically these pages.  VC may not be on board
+    with that.
+
+  * Create a hidden public link - bad security, easy to implement
+
+  * Enable local logins in DCSOps for outside sources that aren't strictly
+    volunteers.  Currently impossible to do in DCSOps through the active
+    admin interface, and may be brittle when keeping in step with how
+    DCSOps handles VC imports.
+
+  * Issues 209/212/225 - staging not configured, Frank to fix (done)
+
 ## 2020-07-20 4pm ET: ARC/OTS tenth regular check-in meeting.
    Attending: Ahmed, Andy, Jim, Steve, Karl.  (Darlene out today.)
 
