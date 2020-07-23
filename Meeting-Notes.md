@@ -4,20 +4,85 @@
 
 * Changes staged for testing on 21 July.
   - [#253](https://github.com/redcross/arcdata/issues/253)
+
+    "Move scope map configuration from fusion tables to inline
+    polygon"
+
   - [#143](https://github.com/redcross/arcdata/issues/143)
+
+    "On the main Incidents page, for Recent Incidents, display the
+    street name between the city and incident number"
+
   - [#208](https://github.com/redcross/arcdata/issues/208)
+
+    "On the main Incidents page, for Recent Incidents, display the
+    street name between the city and incident number"
+
   - [#198](https://github.com/redcross/arcdata/issues/198)
+
+    "After clicking Submit Incident Report on the main Incidents page,
+    bypass the Currently Open Incidents page and go directly to the
+    Create Incident page"
+
   - [#209](https://github.com/redcross/arcdata/issues/209)
+
+    "Change the NorCen Dispatch Console homepage link so that users
+    bypass the NorCen Dispatch DAT Incidents and Disaster Dispatch/New
+    Incident page and land on the Dispatch New Incident page where
+    they can immediately start creating a new incident"
+
   - [#223](https://github.com/redcross/arcdata/issues/223)
+
+    "Paginate the \"Currently Open Incidents\" page."
+
   - [#199](https://github.com/redcross/arcdata/issues/199)
+
+    "Create a link on the main Incidents page to access the Currently
+    Open Incidents page"
+
   - [#224](https://github.com/redcross/arcdata/issues/224)
+
+    "Fix the \"Current Activity\" link."
+
   - [#225](https://github.com/redcross/arcdata/issues/225)
+
+    "Distinguish between manual and scripted for \"Submit Incident
+    Report\"."
+
   - [#201](https://github.com/redcross/arcdata/issues/201)
+
+    "Create a way for closing open incident reports listed on the
+    Currently Open Incidents page without having to complete all
+    mandatory fields"
+
   - [#140](https://github.com/redcross/arcdata/issues/140)
+
+    "Permit resending of recruitment messages from the Responder
+    Console and individual messaging to unassigned responders"
+
   - [#141](https://github.com/redcross/arcdata/issues/141)
+
+    "In the Responder Console, increase the size of the Recruitment
+    message window so that the full message can be seen and edited"
+
   - [#209](https://github.com/redcross/arcdata/issues/209)
+
+    "Change the NorCen Dispatch Console homepage link so that users
+    bypass the NorCen Dispatch DAT Incidents and Disaster Dispatch/New
+    Incident page and land on the Dispatch New Incident page where
+    they can immediately start creating a new incident"
+
   - [#211](https://github.com/redcross/arcdata/issues/211)
+
+    "On the Disaster Dispatch page accessed via clicking the NorCen
+    Dispatch Console homepage button and then the Dispatch Console
+    button, create a way to delete the incidents listed under the
+    Dispatching Incidents heading"
+
   - [#212](https://github.com/redcross/arcdata/issues/212)
+
+    "On the page presented after a new incident is created using the
+    NorCen Dispatch Console, modify text"
 
 ## 2020-07-20 4pm ET: ARC/OTS tenth regular check-in meeting.
    Attending: Ahmed, Andy, Jim, Steve, Karl.  (Darlene out today.)
