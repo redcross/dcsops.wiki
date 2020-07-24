@@ -84,6 +84,40 @@
     "On the page presented after a new incident is created using the
     NorCen Dispatch Console, modify text"
 
+* Followup issues
+
+  - [#264](https://github.com/redcross/arcdata/issues/264)
+
+    "When attempting to add a New Price List Item, the application
+    crashes"
+
+  - [#263](https://github.com/redcross/arcdata/issues/263)
+
+    "In the Dispatch New Incident script, modify the wording of two
+    'questions' and add a Notification Source pop-up menu"
+
+  - [#262](https://github.com/redcross/arcdata/issues/262)
+
+    "Add to Regional Config and Regional Admin capabilities the
+    ability to change an incident report’s date"
+
+  - [#261](https://github.com/redcross/arcdata/issues/261)
+
+    "Hide ‘Team Lead Trainee’ from the Response* pop-up menu"
+
+  - [#260](https://github.com/redcross/arcdata/issues/260)
+
+    "Modify the IIR template"
+
+  - [#259](https://github.com/redcross/arcdata/issues/259)
+
+    "When calculating mileage, sum for only ‘Team Lead’ and
+    ‘Responders’"
+
+  - [#258](https://github.com/redcross/arcdata/issues/258)
+
+    "Create a DCSOps Sandbox for volunteer training"
+
 ## 2020-07-23 8am CDT: Frank / Jim chat about things
 
 On the agenda was:
