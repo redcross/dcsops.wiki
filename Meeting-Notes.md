@@ -118,6 +118,8 @@
 
     "Create a DCSOps Sandbox for volunteer training"
 
+RC Cares syncing
+
 ## 2020-07-23 8am CDT: Frank / Jim chat about things
 
 On the agenda was:
@@ -127,7 +129,7 @@ On the agenda was:
   Jim will be making changes to the One Drive files, with the changes in red
   so that he can track, though that won't affect the script code
 
-* Shift Categoires
+* Shift Categories
 
   Shift Categories are referenced in the sheets that don't exist in the system,
   which needs to be fixed.  Jim to take care of.
