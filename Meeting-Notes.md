@@ -3,122 +3,101 @@
 (Agenda in progress.)
 
 * Changes staged for testing on 21 July.
-  - [#253](https://github.com/redcross/arcdata/issues/253)
 
-    "Move scope map configuration from fusion tables to inline
-    polygon"
+  - [#253](https://github.com/redcross/arcdata/issues/253):
+    *Move scope map configuration from fusion tables to inline
+    polygon*
 
-  - [#143](https://github.com/redcross/arcdata/issues/143)
+  - [#143](https://github.com/redcross/arcdata/issues/143):
+    *On the main Incidents page, for Recent Incidents, display the
+    street name between the city and incident number*
 
-    "On the main Incidents page, for Recent Incidents, display the
-    street name between the city and incident number"
+  - [#208](https://github.com/redcross/arcdata/issues/208):
+    *On the main Incidents page, for Recent Incidents, display the
+    street name between the city and incident number*
 
-  - [#208](https://github.com/redcross/arcdata/issues/208)
-
-    "On the main Incidents page, for Recent Incidents, display the
-    street name between the city and incident number"
-
-  - [#198](https://github.com/redcross/arcdata/issues/198)
-
-    "After clicking Submit Incident Report on the main Incidents page,
+  - [#198](https://github.com/redcross/arcdata/issues/198):
+    *After clicking Submit Incident Report on the main Incidents page,
     bypass the Currently Open Incidents page and go directly to the
-    Create Incident page"
+    Create Incident page*
 
-  - [#209](https://github.com/redcross/arcdata/issues/209)
-
-    "Change the NorCen Dispatch Console homepage link so that users
+  - [#209](https://github.com/redcross/arcdata/issues/209):
+    *Change the NorCen Dispatch Console homepage link so that users
     bypass the NorCen Dispatch DAT Incidents and Disaster Dispatch/New
     Incident page and land on the Dispatch New Incident page where
-    they can immediately start creating a new incident"
+    they can immediately start creating a new incident*
 
-  - [#223](https://github.com/redcross/arcdata/issues/223)
+  - [#223](https://github.com/redcross/arcdata/issues/223):
+    *Paginate the \"Currently Open Incidents\" page.*
 
-    "Paginate the \"Currently Open Incidents\" page."
+  - [#199](https://github.com/redcross/arcdata/issues/199):
+    *Create a link on the main Incidents page to access the Currently
+    Open Incidents page*
 
-  - [#199](https://github.com/redcross/arcdata/issues/199)
+  - [#224](https://github.com/redcross/arcdata/issues/224):
+    *Fix the \"Current Activity\" link.*
 
-    "Create a link on the main Incidents page to access the Currently
-    Open Incidents page"
+  - [#225](https://github.com/redcross/arcdata/issues/225):
+    *Distinguish between manual and scripted for \"Submit Incident
+    Report\".*
 
-  - [#224](https://github.com/redcross/arcdata/issues/224)
-
-    "Fix the \"Current Activity\" link."
-
-  - [#225](https://github.com/redcross/arcdata/issues/225)
-
-    "Distinguish between manual and scripted for \"Submit Incident
-    Report\"."
-
-  - [#201](https://github.com/redcross/arcdata/issues/201)
-
-    "Create a way for closing open incident reports listed on the
+  - [#201](https://github.com/redcross/arcdata/issues/201):
+    *Create a way for closing open incident reports listed on the
     Currently Open Incidents page without having to complete all
-    mandatory fields"
+    mandatory fields*
 
-  - [#140](https://github.com/redcross/arcdata/issues/140)
+  - [#140](https://github.com/redcross/arcdata/issues/140):
+    *Permit resending of recruitment messages from the Responder
+    Console and individual messaging to unassigned responders*
 
-    "Permit resending of recruitment messages from the Responder
-    Console and individual messaging to unassigned responders"
+  - [#141](https://github.com/redcross/arcdata/issues/141):
+    *In the Responder Console, increase the size of the Recruitment
+    message window so that the full message can be seen and edited*
 
-  - [#141](https://github.com/redcross/arcdata/issues/141)
-
-    "In the Responder Console, increase the size of the Recruitment
-    message window so that the full message can be seen and edited"
-
-  - [#209](https://github.com/redcross/arcdata/issues/209)
-
-    "Change the NorCen Dispatch Console homepage link so that users
+  - [#209](https://github.com/redcross/arcdata/issues/209):
+    *Change the NorCen Dispatch Console homepage link so that users
     bypass the NorCen Dispatch DAT Incidents and Disaster Dispatch/New
     Incident page and land on the Dispatch New Incident page where
-    they can immediately start creating a new incident"
+    they can immediately start creating a new incident*
 
-  - [#211](https://github.com/redcross/arcdata/issues/211)
-
-    "On the Disaster Dispatch page accessed via clicking the NorCen
+  - [#211](https://github.com/redcross/arcdata/issues/211):
+    *On the Disaster Dispatch page accessed via clicking the NorCen
     Dispatch Console homepage button and then the Dispatch Console
     button, create a way to delete the incidents listed under the
-    Dispatching Incidents heading"
+    Dispatching Incidents heading*
 
-  - [#212](https://github.com/redcross/arcdata/issues/212)
-
-    "On the page presented after a new incident is created using the
-    NorCen Dispatch Console, modify text"
+  - [#212](https://github.com/redcross/arcdata/issues/212):
+    *On the page presented after a new incident is created using the
+    NorCen Dispatch Console, modify text*
 
 * Followup issues
 
-  - [#264](https://github.com/redcross/arcdata/issues/264)
+  - [#264](https://github.com/redcross/arcdata/issues/264):
+    *When attempting to add a New Price List Item, the application
+    crashes*
 
-    "When attempting to add a New Price List Item, the application
-    crashes"
+  - [#263](https://github.com/redcross/arcdata/issues/263):
+    *In the Dispatch New Incident script, modify the wording of two
+    'questions' and add a Notification Source pop-up menu*
 
-  - [#263](https://github.com/redcross/arcdata/issues/263)
+  - [#262](https://github.com/redcross/arcdata/issues/262):
+    *Add to Regional Config and Regional Admin capabilities the
+    ability to change an incident report’s date*
 
-    "In the Dispatch New Incident script, modify the wording of two
-    'questions' and add a Notification Source pop-up menu"
+  - [#261](https://github.com/redcross/arcdata/issues/261):
+    *Hide ‘Team Lead Trainee’ from the Response* pop-up menu*
 
-  - [#262](https://github.com/redcross/arcdata/issues/262)
+  - [#260](https://github.com/redcross/arcdata/issues/260):
+    *Modify the IIR template*
 
-    "Add to Regional Config and Regional Admin capabilities the
-    ability to change an incident report’s date"
+  - [#259](https://github.com/redcross/arcdata/issues/259):
+    *When calculating mileage, sum for only ‘Team Lead’ and
+    ‘Responders’*
 
-  - [#261](https://github.com/redcross/arcdata/issues/261)
+  - [#258](https://github.com/redcross/arcdata/issues/258):
+    *Create a DCSOps Sandbox for volunteer training*
 
-    "Hide ‘Team Lead Trainee’ from the Response* pop-up menu"
-
-  - [#260](https://github.com/redcross/arcdata/issues/260)
-
-    "Modify the IIR template"
-
-  - [#259](https://github.com/redcross/arcdata/issues/259)
-
-    "When calculating mileage, sum for only ‘Team Lead’ and
-    ‘Responders’"
-
-  - [#258](https://github.com/redcross/arcdata/issues/258)
-
-    "Create a DCSOps Sandbox for volunteer training"
-
-RC Cares syncing
+* RC Cares synchronization
 
 ## 2020-07-23 8am CDT: Frank / Jim chat about things
 
