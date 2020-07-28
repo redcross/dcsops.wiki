@@ -1,18 +1,79 @@
-## 2020-07-27 4pm ET: ARC/OTS eleventh regular check-in meeting.
+## 2020-07-28 10am CT: Frank/Karl check-in.
 
-(Agenda in progress.)
+* Rails status
+
+  4.2 is in staging, on a new Heroku stack.  (Hwoever, printing may or
+  may not be working -- right now it can only be tested on production,
+  because the PDF rendering stack is so complicated.)
+
+  Todd left us with a clear path to 5.  Frank needs to integrate that
+  work with the work Frank has already done, which will be "a task".
+  Todd says that 5->6 after that shouldn't be too hard, it's just that
+  he didn't get there.  So plan is after realignment is done, we're
+  going to merge in all FY21 stuff, then immediately after that Frank
+  will do the Rails 5 completion and push it to production.  (Jim's
+  vacation starts to be a factor in the timing here.)
+
+* Schedule
+
+  Frank guesses last week in August for actual completion of
+  realignment work.  But note that we don't want to then push a Rails
+  5 upgrade right when Jim goes on vacation -- we want a couple of
+  weeks with Jim around to test it.
+
+* Dockerization and sample data
+
+  Turns out that no one's no one's ever actually tried it.  But it
+  would only take Frank a little bit of time.
+
+  Karl will tell Steve et al that we can dockerize if that will help.
+
+  For non-RC contributors, there would still be an issue about
+  production data.  The seed data is not sufficient to test the app
+  (e.g., "Does this look good for New York?" etc).  Giving RC people
+  production data is fine, but this won't be an option for some
+  volunteers, or maybe those volunteers would need to sign NDAs.
+
+## 2020-07-28 9:30am ET: ARC/OTS eleventh regular check-in meeting.
+
+Darlene, Andy, Steven, Latish, Heather, Jason, Jim, Karl
+
+(Heather Johnson and Jason Shapiro joined for the first time today;
+they're replacing Rod Tolbert, who's changed positions.)
+
+* Testing status
+  
+  Jim met with all the regions yesterday and let them know that they
+  can go in and start testing.
+
+  A number of regions' Volunteer Connection positions are not yet
+  ready to synchronize with DCSOps (i.e., DCSOps is ahead of VC in
+  terms of position creation), so there's still some back-and-forth
+  with the Volunteer Services team, which decided not to make any of
+  those changes available until they're all ready, which will happen
+  on this coming Friday.
+
+  (However, the queries that we *are* pulling from VC are working fine,
+  which is good to know.)
+
+  This situation leaves are go-live date in flux, given that this
+  means we can't really start testing realigned DCSOps until Friday.
+  Our plan is to produce a list of positions that aren't matching and
+  hand it back to Volunteer Services so they can make any corrections
+  necessary.
+
+  Andy and Jim discussed adjustment to go-live date.  Currently it
+  says August 1st.  Now tentatively pushed out to the 8th.
 
 * Changes staged for testing on 21 July.
+
+  These changes have now been tested and everything seems fine.
 
   - [#253](https://github.com/redcross/arcdata/issues/253):
     *Move scope map configuration from fusion tables to inline
     polygon*
 
-  - [#143](https://github.com/redcross/arcdata/issues/143):
-    *On the main Incidents page, for Recent Incidents, display the
-    street name between the city and incident number*
-
-  - [#208](https://github.com/redcross/arcdata/issues/208):
+  - [#143](https://github.com/redcross/arcdata/issues/143), [#208](https://github.com/redcross/arcdata/issues/208):
     *On the main Incidents page, for Recent Incidents, display the
     street name between the city and incident number*
 
@@ -28,18 +89,18 @@
     they can immediately start creating a new incident*
 
   - [#223](https://github.com/redcross/arcdata/issues/223):
-    *Paginate the \"Currently Open Incidents\" page.*
+    *Paginate the "Currently Open Incidents" page.*
 
   - [#199](https://github.com/redcross/arcdata/issues/199):
     *Create a link on the main Incidents page to access the Currently
     Open Incidents page*
 
   - [#224](https://github.com/redcross/arcdata/issues/224):
-    *Fix the \"Current Activity\" link.*
+    *Fix the "Current Activity" link.*
 
   - [#225](https://github.com/redcross/arcdata/issues/225):
-    *Distinguish between manual and scripted for \"Submit Incident
-    Report\".*
+    *Distinguish between manual and scripted for "Submit Incident
+    Report".*
 
   - [#201](https://github.com/redcross/arcdata/issues/201):
     *Create a way for closing open incident reports listed on the
@@ -54,12 +115,6 @@
     *In the Responder Console, increase the size of the Recruitment
     message window so that the full message can be seen and edited*
 
-  - [#209](https://github.com/redcross/arcdata/issues/209):
-    *Change the NorCen Dispatch Console homepage link so that users
-    bypass the NorCen Dispatch DAT Incidents and Disaster Dispatch/New
-    Incident page and land on the Dispatch New Incident page where
-    they can immediately start creating a new incident*
-
   - [#211](https://github.com/redcross/arcdata/issues/211):
     *On the Disaster Dispatch page accessed via clicking the NorCen
     Dispatch Console homepage button and then the Dispatch Console
@@ -70,7 +125,24 @@
     *On the page presented after a new incident is created using the
     NorCen Dispatch Console, modify text*
 
-* Followup issues
+* Potential followup issues
+
+  Karl has done effort estimates (and attached corresponding labels)
+  for all of these potential followup issues.  They were not part of
+  the FY21 list, but some of them may be small enough that we can just
+  do them, and in any case we're very happy to review any patches
+  coming from others (just as part of regular maintenance).  Karl will
+  reiterate that in a followup email after this meeting.
+
+  - [#166](https://github.com/redcross/arcdata/issues/166):
+    *Per-regional-admin access controls.*
+
+    Already estimated -- see [previous notes](https://github.com/redcross/arcdata/wiki/Meeting-Notes#2020-07-20-4pm-et-arcots-tenth-regular-check-in-meeting).
+
+  - [#257](https://github.com/redcross/arcdata/issues/257):
+    *Provide way for call centers to get list of on-call people.*
+
+    Comparable in effort to #166 above, but probably somewhat smaller.
 
   - [#264](https://github.com/redcross/arcdata/issues/264):
     *When attempting to add a New Price List Item, the application
@@ -85,10 +157,18 @@
     ability to change an incident report’s date*
 
   - [#261](https://github.com/redcross/arcdata/issues/261):
-    *Hide ‘Team Lead Trainee’ from the Response* pop-up menu*
+    *Hide ‘Team Lead Trainee’ from the Response pop-up menu*
+
+    This would be a good issue for a new contributor to try.
 
   - [#260](https://github.com/redcross/arcdata/issues/260):
     *Modify the IIR template*
+
+    This would also be a good issue for a new contributor to try.
+    Steve mentioned that he might have a go at it; OTS will keep an
+    eye out for activity from Steve in the issue or for a [pull
+    request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests)
+    from Steve.
 
   - [#259](https://github.com/redcross/arcdata/issues/259):
     *When calculating mileage, sum for only ‘Team Lead’ and
@@ -97,7 +177,22 @@
   - [#258](https://github.com/redcross/arcdata/issues/258):
     *Create a DCSOps Sandbox for volunteer training*
 
+* We expanded the Expedited WAF protection based on more bot attacks.
+
+  The bot queried some new paths; we blocked those paths.
+
 * RC Cares synchronization
+
+  Can DCSOps with RC Cares in the same way we currently do with CAS?
+  RC Cares is built on Salesforce, so it certainly *could* have APIs
+  that are available to DCSOps, but we don't yet know if it will.
+
+  Latish will investigate getting a user story about this added to the
+  RC Cares project, so they at least know that this issue exists.
+
+  (Note that historical case data in CAS will just be archived, in
+  some way that one can reach it, but the existing "View in CAS" links
+  will break.)
 
 ## 2020-07-23 8am CDT: Frank / Jim chat about things
 
@@ -397,7 +492,7 @@ those on a change-by-change basis.
   are abstract layer that sits on top of regions, so that you can
   arbitrarily create new views into DCSOps.  E.g., Jim could create a
   scope called "Pacific Division" and tell it to cover the four
-  regions in the Pacific, so that he'd have a fooo for querying
+  regions in the Pacific, so that he'd have a scope for querying
   purposes.)
 
   Frank and Jim discussed referential integrity issues and came to a
