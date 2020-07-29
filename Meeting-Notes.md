@@ -1,3 +1,11 @@
+## 2020-07-29 3:30pm CT: Frank/Karl discussion about PII data.
+
+   **DECISION**: Data (e.g., spreadsheets) that identify particular
+   Red Cross staff or volunteers by name and/or by internal ID number
+   will not live in the public repository.  They will be checked in to
+   a private area in SVN, and referred to from the open source scripts
+   that make use of that data.
+
 ## 2020-07-28 10am CT: Frank/Karl check-in.
 
 * Rails status
