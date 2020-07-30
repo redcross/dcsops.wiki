@@ -210,7 +210,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Automate the adjustment of positions, roles, shifts, etc (batch operation based on spreadsheet input received from Red Cross):
 
-  Status: **In progress; awaiting input data, but have determined template**
+  Status: **In Staging**
 
   ([#255](https://github.com/redcross/arcdata/issues/255)) 
 
@@ -402,7 +402,7 @@ Coastal Regions.
 
 * Create a "Response Status" field separate from "Incident Types".  (Not related to the Heroku upgrade, but should be included in this phase of work because it is causing issues in the system today.)
 
-  Status: **Code Complete, in branch 205-create-invalid-reason-field**
+  Status: **In Staging**
 
   ([#205](https://github.com/redcross/arcdata/issues/205)) 
 
@@ -422,7 +422,7 @@ Coastal Regions.
 
 * On the "Contact Info" button, add the phrase "Text messaging not enabled" to encourage volunteers to set their mobile phone preferences.
 
-  Status: **Code Complete, In Branch 189-add-messaging-to-contact-button**
+  Status: **In Staging**
 
   ([#189](https://github.com/redcross/arcdata/issues/189)) 
 
@@ -430,7 +430,7 @@ Coastal Regions.
 
 * Move "Contact Settings" up under "Contact Info" to increase visibility.
 
-  Status: **Code Complete, In Branch 190-move-contact-settings**
+  Status: **In Staging**
 
   ([#190](https://github.com/redcross/arcdata/issues/190)) 
 
@@ -438,7 +438,7 @@ Coastal Regions.
 
 * Change wording of "Contact Settings" message.
 
-  Status: **Code Complete, In Branch 191-update-contact-settings-wording**
+  Status: **In Staging**
 
   ([#191](https://github.com/redcross/arcdata/issues/191)) 
 
@@ -453,7 +453,7 @@ Coastal Regions.
   the estimation moved to "small," but it was worth it for the functionality
   improvement.
 
-  Status: **Code Complete, In Branch 207-shift-notes-link**
+  Status: **In Staging**
 
   ([#207](https://github.com/redcross/arcdata/issues/207)) 
 
@@ -463,7 +463,7 @@ Coastal Regions.
 
   - Update "Welcome" language.
 
-    Status: **Code Complete, In Branch 186-update-schedule-welcome-text**
+    Status: **In Staging**
 
     ([#186](https://github.com/redcross/arcdata/issues/186)) 
 
@@ -474,7 +474,7 @@ Coastal Regions.
     This definition changed to be removing the grid, and renaming "Spreadsheet."  And by removing grid, we mean
     ripping it out of the codebase.
 
-    Status: ***Code Complete, In Branch 187-rename-spreadsheet**
+    Status: **In Staging**
 
     ([#187](https://github.com/redcross/arcdata/issues/187)) 
 
@@ -482,7 +482,7 @@ Coastal Regions.
 
   - Fix malfunctioning "Show Roster" hyperlink.
 
-    Status: **Code Complete, In Branch 148-fix-show-roster-link**
+    Status: **In Staging**
 
     ([#148](https://github.com/redcross/arcdata/issues/148)) 
 
@@ -490,7 +490,7 @@ Coastal Regions.
 
   - Next to "Current On-Call Team", enlarge the "See all" link to the size of the adjacent text and make boldface.
 
-    Status: **Code Complete, In Branch 192-enlarge-see-all**
+    Status: **In Staging**
 
     ([#192](https://github.com/redcross/arcdata/issues/192)) 
 
@@ -498,7 +498,7 @@ Coastal Regions.
 
   - On the page accessed by clicking on the "See all" link, delete "On Call Schedule", the days, months, dates and time block.
 
-    Status: **Code Complete, In Branch 193-remove-on-call-times**
+    Status: **In Staging**
 
     ([#193](https://github.com/redcross/arcdata/issues/193)) 
 
@@ -506,7 +506,7 @@ Coastal Regions.
 
   - Under "Current On-Call Team", delete the days, months, dates and time blocks.
 
-    Status: **Code Complete, In Branch 194-remove-schedule-time-blocks**
+    Status: **In Staging**
 
     ([#194](https://github.com/redcross/arcdata/issues/194)) 
 
@@ -514,7 +514,7 @@ Coastal Regions.
 
   - Move "Available Shift Swaps", up under "Your flex availability".
 
-    Status: **Code Complete, In Branch 195-Rearrange-scheduling-page**
+    Status: **In Staging**
 
     ([#195](https://github.com/redcross/arcdata/issues/195)) 
 
@@ -522,7 +522,7 @@ Coastal Regions.
 
   - Move "Your Recent Responses" up under "Available Shift Swaps".
 
-    Status: **Code Complete, In Branch 195-Rearrange-scheduling-page**
+    Status: **In Staging**
 
     ([#196](https://github.com/redcross/arcdata/issues/196)) 
 
@@ -549,7 +549,7 @@ Coastal Regions.
 
 * For attachments, increase the file size capacity.
 
-  Status: **Code Complete, In Branch 204-increase-attachment-size**
+  Status: **In Staging**
 
   ([#204](https://github.com/redcross/arcdata/issues/204)) 
 
@@ -567,7 +567,7 @@ Coastal Regions.
 
 * In the incident Timeline, increase the font size of entry labels and the space between entries to improve readability.
 
-  Status: **Code Complete, In Branch 203-style-incident-timeline**
+  Status: **In Staging**
 
   ([#203](https://github.com/redcross/arcdata/issues/203)) 
 
@@ -584,7 +584,7 @@ including them here to help track them.
 
   ([#254](https://github.com/redcross/arcdata/issues/254))
 
-  Status: **Code Complete, In Branch 254-motd-admin-default-value**
+  Status: **In Staging**
 
   *(est: tiny)*
 
@@ -595,7 +595,7 @@ including them here to help track them.
   This may change to a more substantial project (medium sized), rather than what's
   listed in the issue, which would be small.
 
-  ([#254](https://github.com/redcross/arcdata/issues/254))
+  ([#257](https://github.com/redcross/arcdata/issues/257))
 
   *(est: small - medium)*
 
