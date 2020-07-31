@@ -1,3 +1,59 @@
+## Next meeting TBD.
+
+* FY21 changes deployed to staging on 30 Jul 2020:
+
+  - [#205](https://github.com/redcross/arcdata/issues/205): 
+    *Create a Response Status field separate from Incident Types*
+
+  - [#189](https://github.com/redcross/arcdata/issues/189): 
+    *On the the Contact Info button, add the phrase "Text messaging not enabled" to encourage volunteers to set their mobile phone preferences.*
+
+  - [#190](https://github.com/redcross/arcdata/issues/190): 
+    *Move Contact Settings up under Contact Info to increase visibility*
+
+  - [#191](https://github.com/redcross/arcdata/issues/191): 
+    *Change wording of Contact Settings message*
+
+  - [#207](https://github.com/redcross/arcdata/issues/207): 
+    *Add a Shift Notes link (https://www.dcsops.org/scheduler/shift_notes) to the DAT Scheduling page*
+
+  - [#186](https://github.com/redcross/arcdata/issues/186): 
+    *On the DAT Scheduling page, change 'Welcome' language*
+
+  - [#187](https://github.com/redcross/arcdata/issues/187): 
+    *Remove Spreadsheet links from DAT Scheduling page*
+
+  - [#148](https://github.com/redcross/arcdata/issues/148): 
+    *"Show Roster" hyperlink is malfunctioning*
+
+  - [#192](https://github.com/redcross/arcdata/issues/192): 
+    *On the DAT Scheduling page, next to Current On-Call Team, enlarge the "See all" link to the size of the adjacent text and make boldface*
+
+  - [#193](https://github.com/redcross/arcdata/issues/193): 
+    *On the page accessed by clicking on the "See all" link on the DAT Scheduling page, delete "On Call Schedule," the days, months, dates and time block*
+
+  - [#194](https://github.com/redcross/arcdata/issues/194): 
+    *On the DAT Scheduling page, under to Current On-Call Team, delete the days, months, dates and time blocks*
+
+  - [#195](https://github.com/redcross/arcdata/issues/195): 
+    *On the DAT Scheduling page, move Available Shift Swaps, up under Your flex availability schedule*
+
+  - [#195](https://github.com/redcross/arcdata/issues/195): 
+    *On the DAT Scheduling page, move Available Shift Swaps, up under Your flex availability schedule*
+
+  - [#204](https://github.com/redcross/arcdata/issues/204): 
+    *In the Attachments section, increase the file size capacity*
+
+  - [#203](https://github.com/redcross/arcdata/issues/203): 
+    *In the Timeline of incident reports, increase font size of entry labels and the space between entries to improve readability*
+
+  - [#254](https://github.com/redcross/arcdata/issues/254): 
+    *On admin MOTD, use "All Regions" (instead of blank) for global message.*
+
+## 2020-07-30 11am CT: First realigned DCSops deployed to staging.
+
+   See [conversation here](https://chat.opentechstrategies.com/#narrow/stream/33-Red-Cross.20Open.20Source/topic/DCSOps/near/88684).
+
 ## 2020-07-29 3:30pm CT: Frank/Karl discussion about PII data.
 
    **DECISION**: Data (e.g., spreadsheets) that identify particular
