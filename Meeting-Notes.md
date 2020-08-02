@@ -50,6 +50,27 @@
   - [#254](https://github.com/redcross/arcdata/issues/254): 
     *On admin MOTD, use "All Regions" (instead of blank) for global message.*
 
+## 2020-07-31 2:20pm CT: Frank/Karl check-in
+
+On deck for Frank right now:
+
+Much stuff, all ultimately related to [#255](https://github.com/redcross/arcdata/issues/255):
+
+- Broken unit tests need to get fixed.
+
+- Admin interfaces for the new positions.
+
+- Preventing historical data from showing up in the UI, which means
+  adding "disablement" functionality and updating UI to respect that
+  flag in the appropriate places.
+
+- Anything problems revealed in testing over the next week.
+
+- The Google Maps issue
+  ([#253](https://github.com/redcross/arcdata/issues/253)).
+
+Then after that comes the Rails 5 work and any remaining FY21 work.
+
 ## 2020-07-30 11am CT: First realigned DCSops deployed to staging.
 
    See [conversation here](https://chat.opentechstrategies.com/#narrow/stream/33-Red-Cross.20Open.20Source/topic/DCSOps/near/88684).
