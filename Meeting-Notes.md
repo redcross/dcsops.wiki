@@ -1,6 +1,15 @@
-## Next meeting TBD.
+## 2020-08-03 4pm ET: ARC/OTS twelfth regular check-in meeting.
+
+* Realignment v1 has been deployed to staging.
+
+  Eagerly awaiting feedback from regional admins!
 
 * FY21 changes deployed to staging on 30 Jul 2020:
+
+  This means that in addition to the realignment changes, the staging
+  server also has all the changes already listed in the [July 28th
+  meeting](https://github.com/redcross/arcdata/wiki/Meeting-Notes#2020-07-28-930am-et-arcots-eleventh-regular-check-in-meeting)
+  **plus** all the changes below:
 
   - [#205](https://github.com/redcross/arcdata/issues/205): 
     *Create a Response Status field separate from Incident Types*
@@ -38,9 +47,6 @@
   - [#195](https://github.com/redcross/arcdata/issues/195): 
     *On the DAT Scheduling page, move Available Shift Swaps, up under Your flex availability schedule*
 
-  - [#195](https://github.com/redcross/arcdata/issues/195): 
-    *On the DAT Scheduling page, move Available Shift Swaps, up under Your flex availability schedule*
-
   - [#204](https://github.com/redcross/arcdata/issues/204): 
     *In the Attachments section, increase the file size capacity*
 
@@ -49,6 +55,58 @@
 
   - [#254](https://github.com/redcross/arcdata/issues/254): 
     *On admin MOTD, use "All Regions" (instead of blank) for global message.*
+
+* For an overview of what's on deck right now, see the
+  [July 31st internal meeting](https://github.com/redcross/arcdata/wiki/Meeting-Notes#2020-07-31-220pm-ct-frankkarl-check-in).
+
+* We're using regular GitHub issue-based workflow to report and
+  handle problems as they are found (on staging).
+
+* The new VC import query is working fine.  Thank you, VC team.
+
+* VC import is apparently going to change their login method.
+
+  We just heard about this, and don't know the details, so we need to
+  find out what they meant by that.  It was apparently a throwaway
+  line in one of the emails they sent, something like "And let us know
+  when you're in production so we can disable the old login method."
+  We hadn't been aware of any login method changes.  We're asking them
+  about this.
+
+* DCSOps VC import query processing stack has a dependency complication.
+
+  Upgrading the Heroku machine stack will cause problems for our side
+  of the VC import.  This is fixable; it just raises the importance of
+  going from Rails 4.2 to 5 in production before the November deadline.
+
+  Details:
+
+  Ruby uses a package called `xls2csv`, which in turn depends on an
+  underlying C library.  The C library's `.so` version number is
+  explictly specified in the Ruby gem, and the C library is packaged
+  in the machine environment.  This means that upgrading the machine
+  environment is now linked to upgrading Ruby all the way to Ruby 5 --
+  i.e., we think we can't just stay in our current 4.2 upgrade while
+  moving to the new Heroku machine environment.
+
+  While we've been able to hack this in our dev environment for the
+  purposes of doing the VC import query right now (i.e., pull staging
+  data down to local dev environment, do the query locally, and then
+  re-upload the now-updated DB to staging), hacking it in a Heroku
+  environment is a rather different matter and probably too
+  complicated to be a reasonable solution.
+
+* We can anticipate there will be post-production cleanup.
+
+  We're seeing enough problems that we know that when we push to
+  production our work will not be over.  It's be urgent enough to get
+  a working DCSOps into production that we're going to do that even
+  though we know we'll still be resolving various issues afterwards.
+
+## 2020-08-03 9am CT: Frank/Karl check-in
+
+See the third through last items in the next meeting (above).  Those
+are what Frank and I talked about in our internal check-in today.
 
 ## 2020-07-31 2:20pm CT: Frank/Karl check-in
 
@@ -64,10 +122,10 @@ Much stuff, all ultimately related to [#255](https://github.com/redcross/arcdata
   adding "disablement" functionality and updating UI to respect that
   flag in the appropriate places.
 
-- Anything problems revealed in testing over the next week.
-
 - The Google Maps issue
   ([#253](https://github.com/redcross/arcdata/issues/253)).
+
+- Any problems revealed in testing over the next week, of course.
 
 Then after that comes the Rails 5 work and any remaining FY21 work.
 
