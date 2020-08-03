@@ -2,9 +2,9 @@
 
 * Realignment v1 has been deployed to staging.
 
-  Eagerly awaiting feedback from regional admins!
+  We're now getting feedback from regional admins.
 
-* FY21 changes deployed to staging on 30 Jul 2020:
+* FY21 changes deployed to staging on 30 Jul 2020.
 
   This means that in addition to the realignment changes, the staging
   server also has all the changes already listed in the [July 28th
@@ -59,6 +59,26 @@
 * For an overview of what's on deck right now, see the
   [July 31st internal meeting](https://github.com/redcross/arcdata/wiki/Meeting-Notes#2020-07-31-220pm-ct-frankkarl-check-in).
 
+* Mismatch between current Volunteer Connection data and DCSops expectations.
+
+  Many of the VC positions that we wanted to see are either not yet
+  created in VC, or don't match what we expected them to be (what we
+  were told the names would be), or don't have volunteers/staff
+  actually populating the positions.
+
+  This is making testing difficult.  For example, we may have a
+  certain capability tied to a certain VC position.  If no one
+  occupies that position, then there's no way for us to test that
+  capability in DCSOps.
+
+  So the big lift this week is to make sure that VC positions and
+  DCSOps positions are lining up the way they need to.  Jim is doing
+  some manual assignments in order to test certain things, although
+  that's a tedious process.  
+
+  Biggest concern is: are the regions ready in VC, so that when we
+  push these DCSOps changes to production everything works?
+
 * We're using regular GitHub issue-based workflow to report and
   handle problems as they are found (on staging).
 
@@ -70,8 +90,10 @@
   find out what they meant by that.  It was apparently a throwaway
   line in one of the emails they sent, something like "And let us know
   when you're in production so we can disable the old login method."
-  We hadn't been aware of any login method changes.  We're asking them
-  about this.
+  We hadn't been aware of any login method changes.
+
+  Jim has asked them not to make any changes without talking to us
+  first, and is still awaiting a response to that.
 
 * DCSOps VC import query processing stack has a dependency complication.
 
@@ -96,12 +118,36 @@
   environment is a rather different matter and probably too
   complicated to be a reasonable solution.
 
-* We can anticipate there will be post-production cleanup.
+* We anticipate that there will be post-production cleanup.
 
   We're seeing enough problems that we know that when we push to
   production our work will not be over.  It's be urgent enough to get
   a working DCSOps into production that we're going to do that even
   though we know we'll still be resolving various issues afterwards.
+
+* FY21 SOW status
+
+  On its way through approvals; Darlene is checking on it frequently.
+
+* Status of current hosting invoices
+
+  Karl will send an Apr-June 2020 invoice for monthly hosting and
+  maintenance, and, separately, a July 2020 invoice.  The reason the
+  latter should be its own invoice is it is in FY21.
+
+  (OTS internal reference: ref:0372a859.)
+
+* Contribution intake as part of regular maintenance.
+
+  We discussed greater code participation from staff and volunteers,
+  especially after the realignment is complete.  OTS will continue to
+  view contribution support as being part of our maintenance contract;
+  if the contribution level starts to get high enough that that's ever
+  a problem, we'll bring it up then (this would be in the "nice
+  problems to have" department).  Steve, for example, would like to
+  try a couple of "low-hanging fruit" fixes if he can get the time.
+  We also discussed the potential for [Code4Good](https://code4good.io/) 
+  and [Code for America](https://www.codeforamerica.org/) participation.
 
 ## 2020-08-03 9am CT: Frank/Karl check-in
 
