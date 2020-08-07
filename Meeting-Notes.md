@@ -135,7 +135,7 @@
   maintenance, and, separately, a July 2020 invoice.  The reason the
   latter should be its own invoice is it is in FY21.
 
-  (OTS internal reference: ref:0372a859.)
+  (*DONE*: OTS internal reference ref:0372a859.)
 
 * Contribution intake as part of regular maintenance.
 
