@@ -186,7 +186,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Coordinate with the Red Cross Volunteer Connection team to import data from Volunteer Connection via a new single data export.
 
-  Status: **In progress; coordinating with VC team**
+  Status: **In Staging**
 
   ([#215](https://github.com/redcross/arcdata/issues/215), [#138](https://github.com/redcross/arcdata/issues/138))
 
@@ -204,7 +204,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Create new Regions. 
 
-  Status: **Awaiting input data from Red Cross (see below)**
+  Status: **In Staging**
 
   *(est: medium)*
 
@@ -346,7 +346,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * On the "Disaster Dispatch" page accessed via clicking the "NorCen Dispatch Console" homepage button and then the "Dispatch Console" button, create a way to de-list or close the incidents listed under the "Dispatching Incidents" heading.
 
-  Status: **In Staging**
+  Status: **In Staging, but needs further improvements**
 
   ([#211](https://github.com/redcross/arcdata/issues/211)) 
 
