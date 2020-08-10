@@ -21,6 +21,12 @@
   The order of events in this phase will be determined based on what
   we've learned from the previous steps; watch this space for more.
 
+* **August 1-15**: Adjustments based on regional testing of staging site.
+
+* **August 15**: Put realigned DCSOps into production.
+
+* **August 15 - September 1**: Post-deployment adjustments.
+
 All dates are in 2020; all dates are estimates.  See the [Meeting
 Notes](Meeting-Notes) page for a detailed look at status and progress.
 

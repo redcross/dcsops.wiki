@@ -1,3 +1,23 @@
+## 2020-08-10 4pm ET: ARC/OTS thirteenth regular check-in meeting.
+
+* This Saturday, 15 August, is go-live date for realigned DCSOps.
+
+  As of this afternoon (10 August), every region will have had the
+  opportunity to express their concerns.  If something's not working
+  for a region, it will get fixed after Saturday.  (Note that Nebraska
+  has been unresponsive; if anything turns out to be broken for them,
+  then we'll have to fix it after the fact.)
+
+  We expect post-deployment fixups.
+
+* Any response from VC team re their login change?
+
+  Check with Jim.
+
+* VC import query processing stack dependency complication.
+
+  Not a showstopper for Saturday deployment.  Solution TBD.
+
 ## 2020-08-03 4pm ET: ARC/OTS twelfth regular check-in meeting.
 
 * Realignment v1 has been deployed to staging.
