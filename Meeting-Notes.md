@@ -59,7 +59,7 @@
 * For an overview of what's on deck right now, see the
   [July 31st internal meeting](https://github.com/redcross/arcdata/wiki/Meeting-Notes#2020-07-31-220pm-ct-frankkarl-check-in).
 
-* Mismatch between current Volunteer Connection data and DCSops expectations.
+* Mismatch between current Volunteer Connection data and DCSOps expectations.
 
   Many of the VC positions that we wanted to see are either not yet
   created in VC, or don't match what we expected them to be (what we
@@ -175,7 +175,7 @@ Much stuff, all ultimately related to [#255](https://github.com/redcross/arcdata
 
 Then after that comes the Rails 5 work and any remaining FY21 work.
 
-## 2020-07-30 11am CT: First realigned DCSops deployed to staging.
+## 2020-07-30 11am CT: First realigned DCSOps deployed to staging.
 
    See [conversation here](https://chat.opentechstrategies.com/#narrow/stream/33-Red-Cross.20Open.20Source/topic/DCSOps/near/88684).
 
