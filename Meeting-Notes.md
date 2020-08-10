@@ -1,6 +1,7 @@
 ## 2020-08-10 4pm ET: ARC/OTS thirteenth regular check-in meeting.
+   Andy, Jason, Ahmed, Steve, Darlene, Jim, Karl
 
-* This Saturday, 15 August, is go-live date for realigned DCSOps.
+* This Saturday, 15 August, 4am Central, is go-live date for realigned DCSOps.
 
   As of this afternoon (10 August), every region will have had the
   opportunity to express their concerns.  If something's not working
@@ -8,15 +9,35 @@
   has been unresponsive; if anything turns out to be broken for them,
   then we'll have to fix it after the fact.)
 
-  We expect post-deployment fixups.
+  We fully expect some post-deployment fixups to be needed.  Jim
+  expects that 90% - 95% of the issues people have wil to resolveable
+  by Jim and his team, without involving any actual programming.
 
-* Any response from VC team re their login change?
+* Front page of DCSOps will have three new buttons:
 
-  Check with Jim.
+  - Help videos, covering admin tasks people might not have done
+    recently but that may be needed after the realignment.
+
+  - Link to a page that says where to get direct technical help, 
+    and provides a few FAQs at the top.
+
+  - What's New in DCSOps" listing new features and important notices.
+
+* Jim provided the up-to-date email address for support.
+
+* Jim has emailed the VC team re login changes.
+
+  Said please don't make any changes right now.  No response, but Jim
+  trusts Diana Chu to know what's up and not do anything disruptive.
 
 * VC import query processing stack dependency complication.
 
   Not a showstopper for Saturday deployment.  Solution TBD.
+  Karl will update this space after the meeting with details.
+
+* Ahmed is going to the grocery store later today.
+
+  Actually, he's says he's cheating and using Instacart.
 
 ## 2020-08-03 4pm ET: ARC/OTS twelfth regular check-in meeting.
 
