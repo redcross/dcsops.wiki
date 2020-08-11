@@ -109,9 +109,19 @@ help update SQL queries after the switchover.
 
 * VC import query processing stack dependency complication.
 
-  This is not a blocker for Saturday deployment.  We can do the VC
-  import manually until this dependency is upgraded, which can happen
-  after Saturday.
+  It turns out this is not a problem after all, whew.
+
+      From: Frank Duncan
+      Subject: VC Import in staging
+      To: Jim McGowan, Karl Fogel
+      Date: Tue, 11 Aug 2020 11:50:21 -0500
+      Message-ID: <CAK=DgqdrPC24X+aqtfo08S=dbQnFov647NSgxy7jR7cecp4UNg@mail.gmail.com>
+      
+      It was not what I thought it was, and so it works :)
+      
+      Planning on upgrading stack on saturday.
+      
+      Frank
 
 * Ahmed is going to the grocery store later today.
 
