@@ -605,3 +605,12 @@ including them here to help track them.
 
   *(est: small - medium)*
 
+## Incidents
+
+* Hide ‘Team Lead Trainee’ from the Response\* pop-up menu, and change Dispatch name
+
+  Status: **In Staging**
+
+  ([#261](https://github.com/redcross/arcdata/issues/261)) 
+
+  *(est: tiny)*
