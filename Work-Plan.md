@@ -352,7 +352,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * On the "Disaster Dispatch" page accessed via clicking the "NorCen Dispatch Console" homepage button and then the "Dispatch Console" button, create a way to de-list or close the incidents listed under the "Dispatching Incidents" heading.
 
-  Status: **In Staging, but needs further improvements**
+  Status: **In Staging**
 
   ([#211](https://github.com/redcross/arcdata/issues/211)) 
 
