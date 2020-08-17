@@ -1,17 +1,114 @@
 ## 2020-08-17 4pm ET: ARC/OTS fourteenth regular check-in meeting.
+Andy, Steven, Heather, Ahmed, Jim, Karl
 
-Agenda in progress:
+* The switchover happened on Saturday.  Realigned DCSOps is now live.
 
-* Switchover Saturday
+  Jim and Frank worked together by video from 3:30am until 2:30pm.
+  (Sound of jaws dropping around the room.)
 
-  Check in on how things are going now.
+  Here are a couple of technical details that I didn't go into in the
+  meeting but that I wanted to have a record of:
+
+  In Heroku, new apps get provisioned with PostgreSQL DB version 12 by
+  default nowadays, whereas DCSOps had been on PostgreSQL 9.  Thus at
+  deployment time for realigned DCSOps, we had to choose between
+  upgrading the application to use Postgres 12, or downgrading the
+  Heroku environment to Postgres 9.  Naturally, we chose to upgrade
+  the application to 12, in the interests of being future-oriented,
+  especially with the completion of the Rails upgrade coming up.
+
+  Another thing: we're leaving archived old data in place (for
+  searchability) and there was some disentanglement of old vs new data
+  necessary during the upgrade process.
+
+  Finally, there were various VC complications, but that's all getting
+  sorted out.  Jim is handling the bulk of this work.
+
+* What's pending after the switchover.
+
+  - 82 original tickets are now down to 20 or 21.
+
+    Mostly it's things like a person expecting to see a shift that
+    they can't see, etc.  Often a VC-side adjustment is the solution.
+
+    There's also a lot of stuff coming in that's not really
+    realignment-related.
+
+    Jim says: "The biggest effort we have now is rebuilding all of the
+    notifications for all of the regions."  E.g., An Incident Report
+    gets created, and N people should get an email or a text.  But
+    because there are new geographies, new positions, and new shifts,
+    getting all notifications updated will take the rest of the week.
+
+  - Some VC adjustments needed for Northern California
+
+    Volunteers in 3 Northern California counties should move from Gold
+    Country to NCCR.  This is actually a Volunteer Connection issue;
+    we just identified it for them because it (of course) became
+    relevant to DCSOps during the realignment.
+
+  - Periscope query configuration
+
+    OTS (Frank) is updating all the Periscope queries now.
+
+  - Issue [#298](https://github.com/redcross/arcdata/issues/298) 
+
+    This is about updating how a dropdown menu gets populated.
+
+  - Someone's showing up on a shift that he shouldn't be on.
+
+    Person was on a shift in the old DCSOps.  That shift doesn't exist
+    in the new DCSOps, but the person is still showing up as being on
+    that shift.  As Jim put it, it's a "back to the future".  We're
+    still tracking down the root cause.
+
+  - Internal OTS task: put updated datasheets under internal version control
+
+  - Rails upgrade is still coming.
+
+    4.2 -> 5.  This is urgent to do before Jim leaves, so thorough
+    testing happens.  (The 5->6 upgade will be a smaller deal.)
+
+* Need for continued in-house DCSOps expertise and direction.
+
+  After September 4th, Frank Duncan at OTS will be the only available
+  expert on DCSOps administration and configuration.  
+
+  Ideally there should be someone at ARC who knows DCSOps well and
+  makes decisions about it.  Most likely that person would also be the
+  in-house expert whom regional admins go to to solve problems.
+
+  This is ultimately an ARC internal decision.  We just discussed the
+  topic today to get it on everyone's radar screen.
+
+  One good thing is that regional admins will be a bit more mutually
+  connected than they have been.  They now have a forum, which Jim
+  just created, and they are aware that they'll have to take more
+  ownership of DCSOps.  But still, they're a group, and can't provide
+  the unified direction that comes from having a dedicated in-house
+  product manager.
+
+  (One other thing that would help: implementing the feature described
+  in issue [#166](https://github.com/redcross/arcdata/issues/166),
+  (*"Per-regional-admin access controls"*).)
 
 * SiSense / Periscope / call centers
 
-  Outline the recent call-center short-term solution involving
-  Periscope.  Propose long term solution: Periscope costs a lot per
-  month, so if we move all the call center reports and other reports
-  into DCSOps, the cost of doing so will be paid back very quickly.
+  Periscope costs a lot per month, so if we move all the call center
+  reports and other reports into DCSOps, the cost of doing so will be
+  paid back very quickly.
+
+* Update FY21 SOW
+
+  Karl will see what's left in the budget, update the SOW, and send
+  both the updated version and a list of changes against the previous
+  version.  Recipient list: Ahmed, Steven, Andy, Heather, Darlene,
+  Jason Shapiro, Jim.
+
+## 2020-08-17 11am CT: Frank/Karl post-realignment catch-up.
+
+Everything we discussed in this call is now reflected in the notes for
+the regular NHQ check-in meeting that happened later in the day.
 
 ## 2020-08-11 1:30pm CT: Call Center Dashboards conversation.
 Jim, Karl
