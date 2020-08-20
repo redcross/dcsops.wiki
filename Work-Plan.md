@@ -89,7 +89,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
   Connect DCSOps Staging to VC Production.
 
-* **July 15 - August 1**: *Region-by-region realignment and testing.*
+* **July 15 - August 15**: *Region-by-region realignment and testing.*
 
   As each realigned region appears (in realigned form) in VC Prod,
   it'll show up, after a day or two of buffer time, in DCSOps Staging.
@@ -106,10 +106,15 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
   Frank, and Frank will make sure to script them up so they appear in
   DCSOps Prod once we go live with realigned DCSOps Production.
 
-* **August 1**: *Put realigned DCSops into production.*
+* **August 15**: *Put realigned DCSops into production.*
 
   Push fully-realigned-and-tested DCSOps to Production, and have
   DCSOps Prod resume importing data from VC Prod.
+
+* **August 15 - September 1**: *Handle everything reported from the regions.*
+
+  Realigned DCSOps will need lots of testing and updating.  In
+  practice, this will likely extend beyond Sep. 1.
 
 * *Work that will happen at some point during the above schedule.*
 
