@@ -1,3 +1,96 @@
+## 2020-09-04 3:30pm ET: ARC/OTS sixteenth regular check-in meeting.
+
+Agenda in progress:
+
+* DCSOps access for people at NHQ and in non-DCSOps-using regions.
+
+  (See ref:9548aaea from 2020-08-24 meeting.)
+
+## 2020-08-24 4pm ET: ARC/OTS fifteenth regular check-in meeting.
+Steven, Darlene, Andy, Jason, Jim, Karl
+
+* Lots of production support since the switchover.
+
+  As people run into issues, Jim and Frank solve them.  Frank was
+  tracking Zendesk with Jim until very recently; Frank has four of
+  those tickets left.  When an issue is something other than a
+  production instance configuration problem, then it gets a GitHub
+  ticket -- but that's really been pretty rare.
+
+  There have been about 120 Zendesk tickets total since the
+  switchover.  There are a lot of notification issues, in part due to
+  VC adjustments that need to be done, which requires coordination
+  between regions and DWE (Disaster Workforce Engagement -- "volunteer
+  HR for disasters", as Jim put it).
+
+  (Also, Frank and his family moved this week while all this was going
+  on.  Whoa.)
+
+* Jim will get Steven access to the Zendesk tickets.
+
+* SiSense Periscope
+
+  The query is now updated, so the Periscope dashboard pages are able
+  to query DCSOps to display shift information.  But it turns out this
+  is still not good enough, because Periscope doesn't auto-refresh
+  frequently enough: it can be a few hours out of date, which means
+  someone at a call center has obsolete shift information and ends up
+  calling the wrong person.  (We didn't know about this aspect of
+  Periscope until we made these changes.)
+
+  Jim and Frank will implement the following workaround:
+
+  The IDMT Dashboard shows a shift window that's longer than the
+  Periscope refresh period, and that works well for them.  So for now
+  we can do the same for other regions.  This is still not ideal,
+  because it means that now someone at a call center can't just go to
+  Periscope and see "who's on call right now".  Instead, the page will
+  show several shifts, of which the currently active shift will just
+  be one -- so the person will have to do a little more parsing to
+  figure out who to call.  But this is okay as a workaround.
+
+* Issue [#298](https://github.com/redcross/arcdata/issues/298) is done.
+
+  "When filtering for incidents by County on the More
+  Incidents... page, pop-up menu doesn't display counties"
+
+* Discussion about extra-regional users having access to DCSOps.
+
+  Could Josh at NHQ have a "secondary region" in VC in order to get
+  access to DCSOps (by making his secondary region be one of the
+  DCSOps-using regions)?  Well that won't work because DCSOps only
+  supports users whose VC "primary region" is a DCSOps-using region.
+
+  But it might be nice if people from other regions and/or from NHQ
+  could get some kind of access to DCSOps -- e.g., it would be useful
+  for Steven.  At this point Jim had already had to hop off the call,
+  so we will discuss this at next week's meeting when Jim's there.
+  (Reference marker for use by that next meeting: [ref:9548aaea].)
+
+* Discussion of updated project
+
+  DECISION: Let's just get the current (original) project all the way
+  through first, and look at doing a change order afterwards.  For
+  reference, the proposed updated SOW is in this email:
+
+      From: Karl Fogel
+      To: Ahmed El-Aref, Darlene Johnson, Steven Meissner,
+          Andy Evans, Heather Johnson, Jason Shapiro, Jim McGowan
+      Subject: Proposed updates to FY21 SOW for DCSOps.
+      Date: Thu, 20 Aug 2020 17:59:30 -0500
+      Message-ID: <87tuwwrkj1.fsf@red-bean.com>
+
+* Next week's meeting will be Friday, 4 September at 3:30pm ET.
+
+  We moved it because Karl will be out on vacation until about
+  Sep. 3rd.  (Andy will also be out, but he won't be back by the 4th
+  anyway.)
+
+## 2020-08-24 2pm CT: Frank/Karl check-in.
+
+Most of the notes from this call are included in the notes for the
+next call.  Also: Rails upgrade will follow the support period.
+
 ## 2020-08-17 4pm ET: ARC/OTS fourteenth regular check-in meeting.
 Andy, Steven, Heather, Ahmed, Jim, Karl
 
