@@ -197,7 +197,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Coordinate with the Red Cross Volunteer Connection team to import data from Volunteer Connection via a new single data export.
 
-  Status: **In Staging**
+  Status: **In Production**
 
   ([#215](https://github.com/redcross/arcdata/issues/215), [#138](https://github.com/redcross/arcdata/issues/138))
 
@@ -205,7 +205,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Change entity names throughout application to align with Red Cross nomenclature.  For example: "Chapter" -> "Region"; "Counties"+"Territories" -> "Response Areas"; "Roles" -> "Capabilities"; etc.
 
-  Status: **In Staging, Reviewed by Redcross**
+  Status: **In Production**
 
   ([#185](https://github.com/redcross/arcdata/issues/185)) 
 
@@ -215,13 +215,13 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Create new Regions. 
 
-  Status: **In Staging**
+  Status: **In Production**
 
   *(est: medium)*
 
 * Automate the adjustment of positions, roles, shifts, etc (batch operation based on spreadsheet input received from Red Cross):
 
-  Status: **In Staging**
+  Status: **In Production**
 
   ([#255](https://github.com/redcross/arcdata/issues/255)) 
 
@@ -244,7 +244,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Create and display new regional boundaries maps. 
 
-  Status: **In Staging**
+  Status: **In Production**
 
   ([#253](https://github.com/redcross/arcdata/issues/253)) 
 
@@ -258,7 +258,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * For "Recent Incidents", display the street name between the city and incident number.  
 
-  Status: **In Staging**
+  Status: **In Production**
 
   ([#143](https://github.com/redcross/arcdata/issues/143), [#208](https://github.com/redcross/arcdata/issues/208)) 
 
@@ -266,7 +266,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * After clicking "Submit Incident Report", bypass the "Currently Open Incidents" page and go directly to the "Create Incident" page.
 
-  Status: **In Staging**
+  Status: **In Production**
 
   ([#198](https://github.com/redcross/arcdata/issues/198), [#209](https://github.com/redcross/arcdata/issues/209)) 
 
@@ -274,7 +274,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Paginate the "Currently Open Incidents" page
 
-  Status: **In Staging**
+  Status: **In Production**
 
   ([#223](https://github.com/redcross/arcdata/issues/223)) 
 
@@ -282,7 +282,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Create a link to access the "Currently Open Incidents" page (see below).
 
-  Status: **In Staging**  (Note: Was done as part of #198 bove)
+  Status: **In Production**  (Note: Was done as part of #198 bove)
 
   ([#199](https://github.com/redcross/arcdata/issues/199)) 
 
@@ -290,7 +290,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Fix the "Current Activity..." link.
 
-  Status: **In Staging**
+  Status: **In Production**
 
   ([#224](https://github.com/redcross/arcdata/issues/224)) 
 
@@ -301,7 +301,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 * Change "Submit Incident Report" button to "Submit Incident Report: Manually".
   (That's the unscripted version.)
 
-  Status: **In Staging**
+  Status: **In Production**
 
   Add "Submit Incident Report: Dispatch Console" button.
 
@@ -313,7 +313,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Create a way for closing open incident reports listed on the "Currently Open Incidents" page without having to complete all mandatory fields.
 
-  Status: **In Staging**
+  Status: **In Production**
 
   ([#201](https://github.com/redcross/arcdata/issues/201)) 
 
@@ -331,7 +331,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Permit resending of recruitment messages from the Responder Console and individual messaging to unassigned responders.
 
-  Status: **In Staging**
+  Status: **In Production**
 
   ([#140](https://github.com/redcross/arcdata/issues/140)) 
 
@@ -339,7 +339,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * In the Responder Console, increase the size of the Recruitment message window so that the full message can be seen and edited.
 
-  Status: **In Staging**
+  Status: **In Production**
 
   ([#141](https://github.com/redcross/arcdata/issues/141)) 
 
@@ -349,7 +349,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Change the "NorCen Dispatch Console" homepage link so that users bypass the "NorCen Dispatch DAT Incidents" and "Disaster Dispatch/New Incident" page and land on the "Dispatch New Incident" page where they can immediately start creating a new incident.
 
-  Status: **In Staging**
+  Status: **In Production**
 
   ([#209](https://github.com/redcross/arcdata/issues/209))
 
@@ -357,7 +357,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * On the "Disaster Dispatch" page accessed via clicking the "NorCen Dispatch Console" homepage button and then the "Dispatch Console" button, create a way to de-list or close the incidents listed under the "Dispatching Incidents" heading.
 
-  Status: **In Staging**
+  Status: **In Production**
 
   ([#211](https://github.com/redcross/arcdata/issues/211)) 
 
@@ -365,7 +365,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * On the page presented after a new incident is created using the "NorCen Dispatch Console", modify text.
 
-  Status: **In Staging**
+  Status: **In Production**
 
   ([#212](https://github.com/redcross/arcdata/issues/212)) 
 
@@ -413,7 +413,7 @@ Coastal Regions.
 
 * Create a "Response Status" field separate from "Incident Types".  (Not related to the Heroku upgrade, but should be included in this phase of work because it is causing issues in the system today.)
 
-  Status: **In Staging**
+  Status: **In Production**
 
   ([#205](https://github.com/redcross/arcdata/issues/205)) 
 
@@ -433,7 +433,7 @@ Coastal Regions.
 
 * On the "Contact Info" button, add the phrase "Text messaging not enabled" to encourage volunteers to set their mobile phone preferences.
 
-  Status: **In Staging**
+  Status: **In Production**
 
   ([#189](https://github.com/redcross/arcdata/issues/189)) 
 
@@ -441,7 +441,7 @@ Coastal Regions.
 
 * Move "Contact Settings" up under "Contact Info" to increase visibility.
 
-  Status: **In Staging**
+  Status: **In Production**
 
   ([#190](https://github.com/redcross/arcdata/issues/190)) 
 
@@ -449,7 +449,7 @@ Coastal Regions.
 
 * Change wording of "Contact Settings" message.
 
-  Status: **In Staging**
+  Status: **In Production**
 
   ([#191](https://github.com/redcross/arcdata/issues/191)) 
 
@@ -464,7 +464,7 @@ Coastal Regions.
   the estimation moved to "small," but it was worth it for the functionality
   improvement.
 
-  Status: **In Staging**
+  Status: **In Production**
 
   ([#207](https://github.com/redcross/arcdata/issues/207)) 
 
@@ -474,7 +474,7 @@ Coastal Regions.
 
   - Update "Welcome" language.
 
-    Status: **In Staging**
+    Status: **In Production**
 
     ([#186](https://github.com/redcross/arcdata/issues/186)) 
 
@@ -485,7 +485,7 @@ Coastal Regions.
     This definition changed to be removing the grid, and renaming "Spreadsheet."  And by removing grid, we mean
     ripping it out of the codebase.
 
-    Status: **In Staging**
+    Status: **In Production**
 
     ([#187](https://github.com/redcross/arcdata/issues/187)) 
 
@@ -493,7 +493,7 @@ Coastal Regions.
 
   - Fix malfunctioning "Show Roster" hyperlink.
 
-    Status: **In Staging**
+    Status: **In Production**
 
     ([#148](https://github.com/redcross/arcdata/issues/148)) 
 
@@ -501,7 +501,7 @@ Coastal Regions.
 
   - Next to "Current On-Call Team", enlarge the "See all" link to the size of the adjacent text and make boldface.
 
-    Status: **In Staging**
+    Status: **In Production**
 
     ([#192](https://github.com/redcross/arcdata/issues/192)) 
 
@@ -509,7 +509,7 @@ Coastal Regions.
 
   - On the page accessed by clicking on the "See all" link, delete "On Call Schedule", the days, months, dates and time block.
 
-    Status: **In Staging**
+    Status: **In Production**
 
     ([#193](https://github.com/redcross/arcdata/issues/193)) 
 
@@ -517,7 +517,7 @@ Coastal Regions.
 
   - Under "Current On-Call Team", delete the days, months, dates and time blocks.
 
-    Status: **In Staging**
+    Status: **In Production**
 
     ([#194](https://github.com/redcross/arcdata/issues/194)) 
 
@@ -525,7 +525,7 @@ Coastal Regions.
 
   - Move "Available Shift Swaps", up under "Your flex availability".
 
-    Status: **In Staging**
+    Status: **In Production**
 
     ([#195](https://github.com/redcross/arcdata/issues/195)) 
 
@@ -533,7 +533,7 @@ Coastal Regions.
 
   - Move "Your Recent Responses" up under "Available Shift Swaps".
 
-    Status: **In Staging**
+    Status: **In Production**
 
     ([#196](https://github.com/redcross/arcdata/issues/196)) 
 
@@ -560,7 +560,7 @@ Coastal Regions.
 
 * For attachments, increase the file size capacity.
 
-  Status: **In Staging**
+  Status: **In Production**
 
   ([#204](https://github.com/redcross/arcdata/issues/204)) 
 
@@ -578,7 +578,7 @@ Coastal Regions.
 
 * In the incident Timeline, increase the font size of entry labels and the space between entries to improve readability.
 
-  Status: **In Staging**
+  Status: **In Production**
 
   ([#203](https://github.com/redcross/arcdata/issues/203)) 
 
@@ -595,7 +595,7 @@ including them here to help track them.
 
   ([#254](https://github.com/redcross/arcdata/issues/254))
 
-  Status: **In Staging**
+  Status: **In Production**
 
   *(est: tiny)*
 
@@ -614,7 +614,7 @@ including them here to help track them.
 
 * Hide ‘Team Lead Trainee’ from the Response\* pop-up menu, and change Dispatch name
 
-  Status: **In Staging**
+  Status: **In Production**
 
   ([#261](https://github.com/redcross/arcdata/issues/261)) 
 
