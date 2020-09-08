@@ -1,3 +1,47 @@
+## 2020-09-07 10:30am CT: Frank/Karl check-in.
+
+* Handling regular support requests
+
+  Regional Admins (who are listed in Zendesk) need to be pick up most
+  of what Jim did; frank should not pick up all of that stuff.  We
+  don't want the SPOF to be a non-Red-Cross employee.  Frank does have
+  visibility into all Zendesk tickets, and gets notifications.  Right
+  now he just lets Regional Admins handle them.
+
+  Frank will switch Zendesk account to the OTS "dcsops-support" role
+  account, which Frank is now a member of.
+
+  Karl will follow up with Steve Meissner.
+
+* Rails upgrade status.
+
+  Code is upgraded to Rails 5, but it's not in Production yet.  
+
+  Frank: "This change is more massive than all of the other changes
+  combined."
+
+  All tests pass now (except some known intermittent failures that
+  have nothing to do with these changes).
+
+  We will delay upgrade of Production until current post-transition
+  chaos has settled down a bit -- people need a break.  Also, Steve
+  and Karl have to establish what the support routes are going to be.
+
+  We need someone to look at the upgraded version in Staging and make
+  sure stuff works the way it should in production.
+
+* Still waiting on Periscope replacement proposal
+
+* Moving to sendgrid (#213) is blocked on the Rails upgrade.
+
+* Recalculating time spent responding (#215)
+
+  Can be fixed on main and pushed to production.
+
+* Renaming repository to `dcsops`.
+
+  Yes, let's do it now.
+
 ## 2020-09-04 3:30pm ET: ARC/OTS sixteenth regular check-in meeting.
 
 Agenda in progress:
