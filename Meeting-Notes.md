@@ -1,3 +1,74 @@
+## 2020-09-10 11am ET: ARC/OTS sixteenth regular check-in meeting.
+
+(Scheduled on an unusual day because of recent Labor Day weekend.)
+
+Darlene, Ahmed, Andy, Heather, Clara, Steve, Jason, Karl
+
+* Clara and Steven are ramping up on DCSOps support.
+
+  For the next month or so they'll be familiarizing themselves with
+  all the DCSOps support tasks that ARC normally handles (i.e., the
+  things that had been handled by Jim).  They'll ask OTS whenever they
+  have questions.  OTS will track how much extra work that involves.
+  We expect that it will go down and that pretty soon OTS will be back
+  to just handling the things that actually need coding or back-end
+  technical knowledge, and Clara and Steve will be handling the rest.
+
+  Steve mentioned that there is a possibility that he and Clara might
+  be so busy with urgent demands on their time that they have to
+  occasionally offload some of the DCSOps support work to OTS, not
+  because they don't have the knowledge to handle the requests but
+  because they simply don't have the time.  We discussed the
+  implications of this, and settled for now on assuming that it won't
+  be like that, and that soon ARC will be able to handle all the Tier
+  1 and Tier 2 support requests.  If that turns out not to be
+  possible, then we'll revisit, since that kind of day-to-day user
+  support doesn't really fall into the maintenance and operations SLA
+  that OTS is currently responsible for.
+
+  Darlene will send Clara the template for the IT service desk (i.e.,
+  "Tier 0") to use.
+
+* DCSOps access for people at NHQ and in non-DCSOps-using regions.
+
+  (See ref:9548aaea from 2020-08-24 meeting.)
+
+  This is done: Jim gave the `dcsops` account admin privileges.
+
+* Procurement stuff
+
+  - FY21 project status.
+
+    PMO site says the project is waiting in the Finance queue; there
+    were a few questions, which Darlene is answering.
+
+  - SiSense/Periscope replacement project
+
+    We'll look at this again after FY21 is approved.  It would be done
+    as a change order to the FY21 project.
+
+  - Regular maintenance and operations SOW
+
+    Tied to FY21, so wait for that to get approved before sending any
+    invoices.
+
+* Rails upgrade done, but we're holding off on deployment.
+
+  The upgrade (from 4 to 5) is fairly major, and involved upgrading a
+  lot of dependencies.  Thus there could be some glitches when we
+  deploy it, and since DCSOps users already just went through the
+  experience of all the realignment-related glitches, we want to give
+  them some stable time before anything else happens.  Getting the
+  Rails upgrade deployed needs to happen eventually, but it's not
+  immediately urgent -- it doesn't affect features, except maybe a
+  couple in minor ways.
+
+* Keep regular meetings through the completion of technical work.
+
+  Basically, through the deployment of the now-code-complete Rails
+  upgrade and a few other minor things.  After that, we may switch to
+  a less frequent cadence, once we're in more of a maintenance mode.
+
 ## 2020-09-07 10:30am CT: Frank/Karl check-in.
 
 * Handling regular support requests
@@ -41,14 +112,6 @@
 * Renaming repository to `dcsops`.
 
   Yes, let's do it now.
-
-## 2020-09-04 3:30pm ET: ARC/OTS sixteenth regular check-in meeting.
-
-Agenda in progress:
-
-* DCSOps access for people at NHQ and in non-DCSOps-using regions.
-
-  (See ref:9548aaea from 2020-08-24 meeting.)
 
 ## 2020-08-24 4pm ET: ARC/OTS fifteenth regular check-in meeting.
 Steven, Darlene, Andy, Jason, Jim, Karl
