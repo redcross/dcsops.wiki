@@ -1,6 +1,26 @@
-## 2020-09-10 11am ET: ARC/OTS sixteenth regular check-in meeting.
+## 2020-09-14 11am ET: ARC/OTS seventeenth regular check-in meeting.
 
-(Scheduled on an unusual day because of recent Labor Day weekend.)
+Darlene, Ahmed, Andy, Heather, Steve, Jason, Frank, Karl
+
+* OTS support for zendesk tickets 198, 173, 205, and 207 coming.
+  
+  Frank will handle them in the next 24-48 hours.
+
+* PMO site says FY21 project is still in Finance.
+
+  Darlene is asking them for updates; will let us know as soon as she
+  has news.
+
+* Moving meeting to monthly cadence, at 4:30pm ET.
+
+  Darlene has updated the calendar to this new schedule.
+
+  We'll arrange topic-specific meetings as needed.  For example, once
+  FY21 project is approved, we'll have a meeting to discuss the
+  proposed work that would require change orders / amendments (e.g.,
+  dashboards and/or CSV downloads to replace SiSense/Periscope).
+
+## 2020-09-10 11am ET: ARC/OTS sixteenth regular check-in meeting.
 
 Darlene, Ahmed, Andy, Heather, Clara, Steve, Jason, Karl
 
