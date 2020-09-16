@@ -323,7 +323,7 @@ Notes](Meeting-Notes) page for a detailed look at status and progress.
 
 * Allow up to 20 flex responders to be listed on the responder console.
 
-  Status: **Invalid, Issue Closed**
+  Status: **In Production**
 
   ([#128](https://github.com/redcross/arcdata/issues/128)) 
 
