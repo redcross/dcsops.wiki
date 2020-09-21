@@ -1,3 +1,15 @@
+## 2020-09-21 12:15pm CT: Frank/Karl check-in.
+
+Meeting with Clara and Steve on Friday went well.  Frank is going to
+take on some of the Zendesk items where it looks like the ticket
+should be escalated to him.
+
+Frank will create an OTS Role account in Zendesk.
+
+Frank will rename arcadata to DCSOps.
+
+Frank will do the "tiny, tiny" [#215](https://github.com/redcross/arcdata/issues/215).
+
 ## 2020-09-14 11am ET: ARC/OTS seventeenth regular check-in meeting.
 
 Darlene, Ahmed, Andy, Heather, Steve, Jason, Frank, Karl
