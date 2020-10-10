@@ -1,3 +1,16 @@
+## 2020-09-21 12:15pm CT: Frank/Karl discussion about SiSense / Periscope.
+
+Karl will start a discussion with NHQ, and Frank will hold off on any
+exceptional SiSense-related efforts until that discussion happens.
+For more information, see this thread:
+
+      From: Karl Fogel
+      To: Darlene Johnson, Ahmed O. El-Aref, Latish Krishnaveni
+          Clara Walker, Steven Meissner, Heather Johnson, Jason Shapiro,
+      Subject: DCSOps status meeting, and direction on SiSense / Periscope.
+      Date: Fri, 09 Oct 2020 16:26:05 -0500
+      Message-ID: <878scfhz0y.fsf@red-bean.com>
+
 ## 2020-09-21 12:15pm CT: Frank/Karl check-in.
 
 Meeting with Clara and Steve on Friday went well.  Frank is going to
