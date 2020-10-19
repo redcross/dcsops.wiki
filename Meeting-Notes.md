@@ -1,3 +1,70 @@
+## 2020-10-19 4:30pm ET DCSOps FY21, SiSense, etc check-in.
+   Darlene, Steve, Jason, Heather, Clara, Frank, Karl
+
+* FY21 SOW.
+
+  Has received official approval from project management office.
+  Budget has been approved; Darlene just needs new accounting string.
+  When she gets it, she'll let Karl, and he'll send an invoice (via
+  Coupa) for work done against FY21 SOW, and will send the FY21
+  monthly invoices (i.e., July onward) too.
+
+* GetASmokeAlarm sunsetting and status.
+
+  Karl will send the full set of outstanding invoices to Latish,
+  Kevin, Darlene, CC'ing Steven and Clara and Jason.  As Smoke Alarm
+  was not an IT project, Karl will make sure to include language in
+  the email saying he knows that.  The purpose of this mail is to give
+  Darlene, Steve, et al the ability to make the appropriate inquiries
+  internally (i.e., it's not to invoice their department).
+
+  OTS commits to supplying all Smoke Alarm request data to ARC in CSV
+  form on request, regardless of invoice payment status.
+
+  Darlene and Steve will work with Kevin Kelly to get clarity on
+  exactly when & how the sunsetting is happening.
+
+* Functionality to replace DCSOps usage of SiSense / Periscope.
+
+  Priority order is:
+
+  1. [#257](https://github.com/redcross/arcdata/issues/257) (third-party call center data access)
+  2. [#301](https://github.com/redcross/arcdata/issues/301) (built-in reports to replace external query dashboards)
+  3. [#166](https://github.com/redcross/arcdata/issues/166) (data dashboard access control for admins)
+
+  Once OTS has green light (invoicing go-ahead from Darlene) we'll
+  start on #257 first, as it's the highest priority.  That would need
+  to be finished by the end of the year.  Most of the work is really
+  about negotiating with the third-party call centers and Volunteer
+  Connection, making sure that everyone agrees on how the access is
+  going to work.  The actual technical changes are minor, says Frank.
+
+* Reunification system proposal status.
+
+  ARC is still evaluating all the proposals.  Karl talked to Frank
+  about system design, right after this call, and then sent Latish an
+  email with more details about what OTS proposes to build:
+
+        From: Karl Fogel
+        To: Latish Krishnaveni
+        Cc: Steven Meissner, Nicole Van Gilder
+        Subject: Re: [EXTERNAL] Re: LOE for Safe and Well application
+        Date: Mon, 19 Oct 2020 17:52:02 -0500
+        Message-ID: <87blgxzv59.fsf@red-bean.com>
+
+* DCSOps status and support.
+
+  We didn't actually discuss this in the meeting, but just to give a
+  status update here in the notes: things seem to be going well.
+  Clara and Steve have most issues well in hand; Frank comes in to
+  help with certain things when they request it.  We should probably
+  check in on this in the next meeting, just to make sure.
+
+* Moving back to weekly meeting cadence.
+
+  We agreed to go back to weekly meetings, now that we have things to
+  check in on every week.  Darlene proposed
+
 ## 2020-09-21 12:15pm CT: Frank/Karl discussion about SiSense / Periscope.
 
 Karl will start a discussion with NHQ, and Frank will hold off on any
