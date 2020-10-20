@@ -24,6 +24,15 @@
   Darlene and Steve will work with Kevin Kelly to get clarity on
   exactly when & how the sunsetting is happening.
 
+  Note: Karl sent the invoice status mail the next day:
+
+      From: Karl Fogel
+      To: Darlene Johnson, Latish Krishnaveni
+      Cc: Steven Meissner, Clara Walker, Jason Shapiro
+      Subject: All outstanding GetASmokeAlarm.org invoices.
+      Date: Tue, 20 Oct 2020 17:25:03 -0500
+      Message-ID: <873628mt6o.fsf@red-bean.com>
+
 * Functionality to replace DCSOps usage of SiSense / Periscope.
 
   Priority order is:
