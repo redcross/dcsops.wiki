@@ -1,3 +1,31 @@
+## 2020-10-26 4:30pm ET Regular check-in meeting.
+   Darlene, Jason, Clara, Steven, Karl
+
+* FY21 SOW approved; time to start the remaining work.
+
+  Karl and Frank will plan the Ruby-on-Rails upgrade in DCSOps, and
+  then Frank will coordinate it with Steven and Clara so as to ensure
+  that any downtime is minimized and happens at an acceptable time.
+  We'll also plan the three Periscope-related issues
+  ([#257](https://github.com/redcross/arcdata/issues/257),
+  [#301](https://github.com/redcross/arcdata/issues/301),
+  and [#166](https://github.com/redcross/arcdata/issues/166)).
+
+  Karl will email Steven and Clara after the above conversation with
+  Frank, to get things under way.
+
+  Ahmed will set up the invoicing code in Coupa soon, likely today or
+  tomorrow.  Multiple invoices against the SOW is okay; OTS doesn't
+  have to invoice all at once.
+
+* GetASmokeAlarm.org
+
+  ARC is having a meeting this week to figure out the details of the
+  sunsetting.  OTS's preference would be to just transfer the
+  domain(s) over to ARC, who can then forward to wherever is
+  appropriate.  ARC is also discussing the outstanding invoices
+  internally; there's a meeting about that soon.
+
 ## 2020-10-19 4:30pm ET DCSOps FY21, SiSense, etc check-in.
    Darlene, Steve, Jason, Heather, Clara, Frank, Karl
 
