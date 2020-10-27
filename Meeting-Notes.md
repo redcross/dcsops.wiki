@@ -14,6 +14,16 @@
   Karl will email Steven and Clara after the above conversation with
   Frank, to get things under way.
 
+  (Done the next morning:
+
+        From: Karl Fogel
+        To: Steven Meissner, Clara Walker, Frank Duncan
+        Cc: Darlene Johnson
+        Subject: Ready for DCSOps Ruby-on-Rails upgrade planning.
+        Date: Tue, 27 Oct 2020 10:12:26 -0500
+        Message-ID: <875z6v3dph.fsf@red-bean.com>
+  )
+
   Ahmed will set up the invoicing code in Coupa soon, likely today or
   tomorrow.  Multiple invoices against the SOW is okay; OTS doesn't
   have to invoice all at once.
