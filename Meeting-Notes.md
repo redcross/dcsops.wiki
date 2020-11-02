@@ -1,3 +1,11 @@
+## 2020-11-01 5:15pm CT Frank/Karl check-in.
+
+* Will email Clara and Steven about upcoming Ruby-on-Rails upgrade.
+
+* Starting on Issue #257 early this week.
+
+* Some Zendesk support tickets need Frank's attention.
+
 ## 2020-10-26 4:30pm ET Regular check-in meeting.
    Darlene, Jason, Clara, Steven, Karl
 
