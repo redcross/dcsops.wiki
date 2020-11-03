@@ -1,3 +1,48 @@
+## 2020-11-02 4:30pm ET Regular check-in meeting.
+   Darlene, Andy, Jason, Jake, Clara, Steve, Latish, Ivan Chou (briefly)
+   
+* GetASmokeAlarm sunsetting.
+
+  - Redirect `www.getasmokealarm.org` to `www.soundthealarm.org`
+
+  - Send all data to the `HFCData` address (to avoid spam harvesters,
+    I'm not including the domain here, but it's the expected one).
+
+  - Send domain transfer authorization codes to Darlene and Ivan.
+
+  - Dig up any contract / purchase order paperwork, and complete all
+    outstanding invoices.  Send everything to Darlene and Andy.
+
+* DCSOps Ruby-on-Rails upgrade.
+
+  Clara and Frank are now talking to schedule this.  Frank confirmed
+  that it could be around 20 minutes of downtime, though we'll try to
+  minimize downtime of course.  They are discussing just putting
+  DCSOps into read-only mode during the upgrade, so that at least
+  queries continue to work the whole time.
+
+* DCSOps 3rd-party call center support.  ([issue #257](https://github.com/redcross/arcdata/issues/257))
+
+  OTS confirmed that this will be done well before December 19th, 
+  which is the cutoff date for SiSense / Periscope.
+
+* DCSOps data dashboards.  ([issue #301](https://github.com/redcross/arcdata/issues/301))
+
+  This will also be done before December 19th, assuming the queries
+  are not very exotic (we have no reason to think any of them would
+  be).  OTS does need to gather details about the dashboard queries
+  ARC wants.  Karl will start that conversation by email.
+
+* DCSOps access controls (authorization) for data dashboards ([issue #166](https://github.com/redcross/arcdata/issues/166))
+
+  We confirmed that this is less urgent than the two previous items,
+  and that it can happen after they are done (and after December 19th).
+
+* DCSOps FY21 invoicing.
+
+  Use the same FY20 PO number for FY21 work in Coupa (just assign it
+  to the new FY21 line item).
+
 ## 2020-11-01 5:15pm CT Frank/Karl check-in.
 
 * Will email Clara and Steven about upcoming Ruby-on-Rails upgrade.
