@@ -1,3 +1,61 @@
+## 2020-11-09 4:30pm ET Regular check-in meeting.
+Darlene, Heather, Clara, Steven, Karl
+
+(Jason was unable to attend today due to a conflict.)
+
+* DCSOps domain renewal coming up; OTS will handle.
+
+  Get documentation for domain ownership and renewal fee, and send to
+  Darlene along with reiteration of ARC's ownership of the domain.
+
+* Frank will start on [issue #257](https://github.com/redcross/arcdata/issues/257) this week.
+
+* Frank will work on Zendesk support tickets with Clara this week.
+
+  In particular, Zendesk tickets #251 and #243.
+
+* Frank will confirm the Ruby on Rails upgrade schedule with Clara.
+
+  Karl and Frank discussed this right after the meeting.  Frank will
+  follow up with Clara and confirm that the early December date works.
+
+* GetASMokeAlarm sunsetting status:
+
+  - Redirect `www.getasmokealarm.org` to `www.soundthealarm.org`
+
+    Karl did this right after the meeting.  Note that the latter
+    itself forwards to https://www.redcross.org/sound-the-alarm.html,
+    so that's what will be in the URL bar of the browser in the end.
+
+  - Send all data to ARC.
+
+    Karl sent this data right after the meeting.
+
+  - Send domain transfer authorization codes to Darlene and Ivan.
+
+    Karl sent the auth-transfer codes for the following domains to
+    Darlene and Ivan right after the meeting:
+
+      + getasmokealarm.org
+      + getasmokealarm.com
+      + getasmokealarm.net
+      + getsmokealarm.org 
+      + getsmokealarm.com 
+      + getsmokealarm.net 
+      + getasmokedetector.org
+      + getasmokedetector.com
+      + getasmokedetector.net
+
+  - Dig up any contract / purchase order paperwork, and complete all
+    outstanding Smoke Alarm invoices.  Send everything to Darlene and Andy.
+
+    Karl is still working on this.
+
+* Unanimous agreement that Latish and Steven departing is a Big Deal.
+
+  This was established at the beginning of the meeting, possibly
+  before Steven dialed in.
+
 ## 2020-11-02 4:30pm ET Regular check-in meeting.
    Darlene, Andy, Jason, Jake, Clara, Steve, Latish, Ivan Chou (briefly)
    
