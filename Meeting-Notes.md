@@ -1,3 +1,16 @@
+## 2020-11-09 4pm CT Frank/Karl check-in.
+
+Just a quick review of what's up next:
+
+* Ruby on Rails upgrade.
+  - Respond in email thread with Clara about timing.
+  - Set up the staging site so they can check it over.
+  - Actually do the upgrade on December 5th.
+
+* Issue #257 (third-party call center dashboards)
+
+  (Followed by issue #301, then issue #166.)
+
 ## 2020-11-09 4:30pm ET Regular check-in meeting.
 Darlene, Heather, Clara, Steven, Karl
 
