@@ -1,3 +1,12 @@
+## 2020-11-16 4pm CT Regular check-in meeting.
+
+* Let's transfer `dcsops.org` domain to Red Cross.
+
+  This "Professional Plan Renewal (2020-09-05 to 2020-10-05)" for
+  $27/month is a needless expense, and Red Cross won't pay it with
+  their own registrar presumably.  Also, it's just better for Red
+  Cross to have control of the domain anyway.
+
 ## 2020-11-09 4pm CT Frank/Karl check-in.
 
 Just a quick review of what's up next:
