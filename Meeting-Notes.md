@@ -1,17 +1,49 @@
 ## 2020-11-16 4pm CT Regular check-in meeting.
+Darlene, Steven, Jason, Clara, Karl
+
+(Today was the last of these meetings for Steve.  Good luck, Steve!)
 
 * Issue [#257](https://github.com/redcross/arcdata/issues/257) and [#301](https://github.com/redcross/arcdata/issues/301).
 
+  Yes, that's happening.  Clara said that a meeting had just happened
+  today with Frank and the third-party call center folks, in fact.
+
 * Rails upgrade [#126](https://github.com/redcross/arcdata/issues/126)
+
+  On track.  Upgrade date moved from Dec. 5th to Dec. 12th, due to
+  Clara being out for a few weeks.
 
 * Support tickets that need OTS involvement (appx 3?).
 
+  Frank is on them.
+
 * Let's transfer `dcsops.org` domain to Red Cross.
 
-  This "Professional Plan Renewal (2020-09-05 to 2020-10-05)" for
-  $27/month is a needless expense, and Red Cross won't pay it with
-  their own registrar presumably.  Also, it's just better for Red
-  Cross to have control of the domain anyway.
+  Before we dig into why DNSimple (the current domain registrar) is
+  charging $27/month for "Domain professional services" or whatever,
+  let's consider just transferring `dcsops.org` to ARC.
+
+  Jason will investigate the desirability of such a transfer and let
+  us know next week what he finds out.
+
+* Smoke Alarm
+
+  Domain transfer is still in progress.  Site is already forwarding,
+  because of the server-side redirect put in place by OTS, and that
+  forwarding should continue (perhaps via domain-level forwarding)
+  once the domains have been transferred over to the Red Cross.
+
+  Re invoices: Andy and Darlene met with Tish Whitaker (who is taking
+  over Ahmed's responsibilities).  There will be an internal meeting
+  soon with Darlene, Jason, Andy, Clara, and Steve about this.  The
+  recent departure of Ahmed has slowed things down a bit, of course.
+
+* Check possible staleness of banner notice on DCSOps.org.
+
+  There's currently a banner notice on the `DCSOps.org` site that
+  starts out " The DCSOps deployment was completed at 6:07AM CDT this
+  morning. ...".  Karl suspects that this notice might be out-of-date
+  by now, and [is checking with Frank](https://chat.opentechstrategies.com/#narrow/stream/33-Red-Cross.20Open.20Source/topic/DCSOps/near/96099).
 
 ## 2020-11-12 4pm CT Darlene/Karl invoices status meeting.
 
