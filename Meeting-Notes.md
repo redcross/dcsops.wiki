@@ -1,11 +1,21 @@
 ## 2020-11-16 4pm CT Regular check-in meeting.
 
+* Issue [#257](https://github.com/redcross/arcdata/issues/257) and [#301](https://github.com/redcross/arcdata/issues/301).
+
+* Rails upgrade [#126](https://github.com/redcross/arcdata/issues/126)
+
+* Support tickets that need OTS involvement (appx 3?).
+
 * Let's transfer `dcsops.org` domain to Red Cross.
 
   This "Professional Plan Renewal (2020-09-05 to 2020-10-05)" for
   $27/month is a needless expense, and Red Cross won't pay it with
   their own registrar presumably.  Also, it's just better for Red
   Cross to have control of the domain anyway.
+
+## 2020-11-12 4pm CT Darlene/Karl invoices status meeting.
+
+Notes not public; see ref:c358f513 in OTS internal records.
 
 ## 2020-11-09 4pm CT Frank/Karl check-in.
 
