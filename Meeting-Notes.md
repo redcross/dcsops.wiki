@@ -1,3 +1,8 @@
+## 2020-11-23 4pm CT No regular check-in meeting today (Thanksgiving week).
+
+This meeting was canceled because a couple of people were going to be
+out and work would still be in progress anyway.  We'll meet on the 30th.
+
 ## 2020-11-16 4pm CT Regular check-in meeting.
 Darlene, Steven, Jason, Clara, Karl
 
