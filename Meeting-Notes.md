@@ -1,3 +1,36 @@
+## 2020-11-23 4pm ET Meeting about RCCare, CAS, and DCSOps.
+Rupa Hicks, Darlene Johnson, Frank Duncan, Karl Fogel
+
+Rupa runs ARC's flagship client financial assistance program, which
+CAS is the information management tool for.  They're transitioning to
+RCCare, which will replace CAS.  The replacement process is staggered,
+region by region: some regions are going live in a week or so, though.
+
+In CAS, an Event has a name (letters and numbers) and an identifying
+number (that's all numbers).  A DCSOps user hands DCSOps the former,
+and DCSOps screen-scrapes CAS in order to convert it to the latter and
+then present a URL within DCSOps linking out into CAS (because Event
+URLs in CAS contain the ID number, not the Event's name).
+
+CAS will stay available for some time, but it will be read-only.  Only
+about 10k CAS cases will be migrated to RCCare; the rest will only be
+available in CAS.  CAS itself will not be offering forward references
+to RCCare.
+
+We should talk with Peter Cartwright, ARC's Salesforce Enterprise
+Architect.  He is doing the mapping from CAS to RC Care, and can
+answer all our technical questions.  Darlene will try to set up a
+conversation for as soon as possible between Peter and Frank.  (Karl
+will join if he can, but the scheduling shouldn't block on him.)
+
+Note that Clara and Frank have already been talking about this
+transition, so there is general awareness that DCSOps will need to be
+adjusted to refer into RC Care instead of CAS.
+
+This work will not interfere with the Dec. 19th deadline for issue
+[#257](https://github.com/redcross/arcdata/issues/257), because it can
+take a back seat to the #257 work if necessary.
+
 ## 2020-11-23 4pm CT No regular check-in meeting today (Thanksgiving week).
 
 This meeting was canceled because a couple of people were going to be
