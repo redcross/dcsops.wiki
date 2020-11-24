@@ -1,3 +1,16 @@
+## 2020-11-24 2pm ET RCCare, CAS, and DCSOps.
+Rupa Hicks, Peter Cartwright, Darlene Johnson, Frank Duncan, Karl Fogel
+
+(notes to come)
+
+## 2020-11-24 10:30am CT Frank/Karl check-in.
+
+Karl will go through Zendesk tickets and respond where appropriate.
+Frank will be going through outstanding items on Thanksgving.  Clara
+has been out this week, and that combined with Frank working on some
+other stuff has led to user requests not being responded to as quickly
+as we (and they) would like.
+
 ## 2020-11-23 4pm ET Meeting about RCCare, CAS, and DCSOps.
 Rupa Hicks, Darlene Johnson, Frank Duncan, Karl Fogel
 
