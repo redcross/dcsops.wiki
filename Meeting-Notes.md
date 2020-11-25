@@ -74,6 +74,29 @@ has been out this week, and that combined with Frank working on some
 other stuff has led to user requests not being responded to as quickly
 as we (and they) would like.
 
+Follow-up note from later in the day: Karl has now done the above,
+leaving a comment/question in [every open DCSOps Zendesk ticket](https://dcsops.zendesk.com/agent/dashboard):
+
+  - [#243](https://dcsops.zendesk.com/agent/tickets/243)
+  - [#231](https://dcsops.zendesk.com/agent/tickets/231)
+  - [#216](https://dcsops.zendesk.com/agent/tickets/216)
+  - [#205](https://dcsops.zendesk.com/agent/tickets/205)
+  - [#268](https://dcsops.zendesk.com/agent/tickets/268)
+  - [#267](https://dcsops.zendesk.com/agent/tickets/267)
+  - [#266](https://dcsops.zendesk.com/agent/tickets/266) (followup to [#250](https://dcsops.zendesk.com/agent/tickets/250))
+  - [#265](https://dcsops.zendesk.com/agent/tickets/265)
+  - [#264](https://dcsops.zendesk.com/agent/tickets/264)
+  - [#263](https://dcsops.zendesk.com/agent/tickets/263)
+  - [#262](https://dcsops.zendesk.com/agent/tickets/262) (duplicate of [#264](https://dcsops.zendesk.com/agent/tickets/264))
+  - [#261](https://dcsops.zendesk.com/agent/tickets/261)
+  - [#260](https://dcsops.zendesk.com/agent/tickets/260)
+  - [#259](https://dcsops.zendesk.com/agent/tickets/259)
+  - [#258](https://dcsops.zendesk.com/agent/tickets/258)
+  - [#257](https://dcsops.zendesk.com/agent/tickets/257)
+  - [#256](https://dcsops.zendesk.com/agent/tickets/256)
+
+(I also read [#173](https://dcsops.zendesk.com/agent/tickets/173) but didn't comment.)
+
 ## 2020-11-23 4pm ET Meeting about RCCare, CAS, and DCSOps.
 Rupa Hicks, Darlene Johnson, Frank Duncan, Karl Fogel
 
