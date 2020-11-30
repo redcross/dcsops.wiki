@@ -1,3 +1,36 @@
+## 2020-11-30 4pm ET Regular check-in meeting.
+
+Agenda in progress:
+
+* RC Cares
+
+  We have the region go-live schedules now.  We haven't yet heard
+  anything back on our request for an API account in RC Cares, but
+  then again we sent the request right before a long holiday weekend,
+  so let's give it some time.
+
+## 2020-11-30 2pm CT Frank/Karl catch up.
+
+Almost done responding to all Zendesk tickets.  Clara is back this
+week.  Frank will send an overall status email to Clara.
+
+Frank's plate now, in order of priority:
+
+* Rails 5 upgrade
+
+  We want to stage this first, so that ARC can evaluate it while we
+  work on other things.
+
+* Issue [#257](https://github.com/redcross/arcdata/issues/257)
+
+  Third-party call-center dashboards issue.
+
+* RC Cares (assuming we get API access)
+
+* Issue [#301](https://github.com/redcross/arcdata/issues/301)
+
+  Reports.
+
 ## 2020-11-24 2pm ET RCCare, CAS, and DCSOps.
 Rupa Hicks, Peter Cartwright, Darlene Johnson, Frank Duncan, Karl Fogel
 
