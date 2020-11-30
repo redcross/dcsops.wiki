@@ -1,13 +1,42 @@
 ## 2020-11-30 4pm ET Regular check-in meeting.
+Darlene, Clara, Jason
 
-Agenda in progress:
+* Rails 5 upgrade.
+
+  Deploy to staging this week, so Clara et al can test while we're
+  working on issues [#257](https://github.com/redcross/arcdata/issues/257)
+  and [#301](https://github.com/redcross/arcdata/issues/301).
+
+* Karl to review all FY21 items and report back next week.
+
+  This is just to check that we've got everything on the list done or
+  planned.  Clara pointed out that issue
+  [#173](https://github.com/redcross/arcdata/issues/173) (currently
+  closed as a "do not do") may come back and need to done after all,
+  as new damage assessment classifications may be coming out as part
+  of the move to RC Cares.
+
+* Clara will finish reviewing Zendesk support tickets.
 
 * RC Cares
 
-  We have the region go-live schedules now.  We haven't yet heard
+  We have the regional go-live schedules now.  We haven't yet heard
   anything back on our request for an API account in RC Cares, but
   then again we sent the request right before a long holiday weekend,
   so let's give it some time.
+
+  We will probably not be able to complete the RC Care linkage with
+  DCSOps before region Group B switches over to RC Care next week, so
+  OTS to set up a banner in DCSOps to let people know that CAS links
+  will break.  Karl will run the wording by Clara, then put up the
+  banner as soon as she approves it.
+
+* Procurement check-in.
+
+  Darlene is having meetings regarding DCSOps hosting and maintenance
+  invoices from FY20 and before and Smoke Alarm invoices.  Note that
+  DCSOps hosting and maintenance invoices from July and after -- that
+  is, for FY21 -- have been and can continue to be posted to Coupa.
 
 ## 2020-11-30 2pm CT Frank/Karl catch up.
 
@@ -91,13 +120,11 @@ Todo items:
   - Rupa will send us the first regions launching in RC Care.
 
     This is so we can see when the first overlap with DCSOps-using
-    regions is.
+    regions is.  (Note: we received this on 30 Nov 2020.)
 
-  - Darlene will get from Rupa the right FCC code.
-
-    (Karl isn't sure what "FCC" stands for, but he's pretty sure
-    that's what he heard).  This is what OTS will bill against for
-    this work.
+  - Darlene will get from Rupa the right FCC (i.e., account string).
+  
+    This is the account string OTS will bill against for this work.
                                  
 ## 2020-11-24 10:30am CT Frank/Karl check-in.
 
