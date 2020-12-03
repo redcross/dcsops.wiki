@@ -20,22 +20,22 @@ Agenda in progress:
 
   - **System**
 
-    + **TBD** Update Rails to to the latest viable version.
+    + **IN PROGRESS** Update Rails to to the latest viable version.
       (related to [#157](https://github.com/redcross/arcdata/issues/157)) (*large*)
 
     + *DONE* Update third-party upstream open source code dependencies (e.g., Bootstrap, Font Awesome) to the latest viable version, both for behavioral reasons and to strengthen the application's security profile.
       (*medium*)
 
-    + **TBD** Move application code to the `redcross/dcsops` repository on GitHub.
+    + **PLANNED** Move application code to the `redcross/dcsops` repository on GitHub.
       (*small*)
 
-    + **TBD** Change the transactional e-mail provider from Postmark to SendGrid.
+    + **PLANNED** Change the transactional e-mail provider from Postmark to SendGrid.
       ([#213](https://github.com/redcross/arcdata/issues/213)) (*small*)
 
-    + **TBD** Data access (e.g., on-call information) for third-party call centers.
+    + **IN PROGRESS** Data access (e.g., on-call information) for third-party call centers.
       ([#257](https://github.com/redcross/arcdata/issues/257)) (*medium*)
 
-    + **TBD** Built-in report pages, to replace SiSense Periscope dependency.
+    + **PLANNED** Built-in report pages, to replace SiSense Periscope dependency.
       ([#301](https://github.com/redcross/arcdata/issues/301)) (*medium-to-large*)
 
   - **Incidents**
@@ -49,20 +49,20 @@ Agenda in progress:
     + **DONE** For attachments, increase the file size capacity.
       ([#204](https://github.com/redcross/arcdata/issues/204)) (*small*)
 
-    + **TBD** Add to Regional Config and Regional Admin capabilities the ability to change an incident report’s date.
+    + **PLANNED** Add to Regional Config and Regional Admin capabilities the ability to change an incident report’s date.
       ([#262](https://github.com/redcross/arcdata/issues/262)) (*tiny-to-small*)
 
-    + **TBD** Modify the IIR template
+    + **PLANNED** Modify the IIR template
       (*Good issue for a new contributor to try; OTS can help with testing.*}
       ([#260](https://github.com/redcross/arcdata/issues/260)) (*small-to-medium*)
 
-    + **TBD** When calculating mileage, sum for only ‘Team Lead’ and ‘Responders’
+    + **PLANNED** When calculating mileage, sum for only ‘Team Lead’ and ‘Responders’
       ([#259](https://github.com/redcross/arcdata/issues/259)) (*tiny*)
 
     + *DONE* In the incident Timeline, increase the font size of entry labels and the space between entries to improve readability.
       ([#203](https://github.com/redcross/arcdata/issues/203)) (*tiny*)
 
-    + **TBD** In the Dispatch New Incident script, modify the wording of two 'questions' and add a Notification Source pop-up menu.
+    + **PLANNED** In the Dispatch New Incident script, modify the wording of two 'questions' and add a Notification Source pop-up menu.
       ([#263](https://github.com/redcross/arcdata/issues/263)) (*tiny-to-small*)
 
     + *DONE* Hide `Team Lead Trainee' from the Response pop-up menu.
@@ -110,10 +110,10 @@ Agenda in progress:
       ([#215](https://github.com/redcross/arcdata/issues/215))
       *(No estimate, because this work will probably just be done as part of issue [#215](https://github.com/redcross/arcdata/issues/215), as described in the FY20 SOW.)*
 
-    + **TBD** Per-regional-admin access controls.
+    + **IN PROGRESS** Per-regional-admin access controls.
       ([#166](https://github.com/redcross/arcdata/issues/166)) (*medium-to-large*)
 
-    + **TBD** Fix application crash when attempting to add a New Price List Item.
+    + **PLANNED** Fix application crash when attempting to add a New Price List Item.
       ([#264](https://github.com/redcross/arcdata/issues/264)) (*small*)
 
 ## 2020-11-30 4pm ET Regular check-in meeting.
