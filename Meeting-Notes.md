@@ -20,100 +20,100 @@ Agenda in progress:
 
   - **System**
 
-    + **IN PROGRESS** Update Rails to to the latest viable version.
+    + **IN PROGRESS**: Update Rails to to the latest viable version.
       (related to [#157](https://github.com/redcross/arcdata/issues/157)) (*large*)
 
-    + *DONE* Update third-party upstream open source code dependencies (e.g., Bootstrap, Font Awesome) to the latest viable version, both for behavioral reasons and to strengthen the application's security profile.
+    + **DONE**: Update third-party upstream open source code dependencies (e.g., Bootstrap, Font Awesome) to the latest viable version, both for behavioral reasons and to strengthen the application's security profile.
       (*medium*)
 
-    + **PLANNED** Move application code to the `redcross/dcsops` repository on GitHub.
+    + **PLANNED**: Move application code to the `redcross/dcsops` repository on GitHub.
       (*small*)
 
-    + **PLANNED** Change the transactional e-mail provider from Postmark to SendGrid.
+    + **PLANNED**: Change the transactional e-mail provider from Postmark to SendGrid.
       ([#213](https://github.com/redcross/arcdata/issues/213)) (*small*)
 
-    + **IN PROGRESS** Data access (e.g., on-call information) for third-party call centers.
+    + **IN PROGRESS**: Data access (e.g., on-call information) for third-party call centers.
       ([#257](https://github.com/redcross/arcdata/issues/257)) (*medium*)
 
-    + **PLANNED** Built-in report pages, to replace SiSense Periscope dependency.
+    + **IN PROGRESS**: Built-in report pages, to replace SiSense Periscope dependency.
       ([#301](https://github.com/redcross/arcdata/issues/301)) (*medium-to-large*)
 
   - **Incidents**
 
-    + *DONE* Create a "Response Status" field separate from "Incident Types".  (Not related to the Heroku upgrade, but should be included in this phase of work because it is causing issues in the system today.)
+    + **DONE**: Create a "Response Status" field separate from "Incident Types".  (Not related to the Heroku upgrade, but should be included in this phase of work because it is causing issues in the system today.)
       ([#205](https://github.com/redcross/arcdata/issues/205)) (*medium*)
 
-    + **DONE** *(But [may need to be undone](https://github.com/redcross/arcdata/issues/173#issuecomment-737672659)!)* In Incident Details, make changes to the "Damage Assessment" section to reflect the Red Cross' current Direct Client Assistance (DCA) model.
+    + **DONE**: *(But [may need to be undone](https://github.com/redcross/arcdata/issues/173#issuecomment-737672659)!)* In Incident Details, make changes to the "Damage Assessment" section to reflect the Red Cross' current Direct Client Assistance (DCA) model.
       ([#173](https://github.com/redcross/arcdata/issues/173)) (*medium*)
 
-    + **DONE** For attachments, increase the file size capacity.
+    + **DONE**: For attachments, increase the file size capacity.
       ([#204](https://github.com/redcross/arcdata/issues/204)) (*small*)
 
-    + **PLANNED** Add to Regional Config and Regional Admin capabilities the ability to change an incident report’s date.
+    + **PLANNED**: Add to Regional Config and Regional Admin capabilities the ability to change an incident report’s date.
       ([#262](https://github.com/redcross/arcdata/issues/262)) (*tiny-to-small*)
 
-    + **PLANNED** Modify the IIR template
+    + **PLANNED**: Modify the IIR template
       (*Good issue for a new contributor to try; OTS can help with testing.*}
       ([#260](https://github.com/redcross/arcdata/issues/260)) (*small-to-medium*)
 
-    + **PLANNED** When calculating mileage, sum for only ‘Team Lead’ and ‘Responders’
+    + **PLANNED**: When calculating mileage, sum for only ‘Team Lead’ and ‘Responders’
       ([#259](https://github.com/redcross/arcdata/issues/259)) (*tiny*)
 
-    + *DONE* In the incident Timeline, increase the font size of entry labels and the space between entries to improve readability.
+    + **DONE**: In the incident Timeline, increase the font size of entry labels and the space between entries to improve readability.
       ([#203](https://github.com/redcross/arcdata/issues/203)) (*tiny*)
 
-    + **PLANNED** In the Dispatch New Incident script, modify the wording of two 'questions' and add a Notification Source pop-up menu.
+    + **PLANNED**: In the Dispatch New Incident script, modify the wording of two 'questions' and add a Notification Source pop-up menu.
       ([#263](https://github.com/redcross/arcdata/issues/263)) (*tiny-to-small*)
 
-    + *DONE* Hide `Team Lead Trainee' from the Response pop-up menu.
+    + **DONE**: Hide `Team Lead Trainee' from the Response pop-up menu.
       ([#261](https://github.com/redcross/arcdata/issues/261)) (*tiny*)
       *(Note: This is actually already done; it was somewhat urgent, and it was easier to just do it than to keep tracking it.)*
 
   - **Contact Info**
 
-    + *DONE* On the "Contact Info" button, add the phrase "Text messaging not enabled" to encourage volunteers to set their mobile phone preferences.
+    + **DONE**: On the "Contact Info" button, add the phrase "Text messaging not enabled" to encourage volunteers to set their mobile phone preferences.
       ([#189](https://github.com/redcross/arcdata/issues/189)) (*small*)
 
-    + *DONE* Move "Contact Settings" up under "Contact Info" to increase visibility.
+    + **DONE**: Move "Contact Settings" up under "Contact Info" to increase visibility.
       ([#190](https://github.com/redcross/arcdata/issues/190)) (*tiny*)
 
-    + *DONE* Change wording of "Contact Settings" message.
+    + **DONE**: Change wording of "Contact Settings" message.
       ([#191](https://github.com/redcross/arcdata/issues/191)) (*tiny*)
 
   - **DAT Scheduling**
 
-    + *DONE* Add a "Shift Notes" link (https://www.dcsops.org/scheduler/shift_notes) to the "DAT Scheduling" page.
+    + **DONE**: Add a "Shift Notes" link (https://www.dcsops.org/scheduler/shift_notes) to the "DAT Scheduling" page.
       ([#207](https://github.com/redcross/arcdata/issues/207)) (*tiny*)
 
     + DAT Scheduling (main page)
 
-      - *DONE* Update "Welcome" language.
+      - **DONE**: Update "Welcome" language.
         ([#186](https://github.com/redcross/arcdata/issues/186)) (*tiny*)
-      - *DONE* Remove Spreadsheet links.
+      - **DONE**: Remove Spreadsheet links.
         ([#187](https://github.com/redcross/arcdata/issues/187)) (*tiny*)
-      - *DONE* Fix malfunctioning "Show Roster" hyperlink.
+      - **DONE**: Fix malfunctioning "Show Roster" hyperlink.
         ([#148](https://github.com/redcross/arcdata/issues/148)) (*medium*)
-      - *DONE* Next to "Current On-Call Team", enlarge the "See all" link to the size of the adjacent text and make boldface.
+      - **DONE**: Next to "Current On-Call Team", enlarge the "See all" link to the size of the adjacent text and make boldface.
         ([#192](https://github.com/redcross/arcdata/issues/192)) (*tiny*)
-      - *DONE* On the page accessed by clicking on the "See all" link, delete "On Call Schedule", the days, months, dates and time block.
+      - **DONE**: On the page accessed by clicking on the "See all" link, delete "On Call Schedule", the days, months, dates and time block.
         ([#193](https://github.com/redcross/arcdata/issues/193)) (*tiny*)
-      - *DONE* Under "Current On-Call Team", delete the days, months, dates and time blocks.
+      - **DONE**: Under "Current On-Call Team", delete the days, months, dates and time blocks.
         ([#194](https://github.com/redcross/arcdata/issues/194)) (*tiny*)
-      - *DONE* Move "Available Shift Swaps", up under "Your flex availability".
+      - **DONE**: Move "Available Shift Swaps", up under "Your flex availability".
         ([#195](https://github.com/redcross/arcdata/issues/195)) (*tiny*)
-      - *DONE* Move "Your Recent Responses" up under "Available Shift Swaps".
+      - **DONE**: Move "Your Recent Responses" up under "Available Shift Swaps".
         ([#196](https://github.com/redcross/arcdata/issues/196)) (*tiny*)
 
   - **Administrative Console**
 
-    + **TBD** Calculate time spent responding for each responder and export the result to Volunteer Connection.
+    + **TBD**: Calculate time spent responding for each responder and export the result to Volunteer Connection.
       ([#215](https://github.com/redcross/arcdata/issues/215))
       *(No estimate, because this work will probably just be done as part of issue [#215](https://github.com/redcross/arcdata/issues/215), as described in the FY20 SOW.)*
 
-    + **IN PROGRESS** Per-regional-admin access controls.
+    + **IN PROGRESS**: Per-regional-admin access controls.
       ([#166](https://github.com/redcross/arcdata/issues/166)) (*medium-to-large*)
 
-    + **PLANNED** Fix application crash when attempting to add a New Price List Item.
+    + **PLANNED**: Fix application crash when attempting to add a New Price List Item.
       ([#264](https://github.com/redcross/arcdata/issues/264)) (*small*)
 
 ## 2020-11-30 4pm ET Regular check-in meeting.
