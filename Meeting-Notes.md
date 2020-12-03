@@ -6,7 +6,7 @@ Agenda in progress:
 
 * Rails 5 upgrade status
 
-* Items [#257](https://github.com/redcross/arcdata/issues/257) (call-center dashboards)
+* [#257](https://github.com/redcross/arcdata/issues/257) (call-center dashboards)
 
 * [#301](https://github.com/redcross/arcdata/issues/301) (reporting dashboards)
 
