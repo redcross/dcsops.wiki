@@ -10,7 +10,7 @@ Agenda in progress:
 
 * [#301](https://github.com/redcross/arcdata/issues/301) (reporting dashboards)
 
-* Check in on [#173]((https://github.com/redcross/arcdata/issues/173)) (damage assessments)
+* Check in on [#173](https://github.com/redcross/arcdata/issues/173) (damage assessments)
 
 * RC Care / DCSOps connection
 
