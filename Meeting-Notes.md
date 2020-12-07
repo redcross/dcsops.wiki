@@ -2,11 +2,13 @@
 
 Agenda in progress:
 
+* [#257](https://github.com/redcross/arcdata/issues/257) (call-center dashboards)
+
 * DCSOps OAuth SSO configuration
 
-* Rails 5 upgrade status
+  Key thing is to get a staging server so we can test.
 
-* [#257](https://github.com/redcross/arcdata/issues/257) (call-center dashboards)
+* Rails 5 upgrade: will do _after_ #257.
 
 * [#301](https://github.com/redcross/arcdata/issues/301) (reporting dashboards)
 
@@ -14,7 +16,9 @@ Agenda in progress:
 
 * RC Care / DCSOps connection
 
-  Status of read-only API account?
+  Meeting is set for 8:30am CT / 9:30am ET tomorrow.  API service
+  account is ready, and Peter Cartwright is going to walk us through
+  what we need to know.
 
 * Review of remaining items from the FY21 SOW
 
@@ -31,6 +35,7 @@ Agenda in progress:
 
     + **PLANNED**: Change the transactional e-mail provider from Postmark to SendGrid.
       ([#213](https://github.com/redcross/arcdata/issues/213)) (*small*)
+      *(Note: This depends on the Rails 5 upgrade.)*
 
     + **IN PROGRESS**: Data access (e.g., on-call information) for third-party call centers.
       ([#257](https://github.com/redcross/arcdata/issues/257)) (*medium*)
