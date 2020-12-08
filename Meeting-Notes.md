@@ -1,3 +1,27 @@
+## 2020-12-08 RC Care API Meeting
+
+Attendees: Frank, Darlene, Peter
+
+Mainly just walking through the SalesForce API that Peter emailed, as well as passing credentials.
+
+Notes in short form:
+
+* The Account is Created, and is read only
+  - The account is also api only, so no need to put credentials in opass.
+    They will just live in the heroku settings variables
+
+* The App is created in SalesForce
+
+* There are most likely only 4 calls necessary to get the Object ID
+
+* The url to construct is:
+  - https://rccare.lightning.force.com/lightning/r/ARC_Event__c/<OBJECTID>/view
+
+* Credentials passed to frank and will be encoded in heroku variables.
+
+* Next steps are to get an RC Cares event from a region that's moved over, and
+  test in DCSOps.  Frank to reach out to someone in Group B later this week.
+
 ## 2020-12-07 4pm ET Regular check-in meeting plus SSO discussion.
 
 Agenda in progress:
