@@ -23,28 +23,81 @@ Notes in short form:
   test in DCSOps.  Frank to reach out to someone in Group B later this week.
 
 ## 2020-12-07 4pm ET Regular check-in meeting plus SSO discussion.
+Darlene Johnson, Shana Jerman, Clara Walker, Dale Siar, Frank Duncan, Karl Fogel.
 
-Agenda in progress:
+(Jason Shapiro was unable to attend today.)
 
 * [#257](https://github.com/redcross/arcdata/issues/257) (call-center dashboards)
 
+  In progress.  Dec. 19th should be fine.
+
 * DCSOps OAuth SSO configuration
 
-  Key thing is to get a staging server so we can test.
+  ARC is folding the old SSO system into one enterprise SSO system.
+  They'll set up the same OAuth connections for DCSOps, so that
+  they're identically configured on the new system as they are on the
+  old.  So in principle this *should* just be a matter of changing
+  "rco-sso.redcross.org" to "sso.redcross.org"
+
+  Agreed that we'll do arcdata-staging.herokuapp.com first (configure
+  it to talk to sso.redcross.org, and configure sso.redcross.org to
+  respond correctly, and make sure that works).  Then once that works
+  we'll just do the same dance for production.
+
+  So Dale will
+
+    - Enable the new sso.redcross.org SSO server to respond correctly
+      to OAuth requests from `arcdata-staging.herokuapp.com`.
+
+    - Disable the *old* rco-sso.redcross.org SSO server so that it
+      doesn't respond usefully to OAuth requests from
+      `arcdata-staging.herokuapp.com`.  That is, we want to test the
+      failure case too.
+
+    - Once the above is working, do the same two steps with production
+      `arcdata.herokuapp.com`
+
+  We'll do the patchover method.
 
 * Rails 5 upgrade: will do _after_ #257.
 
-* [#301](https://github.com/redcross/arcdata/issues/301) (reporting dashboards)
+  Confirmed that this is fine.  Implicitly, we'll also do it after the
+  RC Care work.
 
-* Check in on [#173](https://github.com/redcross/arcdata/issues/173) (damage assessments)
+* [#301](https://github.com/redcross/arcdata/issues/301) (reporting dashboards)
 
 * RC Care / DCSOps connection
 
   Meeting is set for 8:30am CT / 9:30am ET tomorrow.  API service
   account is ready, and Peter Cartwright is going to walk us through
-  what we need to know.
+  what we need to know.  (Note: this meeting happened as scheduled,
+  and Frank put the notes for it above.)
 
-* Review of remaining items from the FY21 SOW
+  Regarding procurement, Darlene will set up Coupa to accept invoices
+  for RC Care work.  She may still need to get an FCC string for it.
+
+* Re older invoices, including Smoke Alarm.
+
+  Darlene sent Andy an email.  This is all happening in DCS Finance.
+
+* Clara has been all through Zendesk tickets.
+
+  All the ones that need OTS attention are now assigned accordingly,
+  so Frank should just be able to log into Zendesk and go straight to
+  the tickets he needs.
+
+* Check in on [#173](https://github.com/redcross/arcdata/issues/173) (damage assessments)
+
+  Answer: It depends on (and is a result of) the RC Care switchover.
+
+* Planned contributor solicitation in early 2021.
+
+  We may do a banner notice in Q1 2021 soliciting technical
+  participation in DCSOps enhancement from volunteers.  Some have
+  already contributed before, e.g., Jason Winget, Bernie Nazari.
+  There's probably more potential there, if we solicit for it.
+
+* Review of all items from the FY21 SOW.
 
   - **System**
 
@@ -82,7 +135,7 @@ Agenda in progress:
       ([#262](https://github.com/redcross/arcdata/issues/262)) (*tiny-to-small*)
 
     + **PLANNED**: Modify the IIR template
-      (*Good issue for a new contributor to try; OTS can help with testing.*}
+      (*Good issue for a new contributor to try; OTS can help with testing.*)
       ([#260](https://github.com/redcross/arcdata/issues/260)) (*small-to-medium*)
 
     + **PLANNED**: When calculating mileage, sum for only ‘Team Lead’ and ‘Responders’
