@@ -1,3 +1,48 @@
+## 2020-12-14 4:30pm ET Regular check-in meeting.
+Darlene, Clara, Heather, Jason, Karl
+
+* [#257](https://github.com/redcross/arcdata/issues/257) (call-center dashboards)
+
+  Going well; Karl and Frank had a brief check-in about it today.
+
+* DCSOps OAuth SSO configuration
+
+  We are waiting for Dale Siar to let us know that `sso.redcross.org`
+  is ready to handle OAuth requests from `arcdata-staging.herokuapp.com` 
+  (see details in [previous meeting's
+  notes](https://github.com/redcross/arcdata/wiki/Meeting-Notes#2020-12-07-4pm-et-regular-check-in-meeting-plus-sso-discussion)).
+
+* RC Care
+
+  This is next after #257 is done.
+
+  Darlene is still finding out whether invoicing for the RC Care work
+  will need to be done as an amendment; will let us know.
+
+* Zendesk Support tickets
+
+  Karl will do a review of all tickets assigned to OTS and see if
+  any of them urgently need attention.
+
+* OTS to send DCSOps November hosting and maintenance invoice.
+  
+* Confirmed overall order of near-term development.
+
+  Now #257, then RC Care, then Ruby-on-Rails upgrade, then #301.
+  (And SSO reconfiguration and #173 will each be done whenever 
+  OTS gets the needed information.)
+
+* Older invoices.
+
+  Andy continues to talk to DCS Finance about pending Smoke Alarm
+  invoices and DCSOps pre-FY21 hosting and maintenance invoices.
+
+* We will meet next week (Dec 21st), but not the week after (Dec 28th).
+
+  Clara and Karl mutually confirmed that they are both working through
+  the end of the month, though, so if there are things they need to
+  coordinate in the second half of December they can do so.
+
 ## 2020-12-08 RC Care API Meeting
 
 Attendees: Frank, Darlene, Peter
