@@ -4,68 +4,115 @@ Agenda in progress.
 
 * [#257](https://github.com/redcross/arcdata/issues/257) (call-center dashboards)
 
-  Status: public call-center page is now deployed, similarly to how
-  Periscope did it.  Working on authenticated login next.  Clara will
-  let Joe Reinnaman know (or perhaps has already done so).  Frank will
-  work with Joe to coordinate them switching over to the authenticated
-  version as soon as it's ready.
+  Status: Public call-center page is now deployed, similarly to how
+  Periscope did it, except better because it's always up-to-date now
+  instead of being periodically screen-scraped.  Working on
+  authenticated login next.  Clara will let Joe Reinnaman know (or
+  perhaps has already done so).  Frank will work with Joe to
+  coordinate them switching over to the authenticated version as soon
+  as it's ready.
+
+* SSO server switchover.
+
+  Probably on or around Christmas Day.
+
+* RC Care
+
+  Next after SSO server.  Small to medium, Frank estimates.  It comes
+  down to whether the Ruby Salesforce plugin just works out of the
+  box, or whether we have to do some fiddling.
 
 * Zendesk support tickets.
 
-  Running theme: OTS support load has gone up, possibly because Jim
-  used to handle a lot of things that we never even heard about.
+  - Running themes.
 
-  Frank working on this now (especially Zendesk
-  [#276](https://dcsops.zendesk.com/agent/tickets/276) regarding
-  regional notification delivery via text message, though note that
-  that ticket hasn't actually been assigned to OTS).
+    + Product design issues.  E.g., once we started sorting response
+      territories within a region alphabetically, but then that messed
+      up the thing whereby the first listed territory was
+      automatically made into someone's default.  So OTS is
+      essentially doing two pieces of work per ticket: what *is*
+      DCSOps doing, and what *should* it be doing.  This furthermore
+      has a delaying effect in that Frank then doesn't go to spend
+      time on tickets until he has enough time to spend.  And we used
+      to get clear decisions about what not to solve, whereas now
+      everything trickles up.
 
-  - [#257](https://dcsops.zendesk.com/agent/tickets/257): `ID and MT Duty Officer Hours Not Transferring to VCN`
-    Possibly complex, likely to require investigation/debugging in the
-    DCSOps<->VC connection.
-  - [#274](https://dcsops.zendesk.com/agent/tickets/274): `Notification Texts and Emails`
-    An escalation of already-reported notification issues.
-  - [#258](https://dcsops.zendesk.com/agent/tickets/258): `Reporting`
-    Possible solved or at least alleviated by
-    [#301](https://github.com/redcross/arcdata/issues/301), which
-    we'll be working on in early 2021.
-  - [#270](https://dcsops.zendesk.com/agent/tickets/270): `DAT scheduling page`
-    Possible addressed on Dec 1st, by work on [#243](https://github.com/redcross/arcdata/issues/243)?
-  - [#263](https://dcsops.zendesk.com/agent/tickets/263): `Impersonation problem`
-    Issue might actually be DCSOps preventing people from signing up
-    in the middle of a shift?  If so, do we need to talk to Clara to
-    figure out whether that's a desirable restriction?
-  - [#255](https://dcsops.zendesk.com/agent/tickets/255): `Flex Time`
-    Not clear to me what the desired behavior should be here.
-  - [#231](https://dcsops.zendesk.com/agent/tickets/231): `DCSOPS > CAS Event Number button missing from all cases`
-    I think this might just be a manifestation of the CAS / RC Care transition?
-  - [#243](https://dcsops.zendesk.com/agent/tickets/243): `DCSOPS`
-    A lot of different issues seem to be mixed together in this
-    ticket.  Some of them Clara is/was able to handle.  The
-    alphabetical sorting issue is an OTS thing, but I think we've done
-    it already?  I couldn't find the issue, but I recall reading in a
-    previous Zendesk ticket that alphabetical sorting had been done
-    somewhere.  (Also, if we are implementing alphabetical sorting, we
-    should see if we're accidentally solving GitHub issue
-    [#60](https://github.com/redcross/arcdata/issues/60), even though
-    that one was closed three years ago as WONTFIX.)  The most recent
-    thing in the ticket is Frank saying "I can say that at least now,
-    the shift territories are sorted by name.  As for the missing
-    data, maybe we should open a separate ticket with the details only
-    dealing with that."  Agreed, but we should make clear who owns
-    that.  If we expect Clara to do that, let's say so.
-  - [#216](https://dcsops.zendesk.com/agent/tickets/216): `DCSOps notification`
-    Pamela Marquez is not receiving text notifications (that others
-    *are* receiving).  Her phone number is now in the ticket, so we
-    can look in the logs for it.
-  - [#205](https://dcsops.zendesk.com/agent/tickets/205): `Please ensure that Mark Hassmiller and Matt Aruta can look at the "clients" tab of the DCSOps data. This is necessary for our DCSOMR.`
-    Awaiting response from Lisa McGee to our request for more
-    information, but Frank might know enough to solve this already.
-  - [#173](https://dcsops.zendesk.com/agent/tickets/173): `DCSOps incident confusion`
-    Serious problem with DirectLine and incident numbering.  Possibly
-    also some email notification issues revealed here (not sure if
-    those are related to the incident numbering problems).
+    + Multiple different issues per ticket.
 
+    + Would help to do more summarizing and preparing for Frank.
+      Right now he essentially has to read over the entirety of every
+      ticket to figure out what the core issue is.
+
+  - Review of open tickets assigned to OTS.
+
+    + [#276](https://dcsops.zendesk.com/agent/tickets/276) `FW: DCSOPS Issue- Recruitment Messages`
+      
+      (Note: not actually assigned to OTS yet.)
+  
+    + [#257](https://dcsops.zendesk.com/agent/tickets/257): `ID and MT Duty Officer Hours Not Transferring to VCN`
+  
+      Possibly complex, likely to require investigation/debugging in the
+      DCSOps<->VC connection.
+  
+    + [#274](https://dcsops.zendesk.com/agent/tickets/274): `Notification Texts and Emails`
+  
+      An escalation of already-reported notification issues.
+  
+    + [#258](https://dcsops.zendesk.com/agent/tickets/258): `Reporting`
+  
+      Possible solved or at least alleviated by
+      [#301](https://github.com/redcross/arcdata/issues/301), which
+      we'll be working on in early 2021.
+  
+    + [#270](https://dcsops.zendesk.com/agent/tickets/270): `DAT scheduling page`
+  
+      Possible addressed on Dec 1st, by work on [#243](https://github.com/redcross/arcdata/issues/243)?
+  
+    + [#263](https://dcsops.zendesk.com/agent/tickets/263): `Impersonation problem`
+  
+      Issue might actually be DCSOps preventing people from signing up
+      in the middle of a shift?  If so, do we need to talk to Clara to
+      figure out whether that's a desirable restriction?
+  
+    + [#255](https://dcsops.zendesk.com/agent/tickets/255): `Flex Time`
+  
+      Not clear to me what the desired behavior should be here.
+  
+    + [#231](https://dcsops.zendesk.com/agent/tickets/231): `DCSOPS > CAS Event Number button missing from all cases`
+  
+      I think this might just be a manifestation of the CAS / RC Care transition?
+  
+    + [#243](https://dcsops.zendesk.com/agent/tickets/243): `DCSOPS`
+      A lot of different issues seem to be mixed together in this
+      ticket.  Some of them Clara is/was able to handle.  The
+      alphabetical sorting issue is an OTS thing, but I think we've done
+      it already?  I couldn't find the issue, but I recall reading in a
+      previous Zendesk ticket that alphabetical sorting had been done
+      somewhere.  (Also, if we are implementing alphabetical sorting, we
+      should see if we're accidentally solving GitHub issue
+      [#60](https://github.com/redcross/arcdata/issues/60), even though
+      that one was closed three years ago as WONTFIX.)  The most recent
+      thing in the ticket is Frank saying "I can say that at least now,
+      the shift territories are sorted by name.  As for the missing
+      data, maybe we should open a separate ticket with the details only
+      dealing with that."  Agreed, but we should make clear who owns
+      that.  If we expect Clara to do that, let's say so.
+  
+    + [#216](https://dcsops.zendesk.com/agent/tickets/216): `DCSOps notification`
+  
+      Pamela Marquez is not receiving text notifications (that others
+      *are* receiving).  Her phone number is now in the ticket, so we
+      can look in the logs for it.
+  
+    + [#205](https://dcsops.zendesk.com/agent/tickets/205): `Please ensure that Mark Hassmiller and Matt Aruta can look at the "clients" tab of the DCSOps data. This is necessary for our DCSOMR.`
+      Awaiting response from Lisa McGee to our request for more
+      information, but Frank might know enough to solve this already.
+  
+    + [#173](https://dcsops.zendesk.com/agent/tickets/173): `DCSOps incident confusion`
+      Serious problem with DirectLine and incident numbering.  Possibly
+      also some email notification issues revealed here (not sure if
+      those are related to the incident numbering problems).
+  
 ## 2020-12-14 4:30pm ET Regular check-in meeting.
 Darlene, Clara, Heather, Jason, Karl
 
