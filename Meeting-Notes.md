@@ -1,6 +1,5 @@
 ## 2020-12-21 4:30pm ET Regular check-in meeting.
-
-Agenda in progress.
+Darlene, Clara, Jason, Karl
 
 * [#257](https://github.com/redcross/arcdata/issues/257) (call-center dashboards)
 
@@ -14,13 +13,24 @@ Agenda in progress.
 
 * SSO server switchover.
 
-  Probably on or around Christmas Day.
+  Will happen on or around Christmas Day.
 
 * RC Care
 
   Next after SSO server.  Small to medium, Frank estimates.  It comes
   down to whether the Ruby Salesforce plugin just works out of the
   box, or whether we have to do some fiddling.
+
+  Karl still needs to send Darlene the paragraph description(s) of
+  this and the SSO work.
+
+* Karl to send executed FY20 SOW, just for ARC bookkeeping.
+
+* Jason will contact Ivan Chou et al about "dcsops.org" domain transfer.
+  
+  (As discussed in 2020-11-16 meeting.)
+
+* We'll use Feb. 28 as the closeout date for the CR for SSO and RC Care work.
 
 * Zendesk support tickets.
 
@@ -43,20 +53,42 @@ Agenda in progress.
       Right now he essentially has to read over the entirety of every
       ticket to figure out what the core issue is.
 
-  - Review of open tickets assigned to OTS.
+  - Review of open tickets assigned to OTS, with priorities listed for
+    the first several, to help us know where to focus first.
 
-    + [#276](https://dcsops.zendesk.com/agent/tickets/276) `FW: DCSOPS Issue- Recruitment Messages`
-      
-      (Note: not actually assigned to OTS yet.)
+    + [#277](https://dcsops.zendesk.com/agent/tickets/277): `Notification Texts and Emails`
+  
+      **Do this first, if and only if it's fast to debug given the
+        latest information in the ticket.  Otherwise, put it fifth or so.**
+
+      An escalation of already-reported notification issues.
   
     + [#257](https://dcsops.zendesk.com/agent/tickets/257): `ID and MT Duty Officer Hours Not Transferring to VCN`
   
+      **Do this second (but note it may be related to #274 and/or #276).**
+
       Possibly complex, likely to require investigation/debugging in the
       DCSOps<->VC connection.
   
+    + [#276](https://dcsops.zendesk.com/agent/tickets/276) `FW: DCSOPS Issue- Recruitment Messages`
+      
+      **Do this third (but note it may be related to #257 and/or #274).**
+
+      (Note: not actually assigned to OTS yet.)
+  
     + [#274](https://dcsops.zendesk.com/agent/tickets/274): `Notification Texts and Emails`
   
+      **Do this fourth (but note it may be related to #257 and/or #276).**
+
       An escalation of already-reported notification issues.
+  
+    + [#216](https://dcsops.zendesk.com/agent/tickets/216): `DCSOps notification`
+  
+      **This is fith or sixth, after the above.**
+
+      Pamela Marquez is not receiving text notifications (that others
+      *are* receiving).  Her phone number is now in the ticket, so we
+      can look in the logs for it.
   
     + [#258](https://dcsops.zendesk.com/agent/tickets/258): `Reporting`
   
@@ -97,12 +129,6 @@ Agenda in progress.
       data, maybe we should open a separate ticket with the details only
       dealing with that."  Agreed, but we should make clear who owns
       that.  If we expect Clara to do that, let's say so.
-  
-    + [#216](https://dcsops.zendesk.com/agent/tickets/216): `DCSOps notification`
-  
-      Pamela Marquez is not receiving text notifications (that others
-      *are* receiving).  Her phone number is now in the ticket, so we
-      can look in the logs for it.
   
     + [#205](https://dcsops.zendesk.com/agent/tickets/205): `Please ensure that Mark Hassmiller and Matt Aruta can look at the "clients" tab of the DCSOps data. This is necessary for our DCSOMR.`
       Awaiting response from Lisa McGee to our request for more
