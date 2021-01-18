@@ -1,3 +1,54 @@
+## 2021-01-18 4:30pm ET Regular check-in meeting.
+Darlene, Clara, Karl
+
+* RC Care changes are now all deployed to production.
+
+* Jim McGowan is now consulting (through OTS) and working on Zendesk tickets.
+
+  Clara has a call scheduled for Wednesday with Sara Rouse (sp?) to
+  work out VC access for Jim.
+
+  Jim knows that these three tickets are highest priority:
+
+    - Zendesk #276 ("Recruitment Messages")
+    - Zendesk #280 ("GNY Assignment Messages")
+    - Zendesk #282 ("URGENT MISSING CASES")
+ 
+  After those three, he'll move on to the rest of the open OTS-assigned
+  tickets, and then to all other open tickets.  Regarding the above three,
+  Jim said this today:
+
+    "I've looked at all three issues and will need DCSOps and
+    Volunteer Connection access to troubleshoot.  All look
+    resolvable. #276 really needs to be split into three separate
+    issues.  #280 is likely an issue with the Responder Console.  #282
+    is a DirectLine/user error issue.  Once I get application access,
+    I'll more throughly document the issues."
+
+* Wait for Darlene's word before invoicing for RC Care and SSO switchover.
+
+* Feb. 28th wrap-up date for FY21 work is still good.
+
+  If that's going to change, OTS should let Darlene know by Feb. 8th.
+
+* We've extended regular meetings through Monday March 1st.
+
+  The March 1st meeting will be a wrap-up meeting, since everything
+  should be done before Feb. 28th.
+
+* Check-in on outstanding invoices.
+
+  Andy sent an email to the senior VP of DCS, and DDE, and
+  they have a meeting scheduled.
+  
+## 2021-01-11 4:30pm ET Regular check-in meeting was cancelled today.
+
+The regular meeting was cancelled today due to a scheduling conflict.
+However, Frank and Karl talked, and Frank said the RC Care changes are
+all working in development now, and that he will push to production
+tomorrow morning.  He also notes that at least NY has been entering RC
+Care EV numbers already.
+
 ## 2021-01-04 4pm ET Regular check-in meeting.
 Darlene, Clara, Karl
 
