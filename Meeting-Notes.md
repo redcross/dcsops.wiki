@@ -1,3 +1,41 @@
+## 2021-01-25 4:30pm ET Regular check-in meeting.
+
+* Summary of Zendesk support tickets
+
+  (just copied from [Jim's summary in public Basecamp](https://public.3.basecamp.com/p/aMqCJh3xNJ3XyHqF5FZ7DmCh))
+
+  19 Open tickets (4 ARC, 12 OTS, 3 still unassigned)
+
+  - Reviewing today
+
+    + **[#243](https://dcsops.zendesk.com/agent/tickets/243) DCSOPS - Lisa McGee (New Jersey)** *(Oct 23, 2020, Open)*
+    + **[#205](https://dcsops.zendesk.com/agent/tickets/205) Please ensure that Mark Hassmiller and Matt Aruta can look at the "clients" tab of the DCSOps data. This is necessary for our DCSOMR - Santana, Bedzaida** *(Sep 10, 2020, Open)*
+    + **[#173](https://dcsops.zendesk.com/agent/tickets/173) DCSOps incident confusion - Rowe, Don** *(Aug 30, 2020, Open)*
+
+
+  - Require Frank's review
+
+    + **[#282](https://dcsops.zendesk.com/agent/tickets/282) URGENT MISSING CASES - Foley, Joe (Cascades)** *(Dec 31, 2020, Pending)*
+    + **[#270](https://dcsops.zendesk.com/agent/tickets/270) DAT scheduling page - Godshall, Andrea  (New Jersey)** *(Dec 01, 2020, Pending)*
+    + **[#106](https://dcsops.zendesk.com/agent/tickets/106) Low Priority: DCSOps Incidents Map - Adams, Eric M** *(Aug 20, 2020, Pending)*
+
+  - Requires direction from ARC
+
+    + **[#257](https://dcsops.zendesk.com/agent/tickets/257) ID and MT Duty Officer Hours Not Transferring to VCN - Catherine Rawsthorne (Idaho and Montana)** *(Nov 16, 2020, Open)*
+
+  - Awaiting reply from user
+
+    + **[#263](https://dcsops.zendesk.com/agent/tickets/263) Impersonation problem - Godshall, Andrea (New Jersey)** *(Nov 18, 2020, Pending)*
+    + **[#255](https://dcsops.zendesk.com/agent/tickets/255) Flex Time - Lisa McGee (New Jersey)** *(Nov 12, 2020, Pending)*
+    + **[#216](https://dcsops.zendesk.com/agent/tickets/216) DCSOps notification - Gary Chin (Greater New York)** *(Sep 18, 2020, Pending)*
+
+  - Requires special effort for individual user
+
+    + **[#280](https://dcsops.zendesk.com/agent/tickets/280) GNY Assignment Messages - Gary Chin (Greater New York)** *(Dec 28, 2020, Pending)*
+    + **[#111](https://dcsops.zendesk.com/agent/tickets/111) Receiving text messages from user who utilizes third-party interpreter - Gary Chin (Greater New York)** *(Aug 20, 2020, Pending)*
+
+* Invoice for RC Care and SSO switchover now?
+
 ## 2021-01-18 4:30pm ET Regular check-in meeting.
 Darlene, Clara, Karl
 
@@ -66,7 +104,7 @@ request from Karl.)
 * Zendesk tickets.
 
   Clara is consolidating notification issues in [Zendesk
-  #276](https://dcsops.zendesk.com/agent/tickets/276k).  There are
+  #276](https://dcsops.zendesk.com/agent/tickets/276).  There are
   really two types of notification issue right now:
 
   1) Users are receiving recruitment messages but the system is not
