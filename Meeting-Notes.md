@@ -34,7 +34,27 @@
     + **[#280](https://dcsops.zendesk.com/agent/tickets/280) GNY Assignment Messages - Gary Chin (Greater New York)** *(Dec 28, 2020, Pending)*
     + **[#111](https://dcsops.zendesk.com/agent/tickets/111) Receiving text messages from user who utilizes third-party interpreter - Gary Chin (Greater New York)** *(Aug 20, 2020, Pending)*
 
-* Invoice for RC Care and SSO switchover now?
+* Karl checked to make sure Zendesk #257 is not part of FY21 work (it's not).
+
+* Status of VC account for Jim McGowan.
+
+  Clara will ping VC team on Tuesday or Wednesday if no account by
+  then.
+
+* Invoice for RC Care and SSO switchover soon.
+
+  Karl sent in the signed contract today.  We can invoice for the RC
+  Care work and SSO work as soon as that's processed (technically, we
+  could invoice for SSO now, since Darlene says it fits within the
+  current project's budget, but for OTS it'll be easier to submit both
+  invoices at the same time).
+
+* Payment status of FY21 invoices.
+
+  Darlene will discuss with Trish, then all of us will meet tomorrow
+  afternoon.  Karl has sent Darlene an email summarizing all the
+  remittance addresses we've had.  Since both our Chicago and New York
+  addresses changed in Q4 2020, there might be some confusion in Coupa.
 
 ## 2021-01-18 4:30pm ET Regular check-in meeting.
 Darlene, Clara, Karl
