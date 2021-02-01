@@ -1,3 +1,35 @@
+## 2021-02-01 4:30pm ET RC Care linkage demo and regular check-in meeting.
+Darlene, Clara, Rupa Hicks, Peter Cartwright, Catherine Melsheimer, Alayne Chapman, Jayme Snowden
+
+* Demonstration of DCSOps -> RC Care linking.
+
+  Darlene recorded this part of the session.  FWIW we used RC Care
+  EV-0011963.
+
+  Note: The DCSOps interface still refers to "CAS" in some places
+  where it should say "RC Care".  This is a bug that Clara and Frank
+  and Karl have discussed, and OTS will fix it -- getting the
+  interface right is, ahem, within the scope of our original SOW.
+
+  After Clara did the demonstration, everyone but Darlene, Clara, and
+  Karl hopped off the call.
+
+* Zendesk tickets: OTS will take over ticket management from Clara.
+
+  Karl will send Darlene a writeup of how providing Tier 1 support
+  wasn't in our original maintenance contract, and include an estimate
+  of how much more it will cost for OTS to supply it.
+
+  Clara says Jim's VC account is close to ready.  Clara will keep us
+  apprised this week.  Clara will also ask about getting RC Care
+  access for Jim (even read-only would be enough).
+
+* Karl will send separate SSO invoice and DCSOps hosting invoice now.
+
+* Wait on sending RC Care invoice until Tish gives the thumbs-up.
+
+* Andy has a meeting scheduled in the next week or two re past work.
+
 ## 2021-01-25 4:30pm ET Regular check-in meeting.
 
 * Summary of Zendesk support tickets
