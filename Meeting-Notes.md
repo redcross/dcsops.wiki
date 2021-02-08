@@ -1,3 +1,25 @@
+## 2021-02-08 4:30pm ET Regular check-in meeting.
+Darlene, Clara
+
+* Darlene has the new FCC number for the RC Care work now.
+
+  She will set up the new PO with Trish.  Karl will hold off on
+  invoicing until Darlene gives the green light.
+
+* Confirmed that Jim has indeed cleared up the DCSOps support backlog.
+
+* Clara is still working on getting a Volunteer Connection account for Jim.
+
+* Karl still to send "Tier 1 support" writeup for Darlene.
+
+* Karl still to submit SSO invoice and DCSOps hosting invoice.
+
+* Andy has scheduled a Feb. 23rd meeting re past invoices.
+ 
+  Senior VPs and DDEs and regional directors attending.  Darlene will
+  send Karl the spreadsheet she and Andy are working from, so Karl can
+  double-check that everything's up-to-date.
+
 ## 2021-02-01 4:30pm ET RC Care linkage demo and regular check-in meeting.
 Darlene, Clara, Rupa Hicks, Peter Cartwright, Catherine Melsheimer, Alayne Chapman, Jayme Snowden
 
