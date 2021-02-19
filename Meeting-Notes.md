@@ -1,3 +1,53 @@
+## 2021-02-19 3:30pm ET Confirmation of on-schedule
+Darlene, Karl
+
+Karl called Darlene briefly, to confirm to her that we would make the
+end-of-the-month deadline for completing all FY21 work.
+
+## 2021-02-19 2pm CT Mapping out FY21 project completion.
+Frank, Jim, Karl
+
+* The big three remaining FY21 SOW items:
+
+  - Update Rails to to the latest viable version. ([#157](https://github.com/redcross/arcdata/issues/157))
+    *(Note: Dev work mostly done.  This is really about upgrading prod.)*
+  - Per-regional-admin access controls. ([#166](https://github.com/redcross/arcdata/issues/166))
+  - Built-in report pages, to replace SiSense Periscope dependency. ([#301](https://github.com/redcross/arcdata/issues/301))
+    
+* Various much smaller remaining FY21 SOW items:
+
+  - Modify the IIR template ([#260](https://github.com/redcross/arcdata/issues/260))
+  - Add to Regional Config and Regional Admin capabilities the ability to change an incident report’s date. ([#262](https://github.com/redcross/arcdata/issues/262))
+  - Change the transactional e-mail provider from Postmark to SendGrid. ([#213](https://github.com/redcross/arcdata/issues/213))
+  - When calculating mileage, sum for only ‘Team Lead’ and ‘Responders’ ([#259](https://github.com/redcross/arcdata/issues/259))
+  - In the Dispatch New Incident script, modify the wording of two 'questions' and add a Notification Source pop-up menu. ([#263](https://github.com/redcross/arcdata/issues/263))
+  - Calculate time spent responding for each responder and export the result to Volunteer Connection. ([#215](https://github.com/redcross/arcdata/issues/215))
+  - Fix application crash when attempting to add a New Price List Item. ([#264](https://github.com/redcross/arcdata/issues/264))
+  - Move application code to the `redcross/dcsops` repository on GitHub.
+
+That second list is collectively not a lot of work; all of it together
+is still less work than any of single item from the top three.  But
+even any of the top three aren't very hard, at this point.  So, we're
+going to complete everything by the end of the month.  Jim will
+project-manage to the extent it's needed, keeping Clara in the loop
+and having her make decisions that NHQ should make.  
+
+Karl will let Darlene know that we're on track to complete by the end
+of the month.
+
+Note that although
+[#257](https://github.com/redcross/arcdata/issues/257) "data access
+for 3rd party call centers" is done per spec, it would be good to add
+a login portal for non-public data, and we will do that after the
+above stuff is done.
+
+## 2021-02-19 1pm ET Budget and timeline check-in meeting.
+Darlene, Karl
+
+Discussion about whether we will complete by end of month as per
+scheduled date.  Karl was worried we might not, said he would go over
+the work with Frank and Jim, do some planning, and get back to her.
+
 ## 2021-02-08 4:30pm ET Regular check-in meeting.
 Darlene, Clara
 
