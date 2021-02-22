@@ -1,3 +1,31 @@
+## 2021-02-22 4:30pm ET Regular check-in meeting.
+
+* Darlene to set up new FCC for RC Cares work.
+
+  Darlene's got the FCC now, just needs to circle back with Tish and
+  then set everything up in Coupa.  Once that's done OTS can send in
+  the invoice for recent RC Care work.
+
+* FY21 work continuing on schedule.  
+
+  Ruby-on-Rails production upgrade scheduled for Saturday.
+
+* Karl to send Tier 1 Support description to Darlene.
+
+  Has a draft of it from Jim; just need to tweak a bit and send along.
+
+* Upcoming ITIL initiative: how will it affect DCSOps?
+
+  "Information Technology Infrastructure Library" (ITIL) methodology
+  initiative coming from senior leadership, across all of ARC.  DCSOps
+  is not one of the big enterprise-wide projects that this really
+  affects, but still there might be some process changes needed for
+  DCSOps.  Darlene is still learning and will let us know.
+
+* Big meeting with Andy et al re outstanding invoices is tomorrow.
+
+  Darlene will let Karl know about outcome.
+
 ## 2021-02-19 3:30pm ET Confirmation of on-schedule
 Darlene, Karl
 
