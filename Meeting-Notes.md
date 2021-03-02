@@ -1,3 +1,39 @@
+## 2021-03-01 4:30pm ET Regular check-in meeting.
+
+**Jim reviewed the completed FY21 work:**
+  * Rails updated to version 5.2.4.5. (#157)
+  * Application code moved to the redcross/dcsops repository on GitHub.
+  * By-region admin access controls implemented. (#166)
+  * Built-in reporting now available replacing Sisense/Periscope dependency. (#301)
+     - Incidents
+     - Shifts
+     - People
+  * Transactional e-mail provider changed from Postmark to Twilio SendGrid. (#213)
+  * IIR template updated to match National standards. (#260)
+  * Regional Admin can now change an incident report’s date. (#262)
+  * When calculating mileage, only ‘Team Lead’ and ‘Responders’ are summed. (#259)
+  * Dispatch New Incident script modified and Notification Source pop-up menu added. (#263)
+  * Time spent responding for each responder can be calculated however, we can no longer export directly to Volunteer Connection. Instead, hours can be exported to CSV. (#215)
+  * Application crash when attempting to add a New Price List Item fixed. (#264)
+
+  Darlene will cross-check the list above with the FY21 statement of work.
+
+  All work has been summarized (in draft form) here for Regional POCs: [DRAFT: What's New (and What's Fixed) in DCSOps](https://public.3.basecamp.com/p/csu3z1mCpMB43LvuU5Uvw98m). 
+
+**Jim discussed other DCSOps issues that have been addressed over the last week:**
+  * New Jersey users are stating that they are:
+     * Regularly being logged out of DCSOps and having to log back in
+     * Experiencing slow performance across the application.
+    We believe these issues have been fully resolved.
+  * We identified an issue that may have prohibited incident reports from being created when DirectLine (which services Cascades, Gold Country, Northern California Coastal) sends incomplete address information to DCSOps. We have added 'Region' as a default response territory when no other response territory can be identified.
+  * The Illinois Volunteer Services team inadvertently removed administrative privileges (like Query Tool) which broke the daily export of volunteer data. Privileges have been restored and exports are now occurring as scheduled.
+  * The Minnesota-Dakotas dashboard was modified to reflect newly requested shifts (Operations, Senior DPM). Shifts weren’t visible because Service Details were not added when positions were created in Volunteer Connection
+  * Nebraska and Iowa changed a number of Volunteer Connection position names causing DCSOps schedules to break. Positions have been ‘re-mapped’ in DCSOps.
+
+**Darlene informed that Open Tech Strategies can now invoice for RC Care work.**
+
+***
+
 ## 2021-02-22 4:30pm ET Regular check-in meeting.
 
 * Darlene to set up new FCC for RC Cares work.
