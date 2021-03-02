@@ -1,20 +1,20 @@
 ## 2021-03-01 4:30pm ET Regular check-in meeting.
 
 **Jim reviewed the completed FY21 work:**
-  * Rails updated to version 5.2.4.5. (#157)
+  * Rails updated to version 5.2.4.5. ([#157](https://github.com/redcross/arcdata/issues/157))
   * Application code moved to the redcross/dcsops repository on GitHub.
-  * By-region admin access controls implemented. (#166)
-  * Built-in reporting now available replacing Sisense/Periscope dependency. (#301)
+  * By-region admin access controls implemented. ([#166](https://github.com/redcross/arcdata/issues/166))
+  * Built-in reporting now available replacing Sisense/Periscope dependency. ([#301](https://github.com/redcross/arcdata/issues/301))
      - Incidents
      - Shifts
      - People
-  * Transactional e-mail provider changed from Postmark to Twilio SendGrid. (#213)
-  * IIR template updated to match National standards. (#260)
-  * Regional Admin can now change an incident report’s date. (#262)
-  * When calculating mileage, only ‘Team Lead’ and ‘Responders’ are summed. (#259)
-  * Dispatch New Incident script modified and Notification Source pop-up menu added. (#263)
-  * Time spent responding for each responder can be calculated however, we can no longer export directly to Volunteer Connection. Instead, hours can be exported to CSV. (#215)
-  * Application crash when attempting to add a New Price List Item fixed. (#264)
+  * Transactional e-mail provider changed from Postmark to Twilio SendGrid. ([#213](https://github.com/redcross/arcdata/issues/213))
+  * IIR template updated to match National standards. ([#260](https://github.com/redcross/arcdata/issues/260))
+  * Regional Admin can now change an incident report’s date. ([#262](https://github.com/redcross/arcdata/issues/262))
+  * When calculating mileage, only ‘Team Lead’ and ‘Responders’ are summed. ([#259](https://github.com/redcross/arcdata/issues/259))
+  * Dispatch New Incident script modified and Notification Source pop-up menu added. ([#263](https://github.com/redcross/arcdata/issues/263))
+  * Time spent responding for each responder can be calculated however, we can no longer export directly to Volunteer Connection. Instead, hours can be exported to CSV. ([#215](https://github.com/redcross/arcdata/issues/215))
+  * Application crash when attempting to add a New Price List Item fixed. ([#264](https://github.com/redcross/arcdata/issues/264))
 
   Darlene will cross-check the list above with the FY21 statement of work.
 
