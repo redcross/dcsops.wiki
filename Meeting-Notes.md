@@ -1,5 +1,7 @@
 ## 2021-03-01 4:30pm ET Regular check-in meeting.
 
+Attendees: Darlene Johnson, Clara Walker, Jim McGowan
+
 **Jim reviewed the completed FY21 work:**
   * Rails updated to version 5.2.4.5. ([#157](https://github.com/redcross/arcdata/issues/157))
   * Application code moved to the redcross/dcsops repository on GitHub.
