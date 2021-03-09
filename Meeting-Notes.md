@@ -1,3 +1,76 @@
+## 2021-03-08 4:30pm ET Regular check-in meeting.
+
+* All FY21 work completed.  Invoice sent (20210308-1).
+
+* Steve Meissner is still the Zendesk Admin; should be Clara.
+
+  **ACTION**: Clara to take care of this.
+
+* Updated documents.
+
+  Jim has updated the [What's New (and What's Fixed) in
+  DCSOps](https://public.3.basecamp.com/p/NW5rupnWnAfjtWu95ghqcsyC)
+  document.
+
+  **ACTION**: Clara will decide how this document should be shared and
+  how the regional questions the document generates should be handled.
+
+  The Technical Support buttons on each region's homepage now point to
+  [this
+  document](https://public.3.basecamp.com/p/yNDF8S1c8mvAzpu4NvmdxPDS).
+
+  **ACTION**: Jim will convert both of these documents to PDFs hosted
+  directly in DCSOps, once they are stabilized, and will update all
+  links and leave forwarding pointers from the old docs in Basecamp.
+
+* Transferring "dcsops.org" domain (and maybe "arcbadata.org") to ARC.
+
+  **ACTION**: Darlene will ask Jason Shapiro about ARC taking one or
+  both of those domains over.
+
+  **ACTION**: OTS will find out whether "arcbadata.org" is even needed
+  anymore.
+
+* Closing out the Postmark account now that DCSOps uses Sendgrid.
+
+  **ACTION**: OTS to take care of this.
+
+* List of DCSOps->RCResponse migration groups.
+
+  **ACTION**: Clara will make sure Jim gets this.
+
+* RC Care work invoiced under wrong PO line.
+
+  Just got PO CP2395-3 from Pamela Amerson today, right after OTS
+  submitted the invoice under CP2395-2, dang :-).  Should be under the
+  new number.
+
+  **ACTION**: Darlene to void the current 20210308-2 invoice, then
+  Karl to update invoice and resubmit under PO CP2395-3.
+
+* What PO to use for the SSO work?
+
+  Use CP2395-2 for SSO.
+
+* What PO for upcoming DCSOps hosting invoice(s)?
+
+  These go under CP2395-2 as always.
+
+  OTS will invoice Jan-Feb in one invoice, then starting with March
+  invoice switch to invoicing monthly,
+
+* Discussed the "210303" outstanding invoices spreadsheet.
+
+* Invoices 20160902-1 and 20160902-2 are paid.
+
+  Karl confirmed this (via 2017-05 bank statement) right after the
+  call.  These invoices can be removed from the list.
+
+* OTS doesn't have countersigned copy of RC Care / SSO amendment.
+
+  We do have correspondence with Tish Whitaker, so it's not really a
+  problem, but it would be nice to get the fully executed copy.
+
 ## 2021-03-01 4:30pm ET Regular check-in meeting.
 
 Attendees: Darlene Johnson, Clara Walker, Jim McGowan
