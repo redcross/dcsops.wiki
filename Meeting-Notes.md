@@ -1,3 +1,33 @@
+## 2021-08-04 12pm ET Data export meeting.
+
+* As of two days ago, DCSOps is in "no new incididents can be created" mode. 
+
+* We'll make DCSOps fully read-only on Fri Aug. 20th.
+
+* We'll deliever the data on or before Fri Aug. 27th.
+
+  Raw SQL dump (PostgreSQL), plus CSV files of incident and assignment
+  data (OTS to be guided by Jim McGowan in determining CSV columns).
+
+* We'll shut down DCSOps immediately after delivering the data.
+
+* Forward DCSOps.org to https://volunteerconnection.redcross.org/ .
+
+  Darlene will follow up with Jason Shapiro regarding transfer of
+  "dcsops.org" domain name to Red Cross (as per discussion in March
+  8th meeting, see below).  Until the transfer happens, OTS will
+  forward the domain to Volunteer Connection.  If there's any delay in
+  the transfer, OTS will probably switch the domain to our own
+  registrar (gandi.net), because it's cheaper than the current
+  registrar (dnsimple.com), and we'd maintain the domain there for up
+  to a year if needed.
+
+* Darlene is following up regarding the past invoices.
+
+  Those payments might be on a 45-day instead of 30-day cycle, in
+  which case it would make sense that they haven't arrived yet, since
+  they got approved on June 30th or so and it's only early August yet.
+
 ## 2021-03-08 4:30pm ET Regular check-in meeting.
 
 * All FY21 work completed.  Invoice sent (20210308-1).
